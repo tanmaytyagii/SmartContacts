@@ -2,17 +2,23 @@
 public enum ExactPartialMatcher {
     /// Returns the strongest match per identifier, in descending match priority.
     public static func search(_ query: String, in contacts: [ContactRecord]) -> [SearchResult] {
+        searchPrepared(query, in: contacts.lazy.map(ContactSearchIndex.Entry.init))
+    }
+
+    static func searchPrepared(
+        _ query: String,
+        in entries: some Sequence<ContactSearchIndex.Entry>
+    ) -> [SearchResult] {
         let normalizedQuery = NameNormalizer.normalize(query)
         guard !normalizedQuery.isEmpty else { return [] }
 
-        let matches = contacts.compactMap { contact -> RankedMatch? in
-            let normalizedName = NameNormalizer.normalize(contact.displayName)
-            guard let matchType = matchType(for: normalizedName, query: normalizedQuery) else {
+        let matches = entries.compactMap { entry -> RankedMatch? in
+            guard let matchType = matchType(for: entry.normalizedName, query: normalizedQuery) else {
                 return nil
             }
             return RankedMatch(
-                normalizedName: normalizedName,
-                result: SearchResult(contact: contact, matchType: matchType)
+                normalizedName: entry.normalizedName,
+                result: SearchResult(contact: entry.contact, matchType: matchType)
             )
         }.sorted { $0.precedes($1) }
 

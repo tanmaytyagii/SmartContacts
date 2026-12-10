@@ -4,7 +4,7 @@ SmartContactsCore is a local Swift library for deriving contact search keys and 
 
 ## Architecture and API
 
-The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, and `ExactPartialMatcher`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
+The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, and `ContactSearchIndex`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
 
 A `ContactRecord` holds an original display name and a caller-supplied stable string identifier. Distinct identifiers can share a display name. A `SearchResult` contains the original record and its strongest `MatchType`.
 
@@ -24,7 +24,7 @@ let searchKey = NameNormalizer.normalize(originalName) // "jose राम"
 
 ## Matching and ranking
 
-The matcher uses `NameNormalizer` for both the query and each display name. An empty normalized query returns an empty result list. The first applicable match determines a record’s rank.
+Both search APIs use `NameNormalizer` for queries and display names. An empty normalized query returns an empty result list. The first applicable match determines a record’s rank.
 
 1. **Exact normalized full name** when the query equals the entire normalized name.
 2. **Exact token** when the query equals one space-delimited token.
@@ -49,6 +49,30 @@ let matches = ExactPartialMatcher.search("  AVA  ", in: contacts)
 // Ava (.exactFullName), Zia Ava (.exactToken), Ivo Avani (.tokenPrefix),
 // Aavara (.substring)
 ```
+
+## Immutable search snapshots
+
+`ContactSearchIndex` is a `Sendable` value type. Its initializer stores each original `ContactRecord` alongside its normalized name in memory. Each search normalizes the query once and uses the same matching, ranking, and deduplication code as `ExactPartialMatcher`. The original display names remain available in results.
+
+Use `ExactPartialMatcher.search` for a one-off search or reuse a snapshot when searching the same records repeatedly. Build a new snapshot from the complete updated collection after an add, rename, or removal. Keep the identifier stable for a rename. The old snapshot remains valid for readers that still hold it.
+
+```swift
+let before = ContactSearchIndex(contacts: [
+    ContactRecord(id: "c-01", displayName: "Ava Reed")
+])
+let after = ContactSearchIndex(contacts: [
+    ContactRecord(id: "c-01", displayName: "Ava Vale"),
+    ContactRecord(id: "c-02", displayName: "Nia Bell")
+])
+
+before.search("Reed") // Ava Reed
+after.search("Reed")  // []
+after.search("Vale")  // Ava Vale, same identifier
+```
+
+Construction normalizes the full collection upfront and retains one entry and normalized key per record. Repeated queries reuse those keys, while each query still scans the snapshot and sorts all matches. Keeping the old and new snapshots live during refresh temporarily retains both sets of keys. Snapshots have an in-memory lifetime.
+
+In a macOS release benchmark with 10,000 synthetic records, median latency for ten queries was about 728 ms through `ExactPartialMatcher` and 165 ms through a reused snapshot. Building the snapshot and then running those queries took about 218 ms and the snapshot retained about 1.03 MiB of additional heap. Device performance remains to be measured.
 
 ## Build and test
 
@@ -81,5 +105,6 @@ Run the following in zsh or Bash from the package root. These are the commands v
 
 - Search keys can collide. For example, `José` and `Jose` share a key. Use the original name for display and a separate identifier for identity.
 - Case conversion and accent folding preserve letter identities such as `ß`, `æ`, `ø`, and `ł`. Punctuation-based token boundaries are the same for every language.
-- Each search scans the supplied records, derives fresh keys, and sorts the matches. Multiword queries match contiguous text in name order. Browsing an unfiltered collection is a separate responsibility.
+- Multiword queries match contiguous text in name order. Browsing an unfiltered collection is a separate responsibility.
+- Snapshot refresh rebuilds the whole collection. The candidate scan is linear in the number of records, and broad queries can spend additional time sorting matches.
 - The package manifest declares a provisional iOS 18 target and a macOS 14 minimum. Verification so far covers macOS 26.2 on Apple silicon. XCTest and iOS build and test verification remain pending until full Xcode is available.
