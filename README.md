@@ -4,7 +4,7 @@ SmartContactsCore is a local Swift library for deriving contact search keys and 
 
 ## Architecture and API
 
-The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, and `ContactSearchIndex`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
+The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, and `FuzzyMatch`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
 
 A `ContactRecord` holds an original display name and a caller-supplied stable string identifier. Distinct identifiers can share a display name. A `SearchResult` contains the original record and its strongest `MatchType`.
 
@@ -74,6 +74,32 @@ Construction normalizes the full collection upfront and retains one entry and no
 
 In a macOS release benchmark with 10,000 synthetic records, median latency for ten queries was about 728 ms through `ExactPartialMatcher` and 165 ms through a reused snapshot. Building the snapshot and then running those queries took about 218 ms and the snapshot retained about 1.03 MiB of additional heap. Device performance remains to be measured.
 
+## Fuzzy matching
+
+`FuzzyMatcher.search(_:in:)` takes an existing `ContactSearchIndex` and returns a separate `[FuzzyMatch]`. Each result has the original record, the normalized token that matched, and its edit distance. The matcher normalizes the query once and reuses the snapshot’s normalized names.
+
+```swift
+let index = ContactSearchIndex(contacts: [
+    ContactRecord(id: "c-01", displayName: "Dharmender")
+])
+let fuzzy = FuzzyMatcher.search("Dharmendra", in: index)
+// Dharmender, matched token "dharmender", edit distance 2
+```
+
+The length rule uses Swift characters in the normalized query.
+
+| Query length | Maximum edit distance |
+|---:|---:|
+| 0–4 | Fuzzy search disabled |
+| 5–7 | 1 |
+| 8 or more | 2 |
+
+The normalized query and candidate token must each consist of Latin letters with any associated Latin combining marks. A mixed-script display name can match through a Latin surname or other Latin token. Queries that normalize to multiple tokens and tokens containing digits, symbols, or letters from other scripts are ineligible.
+
+Levenshtein distance counts insertions, deletions, and substitutions over Swift characters. A transposition can cost two edits. The matcher rejects tokens whose lengths already exceed the edit budget, computes only the diagonal band within that budget, and stops when an entire row exceeds it. Two reusable rows hold the scores for each candidate comparison.
+
+The existing exact/partial classifier excludes identifiers already covered by full-name, token, prefix, or substring matches. Any covering record suppresses fuzzy results for the same identifier. The fuzzy matcher picks the lowest-distance token per identifier and orders results by distance, normalized name, and identifier. Tied tokens use lexical order, then original display-name UTF-8 bytes resolve a remaining tie for repeated identifiers.
+
 ## Build and test
 
 Run the following in zsh or Bash from the package root. These are the commands verified on Apple silicon with macOS 26.2 and Swift 6.3.3 from Apple’s Command Line Tools. The shell variables and search paths apply only to these commands, and caches stay under `.build`.
@@ -107,4 +133,5 @@ Run the following in zsh or Bash from the package root. These are the commands v
 - Case conversion and accent folding preserve letter identities such as `ß`, `æ`, `ø`, and `ł`. Punctuation-based token boundaries are the same for every language.
 - Multiword queries match contiguous text in name order. Browsing an unfiltered collection is a separate responsibility.
 - Snapshot refresh rebuilds the whole collection. The candidate scan is linear in the number of records, and broad queries can spend additional time sorting matches.
+- Fuzzy search scans the snapshot and evaluates eligible whole tokens. It can miss plausible variants that exceed the edit budget and can include unrelated names within it. Its results stay separate from exact and partial results.
 - The package manifest declares a provisional iOS 18 target and a macOS 14 minimum. Verification so far covers macOS 26.2 on Apple silicon. XCTest and iOS build and test verification remain pending until full Xcode is available.

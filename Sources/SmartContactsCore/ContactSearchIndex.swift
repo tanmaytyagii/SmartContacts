@@ -1,6 +1,6 @@
 /// An immutable in-memory snapshot for searching the same contacts repeatedly.
 public struct ContactSearchIndex: Sendable {
-    private let entries: [Entry]
+    let entries: [Entry]
 
     public init(contacts: [ContactRecord]) {
         entries = contacts.map(Entry.init)

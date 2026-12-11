@@ -28,7 +28,7 @@ public enum ExactPartialMatcher {
         }
     }
 
-    private static func matchType(for name: String, query: String) -> MatchType? {
+    static func matchType(for name: String, query: String) -> MatchType? {
         if name == query { return .exactFullName }
 
         let tokens = name.split(separator: " ")
