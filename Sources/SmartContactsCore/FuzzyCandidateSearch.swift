@@ -1,5 +1,3 @@
-import Foundation
-
 /// Shared token eligibility, coverage, candidate identity and ordering for
 /// the two edit-distance matchers.
 enum FuzzyCandidateSearch {
@@ -24,16 +22,9 @@ enum FuzzyCandidateSearch {
         }
     }
 
-    private static func isLatinToken(_ text: some StringProtocol) -> Bool {
-        text.range(
-            of: #"\A(?:[\p{L}&&\p{sc=Latin}][\p{M}&&\p{scx=Latin}]*)+\z"#,
-            options: .regularExpression
-        ) != nil
-    }
-
     static func prepareTokens(_ normalizedName: String) -> [Token] {
         normalizedName.split(separator: " ").compactMap { token in
-            guard isLatinToken(token) else { return nil }
+            guard NameNormalizer.isLatinToken(token) else { return nil }
             return Token(text: String(token), characters: Array(token))
         }
     }
@@ -44,7 +35,7 @@ enum FuzzyCandidateSearch {
         distance: ([Character], [Character], Int) -> Int?
     ) -> [Candidate] {
         let queryCharacters = Array(normalizedQuery)
-        guard queryCharacters.count >= 5, isLatinToken(normalizedQuery) else { return [] }
+        guard queryCharacters.count >= 5, NameNormalizer.isLatinToken(normalizedQuery) else { return [] }
         let limit = queryCharacters.count < 8 ? 1 : 2
 
         var coveredIDs = Set<String>()
@@ -73,7 +64,7 @@ enum FuzzyCandidateSearch {
                 }
             } else {
                 for token in entry.normalizedName.split(separator: " ") {
-                    guard abs(token.count - queryCharacters.count) <= limit, isLatinToken(token) else { continue }
+                    guard abs(token.count - queryCharacters.count) <= limit, NameNormalizer.isLatinToken(token) else { continue }
                     consider(token, Array(token), entry: entry)
                 }
             }

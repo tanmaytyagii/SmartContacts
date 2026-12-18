@@ -298,3 +298,9 @@ See [Phase2CResults.md](Phase2CResults.md) and [Phase2CMetrics.json](Phase2CMetr
 for the measured comparison, deferred relevant identities, limitations, and
 test results. The default Levenshtein matcher behavior and all fixture labels
 remain unchanged. The new production API is opt-in.
+
+## Phase 3A phonetic evaluation
+
+The evaluator also supports the `phonetic` and `phoneticBenchmark` commands,
+described in [the phonetic evaluation README](../PhoneticPrecision/README.md).
+The existing Phase 2C policy reports reproduce byte-for-byte.

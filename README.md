@@ -4,7 +4,7 @@ SmartContactsCore is a local Swift library for deriving contact search keys and 
 
 ## Architecture and API
 
-The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, `FuzzyMatch`, `OptimalStringAlignment`, `OSAMatcher`, `OSAMatch`, `OSACandidateSet`, and `OSAAmbiguityAssessment`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
+The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, `FuzzyMatch`, `OptimalStringAlignment`, `OSAMatcher`, `OSAMatch`, `OSACandidateSet`, `OSAAmbiguityAssessment`, `PhoneticEncoder`, `PhoneticMatcher`, and `PhoneticMatch`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
 
 A `ContactRecord` holds an original display name and a caller-supplied stable string identifier. Distinct identifiers can share a display name. A `SearchResult` contains the original record and its strongest `MatchType`.
 
@@ -172,6 +172,58 @@ See [Phase 2C evaluation results](Evaluation/FuzzyPrecision/Phase2CResults.md)
 for quality comparisons, matched-preprocessing benchmarks, and pending
 engineering decisions.
 
+## Opt-in Latin-script Indian-name phonetic matching
+
+`PhoneticMatcher.search(_:in:)` retrieves whole-token spelling variants
+using a deterministic key from `PhoneticEncoder`. It shares the immutable
+`ContactSearchIndex` and `NameNormalizer` with the other search stages.
+
+```swift
+let index = ContactSearchIndex(contacts: [
+    ContactRecord(id: "c-01", displayName: "Pooja"),
+    ContactRecord(id: "c-02", displayName: "Shivam"),
+    ContactRecord(id: "c-03", displayName: "Vikram")
+])
+
+let shorter = PhoneticMatcher.search("Puja", in: index)
+// Pooja, matchedToken "pooja", phoneticKey "puja"
+
+let phonetic = PhoneticMatcher.search("Shiwam", in: index)
+let osa = OSAMatcher.search("Shiwam", in: index)
+// Both expose their independent matching evidence for Shivam.
+```
+
+The conservative key rules were selected on a labeled synthetic development
+set and fixed before scoring the independent Phase 3A held-out name families.
+
+| Transformation | Examples |
+|---|---|
+| Normalize using the existing NameNormalizer | `PÓÓJA` → `pooja` |
+| Collapse repeated vowel runs | `aa` → `a`, `ee/ii` → `i`, `oo/uu` → `u` |
+| Fold w to v | `Shiwam` → `shivam`, `Wikram` → `vikram` |
+| Fold terminal ay to ai | `Tanmay` → `tanmai` |
+
+Only one normalized Latin token is eligible. Both input and resulting key
+must contain at least four Swift Characters; multiword, digit-containing,
+mixed-script and unsupported-script queries abstain. The single pass
+preserves single vowel qualities, aspiration, remaining consonants,
+doubled consonants and Latin letters retained by NameNormalizer. The existing
+accent-folding policy can already collapse distinctions in technical
+Romanization, including marked consonants and vowel lengths.
+
+A key is mathematical spelling-equivalence evidence. The explicit rules can
+map distinct synthetic identities to one key, so results retain their original
+IDs and display names. All covered exact/partial IDs are excluded. Within
+each result, the lexically earliest eligible matched token is selected;
+results sort by normalized display name, identifier, matched token and
+display-name UTF-8 bytes, with one result per identifier. Phonetic evidence
+remains available whenever OSA independently finds the same contact.
+
+The matcher currently derives keys on demand from the index's normalized
+names. Phase 3A also benchmarks an evaluation-only key-bucket prototype.
+See [Phase 3A results](Evaluation/PhoneticPrecision/Phase3AResults.md) for
+the quality, collision and cache cost measurements and the recommendation.
+
 ## Build and test
 
 Run the following in zsh or Bash from the package root. These are the commands verified on Apple silicon with macOS 26.2 and Swift 6.3.3 from Apple’s Command Line Tools. The shell variables and search paths apply only to these commands, and caches stay under `.build`.
@@ -197,7 +249,7 @@ Run the following in zsh or Bash from the package root. These are the commands v
 )
 ```
 
-`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 2C passed both debug and release configurations.
+`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 3A passed both debug and release configurations (134 tests each).
 
 ## Limits and pending verification
 
@@ -206,4 +258,5 @@ Run the following in zsh or Bash from the package root. These are the commands v
 - Multiword queries match contiguous text in name order. Browsing an unfiltered collection is a separate responsibility.
 - Snapshot refresh rebuilds the whole collection. The candidate scan is linear in the number of records, and broad queries can spend additional time sorting matches.
 - Fuzzy search scans the snapshot and evaluates eligible whole tokens. It can miss plausible variants that exceed the edit budget and can include unrelated names within it. OSA recovers transpositions but still relies on lexical similarity. The ambiguity assessment preserves additional candidates for future ranking. The best token per identifier represents each candidate; alternate token evidence is currently unavailable.
+- Phonetic keys cover a small Romanization-variation subset and can collide. Broader consonant or vowel mergers require separate evaluation; final cross-stage ranking is pending.
 - The package manifest declares a provisional iOS 18 target and a macOS 14 minimum. Verification so far covers macOS 26.2 on Apple silicon. XCTest and iOS build and test verification remain pending until full Xcode is available.

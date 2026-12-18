@@ -125,7 +125,7 @@ private struct ResearchJudgment: Encodable {
     let falseNegativeIDs: [String: [String]]
 }
 
-private struct ResearchMetrics: Encodable {
+struct ResearchMetrics: Encodable {
     let queries: Int
     let answerableQueries: Int
     let noMatchQueries: Int
@@ -139,34 +139,40 @@ private struct ResearchMetrics: Encodable {
     let noMatchRejectionRate: Double?
     let averageCandidates: Double?
 
-    init(rows: [ResearchJudgment], policy: ResearchPolicy, contactCount: Int) {
+    fileprivate init(rows: [ResearchJudgment], policy: ResearchPolicy, contactCount: Int) {
+        self.init(rankings: rows.map {
+            (expected: Set($0.fixture.expectedIDs), returned: $0.hits[policy.rawValue]!.map(\.id))
+        }, contactCount: contactCount)
+    }
+
+    init(rankings: [(expected: Set<String>, returned: [String])], contactCount: Int) {
         var counts = Counts()
         var firstHits = 0
         var answerable = 0
         var abstentions = 0
         var precisionAt5 = Average()
         var recallAt5 = Average()
-        for row in rows {
-            let expected = Set(row.fixture.expectedIDs)
-            let hits = row.hits[policy.rawValue]!
-            let trueHits = hits.filter { expected.contains($0.id) }.count
+        for row in rankings {
+            let expected = row.expected
+            let hits = row.returned
+            let trueHits = hits.filter { expected.contains($0) }.count
             let falseHits = hits.count - trueHits
             counts.add(Counts(tp: trueHits, fp: falseHits, fn: expected.count - trueHits,
                               tn: contactCount - expected.count - falseHits))
-            let firstFive = hits.prefix(5).filter { expected.contains($0.id) }.count
+            let firstFive = hits.prefix(5).filter { expected.contains($0) }.count
             // Standard P@5 uses five slots, even when a matcher returns fewer.
             precisionAt5.add(Double(firstFive) / 5)
             if expected.isEmpty {
                 if hits.isEmpty { abstentions += 1 }
             } else {
                 answerable += 1
-                if let first = hits.first, expected.contains(first.id) { firstHits += 1 }
+                if let first = hits.first, expected.contains(first) { firstHits += 1 }
                 recallAt5.add(ratio(firstFive, expected.count))
             }
         }
-        queries = rows.count
+        queries = rankings.count
         answerableQueries = answerable
-        noMatchQueries = rows.count - answerable
+        noMatchQueries = rankings.count - answerable
         self.counts = counts
         precision = counts.precision
         recall = counts.recall
@@ -174,8 +180,8 @@ private struct ResearchMetrics: Encodable {
         top1Accuracy = ratio(firstHits, answerable)
         self.precisionAt5 = precisionAt5.value
         self.recallAt5 = recallAt5.value
-        noMatchRejectionRate = ratio(abstentions, rows.count - answerable)
-        averageCandidates = ratio(counts.tp + counts.fp, rows.count)
+        noMatchRejectionRate = ratio(abstentions, rankings.count - answerable)
+        averageCandidates = ratio(counts.tp + counts.fp, rankings.count)
     }
 }
 
@@ -188,11 +194,11 @@ private struct ResearchReport: Encodable {
     let evaluations: [ResearchJudgment]
 }
 
-private func loadFixture(_ path: String) throws -> Fixture {
+func loadFixture(_ path: String) throws -> Fixture {
     try JSONDecoder().decode(Fixture.self, from: Data(contentsOf: URL(fileURLWithPath: path)))
 }
 
-private func writeJSON(_ value: some Encodable, to path: String) throws {
+func writeJSON(_ value: some Encodable, to path: String) throws {
     let encoder = JSONEncoder()
     encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
     try encoder.encode(value).write(to: URL(fileURLWithPath: path), options: .atomic)
@@ -283,25 +289,18 @@ private struct BenchmarkReport: Encodable {
     let peakRSSIncreaseMiB: Double
 }
 
-private func peakRSS() -> Double {
+func peakRSS() -> Double {
     var usage = rusage()
     precondition(getrusage(RUSAGE_SELF, &usage) == 0)
     return Double(usage.ru_maxrss) / (1024 * 1024)
 }
 
-private func milliseconds(_ duration: Duration) -> Double {
+func milliseconds(_ duration: Duration) -> Double {
     let components = duration.components
     return Double(components.seconds) * 1000 + Double(components.attoseconds) / 1e15
 }
 
-func runBenchmark(arguments: [String]) throws {
-    guard (4...5).contains(arguments.count), let size = Int(arguments[1]), size > 0,
-          let policy = ResearchPolicy(rawValue: arguments[2]) else {
-        fatalError("Usage: FuzzyPrecision benchmark <development-fixture> <count> <policy> <report> [plain|prepared]")
-    }
-    let preparationStrategy = arguments.count == 5 ? arguments[4] : (policy.needsOSA ? "prepared" : "plain")
-    precondition(["plain", "prepared"].contains(preparationStrategy))
-    let fixture = try loadFixture(arguments[0])
+func syntheticBenchmarkContacts(_ fixture: Fixture, size: Int) -> [ContactRecord] {
     let names = fixture.contacts.map { $0.displayName.split(separator: " ") }
     let first = Array(Set(names.compactMap { $0.first.map(String.init) })).sorted()
     let last = Array(Set(names.compactMap { $0.last.map(String.init) })).sorted()
@@ -312,11 +311,22 @@ func runBenchmark(arguments: [String]) throws {
         state = state &* 6364136223846793005 &+ 1442695040888963407
         return Int((state >> 32) % UInt64(bound))
     }
-    let contacts = (0..<size).map { offset -> ContactRecord in
+    return (0..<size).map { offset -> ContactRecord in
         let name = offset < fixture.contacts.count ? fixture.contacts[offset].displayName
             : "\(first[random(first.count)]) \(last[random(last.count)])"
         return ContactRecord(id: "bench-\(offset)", displayName: name)
     }
+}
+
+func runBenchmark(arguments: [String]) throws {
+    guard (4...5).contains(arguments.count), let size = Int(arguments[1]), size > 0,
+          let policy = ResearchPolicy(rawValue: arguments[2]) else {
+        fatalError("Usage: FuzzyPrecision benchmark <development-fixture> <count> <policy> <report> [plain|prepared]")
+    }
+    let preparationStrategy = arguments.count == 5 ? arguments[4] : (policy.needsOSA ? "prepared" : "plain")
+    precondition(["plain", "prepared"].contains(preparationStrategy))
+    let fixture = try loadFixture(arguments[0])
+    let contacts = syntheticBenchmarkContacts(fixture, size: size)
     let queries = ["Dharmendra", "Sacheen", "Maneesh", "Pranaq", "Neha", "Florizenne",
                    "Chaterjee", "Chandrakanta", "Prakaso", "Gurprit", "Aishwaryo", "Prakash"]
     let clock = ContinuousClock()

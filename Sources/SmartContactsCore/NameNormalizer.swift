@@ -23,4 +23,11 @@ public enum NameNormalizer {
             .joined(separator: " ")
             .precomposedStringWithCanonicalMapping
     }
+
+    static func isLatinToken(_ text: some StringProtocol) -> Bool {
+        text.range(
+            of: #"\A(?:[\p{L}&&\p{sc=Latin}][\p{M}&&\p{scx=Latin}]*)+\z"#,
+            options: .regularExpression
+        ) != nil
+    }
 }

@@ -1,0 +1,1836 @@
+{
+  "benchmarks": [
+    {
+      "averageCandidates": 1,
+      "contacts": 100,
+      "maximumCandidates": 2,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.1057505,
+      "mode": "cachedPhonetic",
+      "p95Milliseconds": 0.116792,
+      "peakRSSIncreaseMiB": 1.453125,
+      "peakRSSMiB": 8,
+      "preparationMilliseconds": 3.052042,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1.5,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.4722084999999998,
+      "mode": "combined",
+      "p95Milliseconds": 1.542875,
+      "peakRSSIncreaseMiB": 1.421875,
+      "peakRSSMiB": 7.96875,
+      "preparationMilliseconds": 1.306292,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 100,
+      "encodedTokens": 188,
+      "encodingTokens": 200,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 5.521455,
+      "medianMilliseconds": 1.104291,
+      "mode": "encoding",
+      "p95Milliseconds": 1.1165,
+      "peakRSSIncreaseMiB": 1.578125,
+      "peakRSSMiB": 8.125,
+      "preparationMilliseconds": 1.499625,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.722896,
+      "mode": "levenshtein",
+      "p95Milliseconds": 0.822584,
+      "peakRSSIncreaseMiB": 1.234375,
+      "peakRSSMiB": 7.78125,
+      "preparationMilliseconds": 2.064333,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.9166666666666666,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.8159585,
+      "mode": "osa",
+      "p95Milliseconds": 0.919584,
+      "peakRSSIncreaseMiB": 1.25,
+      "peakRSSMiB": 7.796875,
+      "preparationMilliseconds": 1.304084,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1,
+      "contacts": 100,
+      "maximumCandidates": 2,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.9210205,
+      "mode": "phonetic",
+      "p95Milliseconds": 1.082417,
+      "peakRSSIncreaseMiB": 1.296875,
+      "peakRSSMiB": 7.859375,
+      "preparationMilliseconds": 1.507334,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1.9166666666666667,
+      "contacts": 100,
+      "maximumCandidates": 4,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.108667,
+      "mode": "soundex",
+      "p95Milliseconds": 0.123834,
+      "peakRSSIncreaseMiB": 1.15625,
+      "peakRSSMiB": 7.703125,
+      "preparationMilliseconds": 2.626166,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 11.5,
+      "contacts": 1000,
+      "maximumCandidates": 36,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.2131245000000002,
+      "mode": "cachedPhonetic",
+      "p95Milliseconds": 1.299875,
+      "peakRSSIncreaseMiB": 2.90625,
+      "peakRSSMiB": 9.484375,
+      "preparationMilliseconds": 20.82175,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 17.833333333333332,
+      "contacts": 1000,
+      "maximumCandidates": 63,
+      "measuredRounds": 5,
+      "medianMilliseconds": 14.561771499999999,
+      "mode": "combined",
+      "p95Milliseconds": 18.040875,
+      "peakRSSIncreaseMiB": 2.109375,
+      "peakRSSMiB": 8.6875,
+      "preparationMilliseconds": 4.168583,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 1000,
+      "encodedTokens": 1846,
+      "encodingTokens": 2000,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 6.8566455,
+      "medianMilliseconds": 13.713291,
+      "mode": "encoding",
+      "p95Milliseconds": 13.738542,
+      "peakRSSIncreaseMiB": 4.96875,
+      "peakRSSMiB": 11.546875,
+      "preparationMilliseconds": 8.9065,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 9.583333333333334,
+      "contacts": 1000,
+      "maximumCandidates": 27,
+      "measuredRounds": 5,
+      "medianMilliseconds": 6.235208,
+      "mode": "levenshtein",
+      "p95Milliseconds": 7.863542,
+      "peakRSSIncreaseMiB": 1.65625,
+      "peakRSSMiB": 8.234375,
+      "preparationMilliseconds": 3.918334,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.833333333333334,
+      "contacts": 1000,
+      "maximumCandidates": 28,
+      "measuredRounds": 5,
+      "medianMilliseconds": 6.715249999999999,
+      "mode": "osa",
+      "p95Milliseconds": 7.013208,
+      "peakRSSIncreaseMiB": 1.671875,
+      "peakRSSMiB": 8.25,
+      "preparationMilliseconds": 5.174833,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 11.5,
+      "contacts": 1000,
+      "maximumCandidates": 36,
+      "measuredRounds": 5,
+      "medianMilliseconds": 8.137896,
+      "mode": "phonetic",
+      "p95Milliseconds": 8.455875,
+      "peakRSSIncreaseMiB": 1.828125,
+      "peakRSSMiB": 8.40625,
+      "preparationMilliseconds": 4.197791,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 22.166666666666668,
+      "contacts": 1000,
+      "maximumCandidates": 90,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.0360415,
+      "mode": "soundex",
+      "p95Milliseconds": 1.104917,
+      "peakRSSIncreaseMiB": 2.703125,
+      "peakRSSMiB": 9.28125,
+      "preparationMilliseconds": 12.7835,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 114.5,
+      "contacts": 10000,
+      "maximumCandidates": 333,
+      "measuredRounds": 5,
+      "medianMilliseconds": 10.163792,
+      "mode": "cachedPhonetic",
+      "p95Milliseconds": 11.7245,
+      "peakRSSIncreaseMiB": 16.703125,
+      "peakRSSMiB": 23.421875,
+      "preparationMilliseconds": 208.040625,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 188.58333333333334,
+      "contacts": 10000,
+      "maximumCandidates": 684,
+      "measuredRounds": 5,
+      "medianMilliseconds": 151.980062,
+      "mode": "combined",
+      "p95Milliseconds": 172.995542,
+      "peakRSSIncreaseMiB": 5.5625,
+      "peakRSSMiB": 12.28125,
+      "preparationMilliseconds": 33.769166,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 10000,
+      "encodedTokens": 18482,
+      "encodingTokens": 20000,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 5.80845,
+      "medianMilliseconds": 116.169,
+      "mode": "encoding",
+      "p95Milliseconds": 125.489875,
+      "peakRSSIncreaseMiB": 39.609375,
+      "peakRSSMiB": 46.328125,
+      "preparationMilliseconds": 69.588291,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 111.5,
+      "contacts": 10000,
+      "maximumCandidates": 351,
+      "measuredRounds": 5,
+      "medianMilliseconds": 64.98135450000001,
+      "mode": "levenshtein",
+      "p95Milliseconds": 77.993958,
+      "peakRSSIncreaseMiB": 4.875,
+      "peakRSSMiB": 11.59375,
+      "preparationMilliseconds": 39.089791,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 122.41666666666667,
+      "contacts": 10000,
+      "maximumCandidates": 351,
+      "measuredRounds": 5,
+      "medianMilliseconds": 68.29683299999999,
+      "mode": "osa",
+      "p95Milliseconds": 80.358709,
+      "peakRSSIncreaseMiB": 4.90625,
+      "peakRSSMiB": 11.625,
+      "preparationMilliseconds": 32.382208,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 114.5,
+      "contacts": 10000,
+      "maximumCandidates": 333,
+      "measuredRounds": 5,
+      "medianMilliseconds": 83.6213125,
+      "mode": "phonetic",
+      "p95Milliseconds": 96.419834,
+      "peakRSSIncreaseMiB": 4.84375,
+      "peakRSSMiB": 11.5625,
+      "preparationMilliseconds": 33.435666,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 242.41666666666666,
+      "contacts": 10000,
+      "maximumCandidates": 985,
+      "measuredRounds": 5,
+      "medianMilliseconds": 9.907354,
+      "mode": "soundex",
+      "p95Milliseconds": 11.638792,
+      "peakRSSIncreaseMiB": 16.359375,
+      "peakRSSMiB": 23.078125,
+      "preparationMilliseconds": 119.729292,
+      "queries": [
+        "Pooja",
+        "Puja",
+        "Gita",
+        "Shiwam",
+        "Wikram",
+        "Tanmai",
+        "Winapani",
+        "Kapur",
+        "Geetaa",
+        "Kharan",
+        "Zorvian",
+        "Aarti"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    }
+  ],
+  "checkpoint": "7cd2b701e41e88a284674a4e45c75dda0295352a",
+  "preliminary": {
+    "dataset": "development",
+    "selected": "conservative",
+    "strategies": {
+      "broad": {
+        "collidingPairs": 22,
+        "collisionPairRate": 0.0036036036036036037,
+        "encodedDistinctTokens": 111,
+        "extraFP": 18,
+        "extraTP": 18,
+        "fn": 6,
+        "fp": 31,
+        "precision": 0.5079365079365079,
+        "recall": 0.8421052631578947,
+        "tokensInCollisionBuckets": 35,
+        "tp": 32,
+        "violatedDistinctions": 3
+      },
+      "conservative": {
+        "collidingPairs": 3,
+        "collisionPairRate": 0.0004497751124437781,
+        "encodedDistinctTokens": 116,
+        "extraFP": 3,
+        "extraTP": 19,
+        "fn": 5,
+        "fp": 4,
+        "precision": 0.8918918918918919,
+        "recall": 0.868421052631579,
+        "tokensInCollisionBuckets": 6,
+        "tp": 33,
+        "violatedDistinctions": 0
+      },
+      "lengthOnly": {
+        "collidingPairs": 3,
+        "collisionPairRate": 0.0004497751124437781,
+        "encodedDistinctTokens": 116,
+        "extraFP": 3,
+        "extraTP": 16,
+        "fn": 17,
+        "fp": 4,
+        "precision": 0.84,
+        "recall": 0.5526315789473685,
+        "tokensInCollisionBuckets": 6,
+        "tp": 21,
+        "violatedDistinctions": 0
+      },
+      "soundex": {
+        "collidingPairs": 84,
+        "collisionPairRate": 0.012168622338113864,
+        "encodedDistinctTokens": 118,
+        "extraFP": 188,
+        "extraTP": 17,
+        "fn": 11,
+        "fp": 232,
+        "precision": 0.10424710424710425,
+        "recall": 0.7105263157894737,
+        "tokensInCollisionBuckets": 85,
+        "tp": 27,
+        "violatedDistinctions": 3
+      }
+    }
+  },
+  "quality": {
+    "development": {
+      "additionalFalsePositiveBeyondOSA": 3,
+      "additionalPairs": [
+        {
+          "classification": "relevant",
+          "contactID": "development-c001",
+          "displayName": "Puja Tiwari",
+          "key": "puja",
+          "matchedToken": "puja",
+          "query": "Pooja",
+          "queryID": "development-q001"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c002",
+          "displayName": "Puja Tiwari",
+          "key": "puja",
+          "matchedToken": "puja",
+          "query": "Pooja",
+          "queryID": "development-q001"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c004",
+          "displayName": "Poojaa Lall",
+          "key": "puja",
+          "matchedToken": "poojaa",
+          "query": "Puja",
+          "queryID": "development-q003"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c014",
+          "displayName": "Geeta Sethi",
+          "key": "gita",
+          "matchedToken": "geeta",
+          "query": "Gita",
+          "queryID": "development-q010"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c017",
+          "displayName": "Meera Vyas",
+          "key": "mira",
+          "matchedToken": "meera",
+          "query": "Mira",
+          "queryID": "development-q012"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c023",
+          "displayName": "Sandeep Kamat",
+          "key": "sandip",
+          "matchedToken": "sandeep",
+          "query": "Sandip",
+          "queryID": "development-q016"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c026",
+          "displayName": "Neelam Nanda",
+          "key": "nilam",
+          "matchedToken": "neelam",
+          "query": "Nilam",
+          "queryID": "development-q019"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c027",
+          "displayName": "Neelam Nanda",
+          "key": "nilam",
+          "matchedToken": "neelam",
+          "query": "Nilam",
+          "queryID": "development-q019"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c033",
+          "displayName": "Vijay Rao",
+          "key": "vijai",
+          "matchedToken": "vijay",
+          "query": "Veejay",
+          "queryID": "development-q024"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c036",
+          "displayName": "Ajay Vyas",
+          "key": "ajai",
+          "matchedToken": "ajay",
+          "query": "Ajai",
+          "queryID": "development-q025"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c039",
+          "displayName": "Vaani Patil",
+          "key": "vani",
+          "matchedToken": "vaani",
+          "query": "Wani",
+          "queryID": "development-q027"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c039",
+          "displayName": "Vaani Patil",
+          "key": "vani",
+          "matchedToken": "vaani",
+          "query": "Vani",
+          "queryID": "development-q028"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c042",
+          "displayName": "Veenapani Sethi",
+          "key": "vinapani",
+          "matchedToken": "veenapani",
+          "query": "Winapani",
+          "queryID": "development-q030"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c042",
+          "displayName": "Veenapani Sethi",
+          "key": "vinapani",
+          "matchedToken": "veenapani",
+          "query": "Vinapaani",
+          "queryID": "development-q031"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c045",
+          "displayName": "Harish Sethi",
+          "key": "harish",
+          "matchedToken": "harish",
+          "query": "Hareesh",
+          "queryID": "development-q033"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c048",
+          "displayName": "Dheeraj Vyas",
+          "key": "dhiraj",
+          "matchedToken": "dheeraj",
+          "query": "Dhiraj",
+          "queryID": "development-q036"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c051",
+          "displayName": "Pritam Barua",
+          "key": "pritam",
+          "matchedToken": "pritam",
+          "query": "Preetam",
+          "queryID": "development-q038"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c052",
+          "displayName": "Pritam Barua",
+          "key": "pritam",
+          "matchedToken": "pritam",
+          "query": "Preetam",
+          "queryID": "development-q038"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c055",
+          "displayName": "Isha Mishra",
+          "key": "isha",
+          "matchedToken": "isha",
+          "query": "Eesha",
+          "queryID": "development-q040"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c057",
+          "displayName": "Ishaa Chavan",
+          "key": "isha",
+          "matchedToken": "ishaa",
+          "query": "Eesha",
+          "queryID": "development-q040"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c076",
+          "displayName": "Mohit Kapoor",
+          "key": "kapur",
+          "matchedToken": "kapoor",
+          "query": "Kapur",
+          "queryID": "development-q056"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c077",
+          "displayName": "Mohit Kapoor",
+          "key": "kapur",
+          "matchedToken": "kapoor",
+          "query": "Kapur",
+          "queryID": "development-q056"
+        }
+      ],
+      "additionalRelevantBeyondOSA": 19,
+      "collisionStats": {
+        "phonetic": {
+          "collidingPairs": 3,
+          "collisionBucketTokenRate": 0.05172413793103448,
+          "collisionBuckets": {
+            "isha": [
+              "isha",
+              "ishaa"
+            ],
+            "lakshmi": [
+              "lakshmi",
+              "lakshmii"
+            ],
+            "puja": [
+              "poojaa",
+              "puja"
+            ]
+          },
+          "collisionPairRate": 0.0004497751124437781,
+          "distinctKeys": 113,
+          "distinctTokens": 123,
+          "encodedDistinctTokens": 116,
+          "tokensInCollisionBuckets": 6
+        },
+        "soundex": {
+          "collidingPairs": 84,
+          "collisionBucketTokenRate": 0.7203389830508474,
+          "collisionBuckets": {
+            "A200": [
+              "ajay",
+              "ajaya",
+              "ajoy"
+            ],
+            "A220": [
+              "akash",
+              "akesh",
+              "akhaash"
+            ],
+            "A630": [
+              "arati",
+              "arthi",
+              "arti"
+            ],
+            "B300": [
+              "bedi",
+              "bhat",
+              "bhatia"
+            ],
+            "B400": [
+              "bala",
+              "bela",
+              "bhala"
+            ],
+            "C400": [
+              "chahla",
+              "chawla",
+              "chowla"
+            ],
+            "D620": [
+              "deeraj",
+              "dheeraj",
+              "dheraj"
+            ],
+            "G300": [
+              "geeta",
+              "getha",
+              "goti"
+            ],
+            "H620": [
+              "harish",
+              "harishh"
+            ],
+            "I200": [
+              "isha",
+              "ishaa"
+            ],
+            "K160": [
+              "kapoor",
+              "kapoori",
+              "kapor"
+            ],
+            "K650": [
+              "karan",
+              "kharan",
+              "kiran"
+            ],
+            "L250": [
+              "lakshma",
+              "lakshmi",
+              "lakshmii"
+            ],
+            "M600": [
+              "meera",
+              "mera",
+              "mihra"
+            ],
+            "N450": [
+              "neelam",
+              "nelam",
+              "nilham"
+            ],
+            "P200": [
+              "poojaa",
+              "puja",
+              "pujha"
+            ],
+            "P400": [
+              "pilai",
+              "pillai",
+              "pillau"
+            ],
+            "P635": [
+              "pratham",
+              "pritam",
+              "pritan"
+            ],
+            "S150": [
+              "shivam",
+              "shivani",
+              "sivam"
+            ],
+            "S300": [
+              "sethi",
+              "sood",
+              "suhd"
+            ],
+            "S531": [
+              "sandeep",
+              "sandeepa",
+              "sandhap"
+            ],
+            "T500": [
+              "tanmay",
+              "tanmayi",
+              "tanmi"
+            ],
+            "T600": [
+              "tara",
+              "tera",
+              "thara",
+              "tiwari"
+            ],
+            "V200": [
+              "vijay",
+              "vijaya",
+              "vyas"
+            ],
+            "V253": [
+              "vishwanat",
+              "vishwanath",
+              "viswanath"
+            ],
+            "V265": [
+              "vikaram",
+              "vikram",
+              "vikrant"
+            ],
+            "V500": [
+              "vaani",
+              "vanya"
+            ],
+            "V515": [
+              "vanapani",
+              "veenapani",
+              "veenaphani"
+            ],
+            "V650": [
+              "varma",
+              "vharma",
+              "virma"
+            ]
+          },
+          "collisionPairRate": 0.012168622338113864,
+          "distinctKeys": 62,
+          "distinctTokens": 123,
+          "encodedDistinctTokens": 118,
+          "tokensInCollisionBuckets": 85
+        }
+      },
+      "contactCount": 199,
+      "distinctAdditionalFalsePositiveIDs": 3,
+      "distinctAdditionalRelevantIDs": 17,
+      "eligible": {
+        "combined": {
+          "answerableQueries": 34,
+          "averageCandidates": 1.144736842105263,
+          "counts": {
+            "fn": 3,
+            "fp": 52,
+            "tn": 15034,
+            "tp": 35
+          },
+          "falsePositiveRate": 0.0034469044146891157,
+          "noMatchQueries": 42,
+          "noMatchRejectionRate": 0.4523809523809524,
+          "precision": 0.40229885057471265,
+          "precisionAt5": 0.09210526315789479,
+          "queries": 76,
+          "recall": 0.9210526315789473,
+          "recallAt5": 0.9117647058823529,
+          "top1Accuracy": 0.6764705882352942
+        },
+        "levenshtein": {
+          "answerableQueries": 34,
+          "averageCandidates": 0.8421052631578947,
+          "counts": {
+            "fn": 22,
+            "fp": 48,
+            "tn": 15038,
+            "tp": 16
+          },
+          "falsePositiveRate": 0.0031817579212514917,
+          "noMatchQueries": 42,
+          "noMatchRejectionRate": 0.5,
+          "precision": 0.25,
+          "precisionAt5": 0.04210526315789474,
+          "queries": 76,
+          "recall": 0.42105263157894735,
+          "recallAt5": 0.47058823529411764,
+          "top1Accuracy": 0.4117647058823529
+        },
+        "osa": {
+          "answerableQueries": 34,
+          "averageCandidates": 0.8552631578947368,
+          "counts": {
+            "fn": 22,
+            "fp": 49,
+            "tn": 15037,
+            "tp": 16
+          },
+          "falsePositiveRate": 0.0032480445446108975,
+          "noMatchQueries": 42,
+          "noMatchRejectionRate": 0.5,
+          "precision": 0.24615384615384617,
+          "precisionAt5": 0.04210526315789474,
+          "queries": 76,
+          "recall": 0.42105263157894735,
+          "recallAt5": 0.47058823529411764,
+          "top1Accuracy": 0.38235294117647056
+        },
+        "phonetic": {
+          "answerableQueries": 34,
+          "averageCandidates": 0.4868421052631579,
+          "counts": {
+            "fn": 5,
+            "fp": 4,
+            "tn": 15082,
+            "tp": 33
+          },
+          "falsePositiveRate": 0.00026514649343762427,
+          "noMatchQueries": 42,
+          "noMatchRejectionRate": 0.9285714285714286,
+          "precision": 0.8918918918918919,
+          "precisionAt5": 0.08684210526315794,
+          "queries": 76,
+          "recall": 0.868421052631579,
+          "recallAt5": 0.8529411764705882,
+          "top1Accuracy": 0.8529411764705882
+        },
+        "soundex": {
+          "answerableQueries": 34,
+          "averageCandidates": 3.4078947368421053,
+          "counts": {
+            "fn": 11,
+            "fp": 232,
+            "tn": 14854,
+            "tp": 27
+          },
+          "falsePositiveRate": 0.015378496619382209,
+          "noMatchQueries": 42,
+          "noMatchRejectionRate": 0.14285714285714285,
+          "precision": 0.10424710424710425,
+          "precisionAt5": 0.06578947368421055,
+          "queries": 76,
+          "recall": 0.7105263157894737,
+          "recallAt5": 0.6176470588235294,
+          "top1Accuracy": 0.38235294117647056
+        }
+      },
+      "gated": {
+        "combined": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 398,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "levenshtein": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 398,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "osa": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 398,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "phonetic": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 398,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "soundex": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 398,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        }
+      },
+      "preservedDistinctionViolations": 0,
+      "queryCount": 79,
+      "unsupportedScript": {
+        "combined": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 199,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "levenshtein": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 199,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "osa": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 199,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "phonetic": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 199,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "soundex": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 199,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        }
+      }
+    },
+    "held-out": {
+      "additionalFalsePositiveBeyondOSA": 3,
+      "additionalPairs": [
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c003",
+          "displayName": "Vishaal Lad",
+          "key": "vishal",
+          "matchedToken": "vishaal",
+          "query": "Wishal",
+          "queryID": "held-out-q001"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c012",
+          "displayName": "Vasudew Inamdar",
+          "key": "vasudev",
+          "matchedToken": "vasudew",
+          "query": "Waasudev",
+          "queryID": "held-out-q008"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c014",
+          "displayName": "Suveer Tendulkar",
+          "key": "suvir",
+          "matchedToken": "suveer",
+          "query": "Suvir",
+          "queryID": "held-out-q010"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c017",
+          "displayName": "Navneet Kaleesh",
+          "key": "navnit",
+          "matchedToken": "navneet",
+          "query": "Navnit",
+          "queryID": "held-out-q012"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c020",
+          "displayName": "Naveen Dixit",
+          "key": "navin",
+          "matchedToken": "naveen",
+          "query": "Navin",
+          "queryID": "held-out-q014"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c023",
+          "displayName": "Raveena Khadse",
+          "key": "ravina",
+          "matchedToken": "raveena",
+          "query": "Ravina",
+          "queryID": "held-out-q016"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c030",
+          "displayName": "Sangeeta Dixit",
+          "key": "sangita",
+          "matchedToken": "sangeeta",
+          "query": "Sangita",
+          "queryID": "held-out-q021"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c033",
+          "displayName": "Suneeta Dixit",
+          "key": "sunita",
+          "matchedToken": "suneeta",
+          "query": "Sunita",
+          "queryID": "held-out-q023"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c036",
+          "displayName": "Reema Chandna",
+          "key": "rima",
+          "matchedToken": "reema",
+          "query": "Rima",
+          "queryID": "held-out-q025"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c039",
+          "displayName": "Roopa Soman",
+          "key": "rupa",
+          "matchedToken": "roopa",
+          "query": "Rupa",
+          "queryID": "held-out-q027"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c042",
+          "displayName": "Roopali Kaleesh",
+          "key": "rupali",
+          "matchedToken": "roopali",
+          "query": "Rupali",
+          "queryID": "held-out-q029"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c045",
+          "displayName": "Madhavee Pande",
+          "key": "madhavi",
+          "matchedToken": "madhavee",
+          "query": "Madhavi",
+          "queryID": "held-out-q031"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c048",
+          "displayName": "Pradeep Khadse",
+          "key": "pradip",
+          "matchedToken": "pradeep",
+          "query": "Pradip",
+          "queryID": "held-out-q034"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c069",
+          "displayName": "Tushar Desaai",
+          "key": "desai",
+          "matchedToken": "desaai",
+          "query": "Desay",
+          "queryID": "held-out-q047"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c080",
+          "displayName": "Lehar Mule",
+          "key": "mule",
+          "matchedToken": "mule",
+          "query": "Moole",
+          "queryID": "held-out-q056"
+        }
+      ],
+      "additionalRelevantBeyondOSA": 12,
+      "collisionStats": {
+        "phonetic": {
+          "collidingPairs": 4,
+          "collisionBucketTokenRate": 0.06956521739130435,
+          "collisionBuckets": {
+            "chitra": [
+              "chitra",
+              "chitraa"
+            ],
+            "desai": [
+              "desaai",
+              "desai"
+            ],
+            "vasudev": [
+              "vasudev",
+              "vasudew"
+            ],
+            "vishal": [
+              "vishaal",
+              "vishal"
+            ]
+          },
+          "collisionPairRate": 0.0006102212051868803,
+          "distinctKeys": 111,
+          "distinctTokens": 117,
+          "encodedDistinctTokens": 115,
+          "tokensInCollisionBuckets": 8
+        },
+        "soundex": {
+          "collidingPairs": 82,
+          "collisionBucketTokenRate": 0.6869565217391305,
+          "collisionBuckets": {
+            "C360": [
+              "chitra",
+              "chitraa",
+              "citra"
+            ],
+            "D200": [
+              "desaai",
+              "desahi",
+              "desai"
+            ],
+            "K160": [
+              "kavari",
+              "kaveri",
+              "khaveri"
+            ],
+            "K400": [
+              "kohla",
+              "kohli",
+              "koli"
+            ],
+            "M310": [
+              "madavi",
+              "madhava",
+              "madhavee"
+            ],
+            "M400": [
+              "molle",
+              "mule",
+              "mulhe"
+            ],
+            "N150": [
+              "naveen",
+              "naveena",
+              "naven"
+            ],
+            "N153": [
+              "navneet",
+              "navnet",
+              "navnith"
+            ],
+            "N650": [
+              "narayan",
+              "narayana",
+              "narayhana"
+            ],
+            "P631": [
+              "pradeep",
+              "pradepa",
+              "pradhiep"
+            ],
+            "R100": [
+              "roopa",
+              "ropa",
+              "rupha"
+            ],
+            "R140": [
+              "roopali",
+              "ropali",
+              "ruphaali"
+            ],
+            "R150": [
+              "raveen",
+              "raveena",
+              "ravena"
+            ],
+            "R153": [
+              "ravindar",
+              "ravinder",
+              "ravindher"
+            ],
+            "R250": [
+              "rachana",
+              "rachani",
+              "rachhana"
+            ],
+            "R500": [
+              "reema",
+              "rema",
+              "rihma",
+              "rina"
+            ],
+            "S160": [
+              "suveer",
+              "suver",
+              "suvhir"
+            ],
+            "S300": [
+              "sheti",
+              "shetty",
+              "shettya"
+            ],
+            "S523": [
+              "sangeeta",
+              "sangeetha",
+              "sangeta"
+            ],
+            "S530": [
+              "suneeta",
+              "suneetha",
+              "suneta"
+            ],
+            "S632": [
+              "shirodhkar",
+              "shirodkar",
+              "shirodker"
+            ],
+            "V230": [
+              "vasuda",
+              "vasudew",
+              "vasudha",
+              "vasudhi"
+            ],
+            "V231": [
+              "vasudeep",
+              "vasudev"
+            ],
+            "V240": [
+              "vishaal",
+              "vishal",
+              "vishul"
+            ],
+            "V540": [
+              "vimal",
+              "vimala",
+              "vimhal"
+            ],
+            "V600": [
+              "vohra",
+              "vohri",
+              "vora"
+            ]
+          },
+          "collisionPairRate": 0.012509534706331045,
+          "distinctKeys": 62,
+          "distinctTokens": 117,
+          "encodedDistinctTokens": 115,
+          "tokensInCollisionBuckets": 79
+        }
+      },
+      "contactCount": 190,
+      "distinctAdditionalFalsePositiveIDs": 3,
+      "distinctAdditionalRelevantIDs": 12,
+      "eligible": {
+        "combined": {
+          "answerableQueries": 28,
+          "averageCandidates": 1.5606060606060606,
+          "counts": {
+            "fn": 3,
+            "fp": 73,
+            "tn": 12434,
+            "tp": 30
+          },
+          "falsePositiveRate": 0.005836731430398976,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.2631578947368421,
+          "precision": 0.2912621359223301,
+          "precisionAt5": 0.09090909090909095,
+          "queries": 66,
+          "recall": 0.9090909090909091,
+          "recallAt5": 0.9285714285714286,
+          "top1Accuracy": 0.6071428571428571
+        },
+        "levenshtein": {
+          "answerableQueries": 28,
+          "averageCandidates": 1.3333333333333333,
+          "counts": {
+            "fn": 15,
+            "fp": 70,
+            "tn": 12437,
+            "tp": 18
+          },
+          "falsePositiveRate": 0.005596865755177101,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.2631578947368421,
+          "precision": 0.20454545454545456,
+          "precisionAt5": 0.05454545454545456,
+          "queries": 66,
+          "recall": 0.5454545454545454,
+          "recallAt5": 0.5,
+          "top1Accuracy": 0.5
+        },
+        "osa": {
+          "answerableQueries": 28,
+          "averageCandidates": 1.3333333333333333,
+          "counts": {
+            "fn": 15,
+            "fp": 70,
+            "tn": 12437,
+            "tp": 18
+          },
+          "falsePositiveRate": 0.005596865755177101,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.2631578947368421,
+          "precision": 0.20454545454545456,
+          "precisionAt5": 0.05454545454545456,
+          "queries": 66,
+          "recall": 0.5454545454545454,
+          "recallAt5": 0.5,
+          "top1Accuracy": 0.5
+        },
+        "phonetic": {
+          "answerableQueries": 28,
+          "averageCandidates": 0.5,
+          "counts": {
+            "fn": 7,
+            "fp": 7,
+            "tn": 12500,
+            "tp": 26
+          },
+          "falsePositiveRate": 0.0005596865755177101,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.8947368421052632,
+          "precision": 0.7878787878787878,
+          "precisionAt5": 0.07878787878787882,
+          "queries": 66,
+          "recall": 0.7878787878787878,
+          "recallAt5": 0.7857142857142857,
+          "top1Accuracy": 0.75
+        },
+        "soundex": {
+          "answerableQueries": 28,
+          "averageCandidates": 2.393939393939394,
+          "counts": {
+            "fn": 11,
+            "fp": 136,
+            "tn": 12371,
+            "tp": 22
+          },
+          "falsePositiveRate": 0.010873910610058367,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.10526315789473684,
+          "precision": 0.13924050632911392,
+          "precisionAt5": 0.06666666666666668,
+          "queries": 66,
+          "recall": 0.6666666666666666,
+          "recallAt5": 0.7142857142857143,
+          "top1Accuracy": 0.5
+        }
+      },
+      "gated": {
+        "combined": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 380,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "levenshtein": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 380,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "osa": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 380,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "phonetic": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 380,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "soundex": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 380,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        }
+      },
+      "preservedDistinctionViolations": 0,
+      "queryCount": 69,
+      "unsupportedScript": {
+        "combined": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 190,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "levenshtein": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 190,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "osa": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 190,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "phonetic": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 190,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        },
+        "soundex": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 190,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 1,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 1
+        }
+      }
+    }
+  },
+  "verification": {
+    "baselineDebugPassed": 116,
+    "baselineReleasePassed": 116,
+    "debugPassed": 134,
+    "failed": 0,
+    "phase2CByteIdentical": true,
+    "releasePassed": 134
+  }
+}
