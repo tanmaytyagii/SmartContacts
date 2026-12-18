@@ -32,13 +32,14 @@ enum FuzzyCandidateSearch {
     static func search(
         _ normalizedQuery: String,
         in index: ContactSearchIndex,
+        excluding knownCoveredIDs: Set<String>? = nil,
         distance: ([Character], [Character], Int) -> Int?
     ) -> [Candidate] {
         let queryCharacters = Array(normalizedQuery)
         guard queryCharacters.count >= 5, NameNormalizer.isLatinToken(normalizedQuery) else { return [] }
         let limit = queryCharacters.count < 8 ? 1 : 2
 
-        var coveredIDs = Set<String>()
+        var coveredIDs = knownCoveredIDs ?? Set<String>()
         var bestByID: [String: Candidate] = [:]
 
         func consider(_ text: some StringProtocol, _ characters: [Character], entry: ContactSearchIndex.Entry) {
@@ -52,7 +53,7 @@ enum FuzzyCandidateSearch {
         for (offset, entry) in index.entries.enumerated() {
             let id = entry.contact.id
             guard !coveredIDs.contains(id) else { continue }
-            if ExactPartialMatcher.matchType(for: entry.normalizedName, query: normalizedQuery) != nil {
+            if knownCoveredIDs == nil, ExactPartialMatcher.matchType(for: entry.normalizedName, query: normalizedQuery) != nil {
                 coveredIDs.insert(id)
                 bestByID.removeValue(forKey: id)
                 continue

@@ -9,12 +9,16 @@ public struct PhoneticMatch: Equatable, Sendable {
 /// Opt-in token-level phonetic retrieval from an immutable contact snapshot.
 public enum PhoneticMatcher {
     public static func search(_ query: String, in index: ContactSearchIndex) -> [PhoneticMatch] {
-        let normalizedQuery = NameNormalizer.normalize(query)
+        searchNormalized(NameNormalizer.normalize(query), in: index)
+    }
+
+    static func searchNormalized(_ normalizedQuery: String, in index: ContactSearchIndex,
+                                 excluding knownCoveredIDs: Set<String>? = nil) -> [PhoneticMatch] {
         guard let queryKey = PhoneticEncoder.encodeNormalized(normalizedQuery) else { return [] }
 
         // Coverage by any record suppresses this identifier. Fuzzy and OSA
         // evidence remains independent from the phonetic retrieval stage.
-        let coveredIDs = Set(index.entries.lazy.filter {
+        let coveredIDs = knownCoveredIDs ?? Set(index.entries.lazy.filter {
             ExactPartialMatcher.matchType(for: $0.normalizedName, query: normalizedQuery) != nil
         }.map { $0.contact.id })
 

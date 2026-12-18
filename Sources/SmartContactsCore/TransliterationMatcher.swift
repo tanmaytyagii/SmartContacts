@@ -18,14 +18,18 @@ public struct TransliterationMatch: Equatable, Sendable {
 /// Opt-in cross-script retrieval over contiguous whole-name token windows.
 public enum TransliterationMatcher {
     public static func search(_ query: String, in index: ContactSearchIndex) -> [TransliterationMatch] {
-        let normalizedQuery = NameNormalizer.normalize(query)
+        searchNormalized(NameNormalizer.normalize(query), in: index)
+    }
+
+    static func searchNormalized(_ normalizedQuery: String, in index: ContactSearchIndex,
+                                 excluding knownCoveredIDs: Set<String>? = nil) -> [TransliterationMatch] {
         let words = normalizedQuery.split(separator: " ").map(String.init)
         let queryTokens = words.compactMap { TransliterationEngine.keys(normalizedToken: $0) }
         guard !words.isEmpty, queryTokens.count == words.count else { return [] }
 
         // Direct coverage by any record suppresses the stable ID. Other
         // retrieval stages, including fuzzy and phonetic, remain independent.
-        let coveredIDs = Set(index.entries.lazy.filter {
+        let coveredIDs = knownCoveredIDs ?? Set(index.entries.lazy.filter {
             ExactPartialMatcher.matchType(for: $0.normalizedName, query: normalizedQuery) != nil
         }.map { $0.contact.id })
 

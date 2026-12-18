@@ -34,9 +34,13 @@ public struct OSACandidateSet: Equatable, Sendable {
 /// Opt-in OSA matching over the same immutable snapshot as FuzzyMatcher.
 public enum OSAMatcher {
     public static func search(_ query: String, in index: ContactSearchIndex) -> OSACandidateSet {
-        let normalizedQuery = NameNormalizer.normalize(query)
+        searchNormalized(NameNormalizer.normalize(query), in: index)
+    }
+
+    static func searchNormalized(_ normalizedQuery: String, in index: ContactSearchIndex,
+                                 excluding coveredIDs: Set<String>? = nil) -> OSACandidateSet {
         let length = normalizedQuery.count
-        let candidates = FuzzyCandidateSearch.search(normalizedQuery, in: index,
+        let candidates = FuzzyCandidateSearch.search(normalizedQuery, in: index, excluding: coveredIDs,
                                                       distance: OptimalStringAlignment.distance)
         return OSACandidateSet(normalizedQueryLength: length, candidates: candidates.map {
             OSAMatch(candidate: $0, queryLength: length)

@@ -309,6 +309,10 @@ if arguments.dropFirst().first == "research" {
     try runPhoneticBenchmark(arguments: Array(arguments.dropFirst(2)))
 } else if arguments.dropFirst().first == "transliteration" {
     try runTransliterationResearch(arguments: Array(arguments.dropFirst(2)))
+} else if arguments.dropFirst().first == "unified" {
+    try runUnifiedResearch(arguments: Array(arguments.dropFirst(2)))
+} else if arguments.dropFirst().first == "unifiedBenchmark" {
+    try runUnifiedBenchmark(arguments: Array(arguments.dropFirst(2)))
 } else if arguments.dropFirst().first == "transliterationBenchmark" {
     try runTransliterationBenchmark(arguments: Array(arguments.dropFirst(2)))
 } else {

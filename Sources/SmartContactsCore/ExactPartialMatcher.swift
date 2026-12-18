@@ -9,7 +9,13 @@ public enum ExactPartialMatcher {
         _ query: String,
         in entries: some Sequence<ContactSearchIndex.Entry>
     ) -> [SearchResult] {
-        let normalizedQuery = NameNormalizer.normalize(query)
+        searchNormalized(NameNormalizer.normalize(query), in: entries)
+    }
+
+    static func searchNormalized(
+        _ normalizedQuery: String,
+        in entries: some Sequence<ContactSearchIndex.Entry>
+    ) -> [SearchResult] {
         guard !normalizedQuery.isEmpty else { return [] }
 
         let matches = entries.compactMap { entry -> RankedMatch? in
