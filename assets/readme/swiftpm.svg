@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="26" viewBox="0 0 122 26" role="img" aria-label="SwiftPM: library">
+  <title>SwiftPM: library</title>
+  <clipPath id="r"><rect width="122" height="26" rx="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="68" height="26" fill="#293B50"/>
+    <rect x="68" width="54" height="26" fill="#C4DDF5"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" font-weight="600">
+    <text x="34.0" y="13.5" fill="#FFFFFF">SwiftPM</text>
+    <text x="95.0" y="13.5" fill="#172B3E">library</text>
+  </g>
+</svg>

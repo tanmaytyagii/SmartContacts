@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="632" viewBox="0 0 600 632" role="img" aria-labelledby="title description">
+  <title id="title">SmartContactsCore search architecture</title>
+  <desc id="description">A caller supplies contacts to an immutable snapshot and sends a query through name normalization. Exact and partial, OSA, phonetic, and transliteration matching produce candidates. Evidence is merged by stable contact identifier, ranked, and returned as primary and additional results. Levenshtein is also available as a standalone matcher.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7z" fill="#4C6D83"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="630" rx="23" fill="#F7FAFC" stroke="#B6C7D4"/>
+  <g font-family="Avenir Next,-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" fill="#172B3E">
+    <text x="26" y="35" font-size="22" font-weight="700">SmartContactsCore</text>
+    <text x="574" y="35" font-size="16" font-weight="600" text-anchor="end" fill="#426075">Local Swift library</text>
+    <path d="M26 48H574" stroke="#C9D6DF"/>
+
+    <rect x="26" y="64" width="260" height="46" rx="12" fill="#E5F4EE" stroke="#91CDB7"/>
+    <rect x="314" y="64" width="260" height="46" rx="12" fill="#E8EFF6" stroke="#A9BED1"/>
+    <text x="156" y="94" font-size="22" font-weight="600" text-anchor="middle">User query</text>
+    <text x="444" y="94" font-size="22" font-weight="600" text-anchor="middle">Contact records</text>
+
+    <rect x="26" y="137" width="260" height="64" rx="12" fill="#FFFFFF" stroke="#B0C2D0"/>
+    <rect x="314" y="137" width="260" height="64" rx="12" fill="#FFFFFF" stroke="#B0C2D0"/>
+    <text x="156" y="164" font-size="22" font-weight="700" text-anchor="middle">NameNormalizer</text>
+    <text x="156" y="187" font-size="18" text-anchor="middle" fill="#49657B">Unicode query key</text>
+    <text x="444" y="164" font-size="22" font-weight="700" text-anchor="middle">ContactSearchIndex</text>
+    <text x="444" y="187" font-size="18" text-anchor="middle" fill="#49657B">Immutable snapshot</text>
+    <g fill="none" stroke="#4C6D83" stroke-width="2.2">
+      <path d="M156 110v24" marker-end="url(#arrow)"/>
+      <path d="M444 110v24" marker-end="url(#arrow)"/>
+      <path d="M156 201v19h144M444 201v19H300"/>
+      <path d="M300 220v17" marker-end="url(#arrow)"/>
+    </g>
+
+    <rect x="26" y="242" width="548" height="150" rx="14" fill="#EAF2F8" stroke="#A9BED1"/>
+    <text x="300" y="270" font-size="21" font-weight="700" text-anchor="middle">SearchEngine · matching stages</text>
+    <g font-size="20" font-weight="600" text-anchor="middle">
+      <rect x="40" y="282" width="254" height="43" rx="8" fill="#FFFFFF" stroke="#BCD0DE"/>
+      <rect x="306" y="282" width="254" height="43" rx="8" fill="#FFFFFF" stroke="#BCD0DE"/>
+      <rect x="40" y="337" width="254" height="41" rx="8" fill="#FFFFFF" stroke="#BCD0DE"/>
+      <rect x="306" y="337" width="254" height="41" rx="8" fill="#FFFFFF" stroke="#BCD0DE"/>
+      <text x="167" y="309">Exact / partial</text>
+      <text x="433" y="309">OSA</text>
+      <text x="167" y="364">Phonetic</text>
+      <text x="433" y="364">Transliteration</text>
+    </g>
+    <path d="M300 392v22" fill="none" stroke="#4C6D83" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <rect x="26" y="419" width="548" height="63" rx="12" fill="#FFFFFF" stroke="#B0C2D0"/>
+    <text x="300" y="446" font-size="22" font-weight="700" text-anchor="middle">Merge candidate evidence</text>
+    <text x="300" y="468" font-size="18" text-anchor="middle" fill="#49657B">Group by stable contact ID</text>
+    <path d="M300 482v20" fill="none" stroke="#4C6D83" stroke-width="2.2" marker-end="url(#arrow)"/>
+    <rect x="26" y="507" width="548" height="46" rx="12" fill="#213D51"/>
+    <text x="300" y="536" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">SearchRanker</text>
+    <g fill="none" stroke="#4C6D83" stroke-width="2.2">
+      <path d="M300 553v15H156v13" marker-end="url(#arrow)"/>
+      <path d="M300 568h144v13" marker-end="url(#arrow)"/>
+    </g>
+    <rect x="26" y="585" width="260" height="34" rx="10" fill="#D8F0E6" stroke="#8AC9B0"/>
+    <rect x="314" y="585" width="260" height="34" rx="10" fill="#FFFFFF" stroke="#B0C2D0"/>
+    <text x="156" y="608" font-size="21" font-weight="700" text-anchor="middle">Primary results</text>
+    <text x="444" y="608" font-size="21" font-weight="700" text-anchor="middle">Additional results</text>
+  </g>
+</svg>
