@@ -4,7 +4,7 @@ SmartContactsCore is a local Swift library for deriving contact search keys and 
 
 ## Architecture and API
 
-The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, `FuzzyMatch`, `OptimalStringAlignment`, `OSAMatcher`, `OSAMatch`, `OSACandidateSet`, `OSAAmbiguityAssessment`, `PhoneticEncoder`, `PhoneticMatcher`, and `PhoneticMatch`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
+The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, `FuzzyMatch`, `OptimalStringAlignment`, `OSAMatcher`, `OSAMatch`, `OSACandidateSet`, `OSAAmbiguityAssessment`, `PhoneticEncoder`, `PhoneticMatcher`, `PhoneticMatch`, `TransliterationEngine`, `TransliterationToken`, `TransliterationKey`, `TransliterationScript`, `TransliterationAdjustment`, `TransliterationMatcher`, `TransliterationMatch`, and `TransliterationEvidence`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
 
 A `ContactRecord` holds an original display name and a caller-supplied stable string identifier. Distinct identifiers can share a display name. A `SearchResult` contains the original record and its strongest `MatchType`.
 
@@ -224,6 +224,66 @@ names. Phase 3A also benchmarks an evaluation-only key-bucket prototype.
 See [Phase 3A results](Evaluation/PhoneticPrecision/Phase3AResults.md) for
 the quality, collision and cache cost measurements and the recommendation.
 
+## Opt-in Hindi–English cross-script matching
+
+Transliteration represents written text in another script; translation
+expresses its meaning in another language. Phase 4A provides incremental
+contact-name retrieval using a shared Latin key representation.
+
+```swift
+let index = ContactSearchIndex(contacts: [
+    ContactRecord(id: "c-01", displayName: "राहुल शर्मा"),
+    ContactRecord(id: "c-02", displayName: "Pooja")
+])
+
+let romanQuery = TransliterationMatcher.search("Rahul Sharma", in: index)
+let hindiQuery = TransliterationMatcher.search("पूजा", in: index)
+// Both return the original ContactRecord and cross-script token evidence.
+
+let token = TransliterationEngine.keys(for: "राहुल")
+// normalizedToken: "राहुल"; literalKey: "raahula"
+// keys include "rahul" with explicit spelling adjustments.
+```
+
+The engine validates normalized Latin or supported Hindi Devanagari
+tokens and parses canonical Devanagari scalars. Independent vowels,
+vowel signs, inherent a, virama, consonant aspiration and supported
+nukta characters receive explicit orthographic treatment. Common
+conjuncts such as क्ष, त्र and ज्ञ produce ksh, tr and gy.
+The original normalized Devanagari token and display name are retained.
+
+The written Latin key retains long a/i/u as aa/ee/oo, along with
+the inherent vowels. Separate aliases use the following bounded rules:
+
+- Independently shorten the three groups of explicit long vowel spellings
+  (aa→a, ee→i, oo→u).
+- Optionally omit an inherent final a when another vowel is present.
+- Optionally omit the rightmost eligible medial inherent a after a
+  preceding vowel and before a consonant with an explicit vowel sign.
+
+The Cartesian product is limited to eight vowel masks, two final choices
+and two medial choices (maximum 32 keys per token); duplicate keys are
+merged with their least-adjusted evidence. Explicit vowel signs never
+undergo schwa omission. The parser preserves source nukta, virama and
+vowel distinctions. Conventional ASCII spellings can share keys, including
+some dental/retroflex forms and long/short vowel variants. Unsupported
+orthographic sequences abstain rather than dropping unknown marks.
+
+The matcher aligns contiguous whole-token windows in stored name order.
+Every aligned token must be supported. Same-script tokens must match
+their original normalized value, and at least one pair must cross scripts.
+Mixed-script names and queries can therefore match. Exact/partial coverage
+of an identifier suppresses duplicate cross-script retrieval for that ID.
+Within this stage, fewer key adjustments precede normalized name, identifier,
+window start and original display bytes; a stable identifier is returned
+once. Cross-script evidence remains available alongside independent OSA
+and phonetic results.
+
+See [Phase 4A evaluation results](Evaluation/TransliterationPrecision/Phase4AResults.md)
+for the Foundation comparison, independent fixtures, directional accuracy,
+collision analysis and on-device cache trade-offs. Production keys are
+computed on demand from the immutable snapshot.
+
 ## Build and test
 
 Run the following in zsh or Bash from the package root. These are the commands verified on Apple silicon with macOS 26.2 and Swift 6.3.3 from Apple’s Command Line Tools. The shell variables and search paths apply only to these commands, and caches stay under `.build`.
@@ -249,7 +309,7 @@ Run the following in zsh or Bash from the package root. These are the commands v
 )
 ```
 
-`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 3A passed both debug and release configurations (134 tests each).
+`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 4A passed both debug and release configurations (153 tests each).
 
 ## Limits and pending verification
 
@@ -259,4 +319,5 @@ Run the following in zsh or Bash from the package root. These are the commands v
 - Snapshot refresh rebuilds the whole collection. The candidate scan is linear in the number of records, and broad queries can spend additional time sorting matches.
 - Fuzzy search scans the snapshot and evaluates eligible whole tokens. It can miss plausible variants that exceed the edit budget and can include unrelated names within it. OSA recovers transpositions but still relies on lexical similarity. The ambiguity assessment preserves additional candidates for future ranking. The best token per identifier represents each candidate; alternate token evidence is currently unavailable.
 - Phonetic keys cover a small Romanization-variation subset and can collide. Broader consonant or vowel mergers require separate evaluation; final cross-stage ranking is pending.
+- Cross-script keys support a restricted Hindi orthographic subset and bounded spelling aliases. Real pronunciation, regional schwa omission, some nukta combinations, v/w and other conventional Romanizations require further research. Cross-script fuzzy and phonetic expansions and unified ranking remain separate future work.
 - The package manifest declares a provisional iOS 18 target and a macOS 14 minimum. Verification so far covers macOS 26.2 on Apple silicon. XCTest and iOS build and test verification remain pending until full Xcode is available.

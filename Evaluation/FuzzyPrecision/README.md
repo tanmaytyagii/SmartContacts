@@ -304,3 +304,12 @@ remain unchanged. The new production API is opt-in.
 The evaluator also supports the `phonetic` and `phoneticBenchmark` commands,
 described in [the phonetic evaluation README](../PhoneticPrecision/README.md).
 The existing Phase 2C policy reports reproduce byte-for-byte.
+
+## Phase 4A cross-script evaluation
+
+The evaluator also supports `transliteration` and
+`transliterationBenchmark`. See the
+[transliteration evaluation README](../TransliterationPrecision/README.md)
+for independent cross-script fixtures, the native Foundation baseline,
+directional quality metrics, and the prepared-key prototype benchmarks.
+The Phase 2C and Phase 3A reports reproduce byte-for-byte.

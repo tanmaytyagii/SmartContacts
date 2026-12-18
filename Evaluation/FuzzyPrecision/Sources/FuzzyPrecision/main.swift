@@ -307,6 +307,10 @@ if arguments.dropFirst().first == "research" {
     try runPhoneticResearch(arguments: Array(arguments.dropFirst(2)))
 } else if arguments.dropFirst().first == "phoneticBenchmark" {
     try runPhoneticBenchmark(arguments: Array(arguments.dropFirst(2)))
+} else if arguments.dropFirst().first == "transliteration" {
+    try runTransliterationResearch(arguments: Array(arguments.dropFirst(2)))
+} else if arguments.dropFirst().first == "transliterationBenchmark" {
+    try runTransliterationBenchmark(arguments: Array(arguments.dropFirst(2)))
 } else {
     guard arguments.count == 4 else {
         fatalError("Usage: FuzzyPrecision <fixtures.json> <report.json> <false-positives.txt>")

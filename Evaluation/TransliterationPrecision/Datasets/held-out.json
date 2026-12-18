@@ -1,0 +1,2797 @@
+{
+  "contacts": [
+    {
+      "id": "held-out-c001",
+      "displayName": "अनघ Sisodia"
+    },
+    {
+      "id": "held-out-c002",
+      "displayName": "Anagh Bhadauria"
+    },
+    {
+      "id": "held-out-c003",
+      "displayName": "अनघ Sisodia"
+    },
+    {
+      "id": "held-out-c004",
+      "displayName": "Anagh Bhadauria"
+    },
+    {
+      "id": "held-out-c005",
+      "displayName": "अनग सिसोदिया"
+    },
+    {
+      "id": "held-out-c006",
+      "displayName": "Anag Bhadauria"
+    },
+    {
+      "id": "held-out-c007",
+      "displayName": "इन्दु ओझा"
+    },
+    {
+      "id": "held-out-c008",
+      "displayName": "Indu हलधर"
+    },
+    {
+      "id": "held-out-c009",
+      "displayName": "इन्दू ओझा"
+    },
+    {
+      "id": "held-out-c010",
+      "displayName": "Indoo Haldhar"
+    },
+    {
+      "id": "held-out-c011",
+      "displayName": "उत्कर्ष ओझा"
+    },
+    {
+      "id": "held-out-c012",
+      "displayName": "Utkarsh Sisodia"
+    },
+    {
+      "id": "held-out-c013",
+      "displayName": "उत्कर ओझा"
+    },
+    {
+      "id": "held-out-c014",
+      "displayName": "Utkar Sisodia"
+    },
+    {
+      "id": "held-out-c015",
+      "displayName": "हर्षित पाठक"
+    },
+    {
+      "id": "held-out-c016",
+      "displayName": "Harshit Dwivedi"
+    },
+    {
+      "id": "held-out-c017",
+      "displayName": "हर्षिता पाठक"
+    },
+    {
+      "id": "held-out-c018",
+      "displayName": "Harshita Dwivedi"
+    },
+    {
+      "id": "held-out-c019",
+      "displayName": "सौरव हलधर"
+    },
+    {
+      "id": "held-out-c020",
+      "displayName": "Saurav Ojha"
+    },
+    {
+      "id": "held-out-c021",
+      "displayName": "सुरव हलधर"
+    },
+    {
+      "id": "held-out-c022",
+      "displayName": "Surav Ojha"
+    },
+    {
+      "id": "held-out-c023",
+      "displayName": "भुविका Pathak"
+    },
+    {
+      "id": "held-out-c024",
+      "displayName": "Bhuvika Haldhar"
+    },
+    {
+      "id": "held-out-c025",
+      "displayName": "बुविका पाठक"
+    },
+    {
+      "id": "held-out-c026",
+      "displayName": "Buvika Haldhar"
+    },
+    {
+      "id": "held-out-c027",
+      "displayName": "शैला कुशवाहा"
+    },
+    {
+      "id": "held-out-c028",
+      "displayName": "Shaila पाठक"
+    },
+    {
+      "id": "held-out-c029",
+      "displayName": "शिला कुशवाहा"
+    },
+    {
+      "id": "held-out-c030",
+      "displayName": "Shila Pathak"
+    },
+    {
+      "id": "held-out-c031",
+      "displayName": "दैविक सिसोदिया"
+    },
+    {
+      "id": "held-out-c032",
+      "displayName": "Daivik Pathak"
+    },
+    {
+      "id": "held-out-c033",
+      "displayName": "देविक सिसोदिया"
+    },
+    {
+      "id": "held-out-c034",
+      "displayName": "Devik Pathak"
+    },
+    {
+      "id": "held-out-c035",
+      "displayName": "प्रभाकर सिसोदिया"
+    },
+    {
+      "id": "held-out-c036",
+      "displayName": "Prabhakar Bhadauria"
+    },
+    {
+      "id": "held-out-c037",
+      "displayName": "प्रबाकर सिसोदिया"
+    },
+    {
+      "id": "held-out-c038",
+      "displayName": "Prabakar Bhadauria"
+    },
+    {
+      "id": "held-out-c039",
+      "displayName": "अपूर्व सिसोदिया"
+    },
+    {
+      "id": "held-out-c040",
+      "displayName": "Apurva Bhadauria"
+    },
+    {
+      "id": "held-out-c041",
+      "displayName": "अपूर्व सिसोदिया"
+    },
+    {
+      "id": "held-out-c042",
+      "displayName": "अपुर्व सिसोदिया"
+    },
+    {
+      "id": "held-out-c043",
+      "displayName": "Apurv Bhadauria"
+    },
+    {
+      "id": "held-out-c044",
+      "displayName": "नैना Solanki"
+    },
+    {
+      "id": "held-out-c045",
+      "displayName": "Naina Pathak"
+    },
+    {
+      "id": "held-out-c046",
+      "displayName": "निना सोलंकी"
+    },
+    {
+      "id": "held-out-c047",
+      "displayName": "Nina Pathak"
+    },
+    {
+      "id": "held-out-c048",
+      "displayName": "कृतिका कुशवाहा"
+    },
+    {
+      "id": "held-out-c049",
+      "displayName": "Kritika भदौरिया"
+    },
+    {
+      "id": "held-out-c050",
+      "displayName": "Kritika भदौरिया"
+    },
+    {
+      "id": "held-out-c051",
+      "displayName": "क्रितिका कुशवाहा"
+    },
+    {
+      "id": "held-out-c052",
+      "displayName": "Kritik Bhadauria"
+    },
+    {
+      "id": "held-out-c053",
+      "displayName": "प्राची भदौरिया"
+    },
+    {
+      "id": "held-out-c054",
+      "displayName": "Prachi Pathak"
+    },
+    {
+      "id": "held-out-c055",
+      "displayName": "प्रचि भदौरिया"
+    },
+    {
+      "id": "held-out-c056",
+      "displayName": "Prach Pathak"
+    },
+    {
+      "id": "held-out-c057",
+      "displayName": "वेदांत द्विवेदी"
+    },
+    {
+      "id": "held-out-c058",
+      "displayName": "Vedant Bhadauria"
+    },
+    {
+      "id": "held-out-c059",
+      "displayName": "वेदन्त द्विवेदी"
+    },
+    {
+      "id": "held-out-c060",
+      "displayName": "Vedanti Bhadauria"
+    },
+    {
+      "id": "held-out-c061",
+      "displayName": "चैतन्य कुशवाहा"
+    },
+    {
+      "id": "held-out-c062",
+      "displayName": "Chaitanya Solanki"
+    },
+    {
+      "id": "held-out-c063",
+      "displayName": "चेतन्य कुशवाहा"
+    },
+    {
+      "id": "held-out-c064",
+      "displayName": "Chetanya Solanki"
+    },
+    {
+      "id": "held-out-c065",
+      "displayName": "ध्रुव Sisodia"
+    },
+    {
+      "id": "held-out-c066",
+      "displayName": "Dhruv Bhadauria"
+    },
+    {
+      "id": "held-out-c067",
+      "displayName": "द्रुव सिसोदिया"
+    },
+    {
+      "id": "held-out-c068",
+      "displayName": "Druv Bhadauria"
+    },
+    {
+      "id": "held-out-c069",
+      "displayName": "रुक्मिणी सिसोदिया"
+    },
+    {
+      "id": "held-out-c070",
+      "displayName": "Rukmini पाठक"
+    },
+    {
+      "id": "held-out-c071",
+      "displayName": "रुक्मिनि सिसोदिया"
+    },
+    {
+      "id": "held-out-c072",
+      "displayName": "Rukmina Pathak"
+    },
+    {
+      "id": "held-out-c073",
+      "displayName": "मृणाल ओझा"
+    },
+    {
+      "id": "held-out-c074",
+      "displayName": "Mrinal Bhadauria"
+    },
+    {
+      "id": "held-out-c075",
+      "displayName": "म्रिनल ओझा"
+    },
+    {
+      "id": "held-out-c076",
+      "displayName": "Mrinala Bhadauria"
+    },
+    {
+      "id": "held-out-c077",
+      "displayName": "स्वप्निल कुशवाहा"
+    },
+    {
+      "id": "held-out-c078",
+      "displayName": "Swapnil Haldhar"
+    },
+    {
+      "id": "held-out-c079",
+      "displayName": "स्वप्निल कुशवाहा"
+    },
+    {
+      "id": "held-out-c080",
+      "displayName": "सप्निल कुशवाहा"
+    },
+    {
+      "id": "held-out-c081",
+      "displayName": "Sapnil Haldhar"
+    },
+    {
+      "id": "held-out-c082",
+      "displayName": "समीक्षा सोलंकी"
+    },
+    {
+      "id": "held-out-c083",
+      "displayName": "Sameeksha Dwivedi"
+    },
+    {
+      "id": "held-out-c084",
+      "displayName": "समिक्षा सोलंकी"
+    },
+    {
+      "id": "held-out-c085",
+      "displayName": "Samiksa Dwivedi"
+    },
+    {
+      "id": "held-out-c086",
+      "displayName": "ज़रीना Kushwaha"
+    },
+    {
+      "id": "held-out-c087",
+      "displayName": "Zareena Bhadauria"
+    },
+    {
+      "id": "held-out-c088",
+      "displayName": "जरीना कुशवाहा"
+    },
+    {
+      "id": "held-out-c089",
+      "displayName": "Jarina Bhadauria"
+    },
+    {
+      "id": "held-out-c090",
+      "displayName": "फ़रीद हलधर"
+    },
+    {
+      "id": "held-out-c091",
+      "displayName": "Fareed पाठक"
+    },
+    {
+      "id": "held-out-c092",
+      "displayName": "फरीद हलधर"
+    },
+    {
+      "id": "held-out-c093",
+      "displayName": "Pharid Pathak"
+    },
+    {
+      "id": "held-out-c094",
+      "displayName": "क़ासिम पाठक"
+    },
+    {
+      "id": "held-out-c095",
+      "displayName": "Qasim Ojha"
+    },
+    {
+      "id": "held-out-c096",
+      "displayName": "Qasim Ojha"
+    },
+    {
+      "id": "held-out-c097",
+      "displayName": "कासिम पाठक"
+    },
+    {
+      "id": "held-out-c098",
+      "displayName": "Kasim Ojha"
+    },
+    {
+      "id": "held-out-c099",
+      "displayName": "गौरीश ठाकुर"
+    },
+    {
+      "id": "held-out-c100",
+      "displayName": "Abhigya Thakur"
+    },
+    {
+      "id": "held-out-c101",
+      "displayName": "गौरीश टाकुर"
+    },
+    {
+      "id": "held-out-c102",
+      "displayName": "Abhigya Takur"
+    },
+    {
+      "id": "held-out-c103",
+      "displayName": "अभिज्ञा यादव"
+    },
+    {
+      "id": "held-out-c104",
+      "displayName": "Anjum Yadav"
+    },
+    {
+      "id": "held-out-c105",
+      "displayName": "अभिज्ञा यादाव"
+    },
+    {
+      "id": "held-out-c106",
+      "displayName": "Anjum Yadava"
+    },
+    {
+      "id": "held-out-c107",
+      "displayName": "Abhigya गोस्वामी"
+    },
+    {
+      "id": "held-out-c108",
+      "displayName": "Rajneesh Goswami"
+    },
+    {
+      "id": "held-out-c109",
+      "displayName": "अभिज्ञा गोसवामी"
+    },
+    {
+      "id": "held-out-c110",
+      "displayName": "Rajneesh Gosvamiya"
+    },
+    {
+      "id": "held-out-c111",
+      "displayName": "ध्रुव पाठक"
+    },
+    {
+      "id": "held-out-c112",
+      "displayName": "Dhruv Pathak"
+    },
+    {
+      "id": "held-out-c113",
+      "displayName": "नैना ओझा"
+    },
+    {
+      "id": "held-out-c114",
+      "displayName": "Naina Ojha"
+    },
+    {
+      "id": "held-out-c115",
+      "displayName": "कृतिका Solanki"
+    },
+    {
+      "id": "held-out-c116",
+      "displayName": "Kritika सोलंकी"
+    },
+    {
+      "id": "held-out-c117",
+      "displayName": "अभिज्ञा पाठक"
+    },
+    {
+      "id": "held-out-c118",
+      "displayName": "Trilochan पाठक"
+    },
+    {
+      "id": "held-out-c119",
+      "displayName": "सुरुचि Ojha"
+    },
+    {
+      "id": "held-out-c120",
+      "displayName": "Trilochan Haldhar"
+    },
+    {
+      "id": "held-out-c121",
+      "displayName": "कार्तिकेय पाठक"
+    },
+    {
+      "id": "held-out-c122",
+      "displayName": "Anjum पाठक"
+    },
+    {
+      "id": "held-out-c123",
+      "displayName": "कनिका Solanki"
+    },
+    {
+      "id": "held-out-c124",
+      "displayName": "Rajneesh Sisodia"
+    },
+    {
+      "id": "held-out-c125",
+      "displayName": "अभिज्ञा द्विवेदी"
+    },
+    {
+      "id": "held-out-c126",
+      "displayName": "Abhigya कुशवाहा"
+    },
+    {
+      "id": "held-out-c127",
+      "displayName": "अंजुम Kushwaha"
+    },
+    {
+      "id": "held-out-c128",
+      "displayName": "Suruchi Dwivedi"
+    },
+    {
+      "id": "held-out-c129",
+      "displayName": "अंजुम हलधर"
+    },
+    {
+      "id": "held-out-c130",
+      "displayName": "Abhigya सोलंकी"
+    },
+    {
+      "id": "held-out-c131",
+      "displayName": "गौरीश Haldhar"
+    },
+    {
+      "id": "held-out-c132",
+      "displayName": "Trilochan Dwivedi"
+    },
+    {
+      "id": "held-out-c133",
+      "displayName": "कार्तिकेय द्विवेदी"
+    },
+    {
+      "id": "held-out-c134",
+      "displayName": "Rajneesh भदौरिया"
+    },
+    {
+      "id": "held-out-c135",
+      "displayName": "कनिका Pathak"
+    },
+    {
+      "id": "held-out-c136",
+      "displayName": "Trilochan Bhadauria"
+    },
+    {
+      "id": "held-out-c137",
+      "displayName": "कनिका हलधर"
+    },
+    {
+      "id": "held-out-c138",
+      "displayName": "Gaurish कुशवाहा"
+    },
+    {
+      "id": "held-out-c139",
+      "displayName": "त्रिलोचन Solanki"
+    },
+    {
+      "id": "held-out-c140",
+      "displayName": "Trilochan Ojha"
+    },
+    {
+      "id": "held-out-c141",
+      "displayName": "अभिज्ञा भदौरिया"
+    },
+    {
+      "id": "held-out-c142",
+      "displayName": "Kartikeya सोलंकी"
+    },
+    {
+      "id": "held-out-c143",
+      "displayName": "अभिज्ञा Ojha"
+    },
+    {
+      "id": "held-out-c144",
+      "displayName": "Kanika Kushwaha"
+    },
+    {
+      "id": "held-out-c145",
+      "displayName": "सुरुचि कुशवाहा"
+    },
+    {
+      "id": "held-out-c146",
+      "displayName": "Kanika ओझा"
+    },
+    {
+      "id": "held-out-c147",
+      "displayName": "अंजुम Dwivedi"
+    },
+    {
+      "id": "held-out-c148",
+      "displayName": "Suruchi Haldhar"
+    },
+    {
+      "id": "held-out-c149",
+      "displayName": "त्रिलोचन सिसोदिया"
+    },
+    {
+      "id": "held-out-c150",
+      "displayName": "Kanika भदौरिया"
+    },
+    {
+      "id": "held-out-c151",
+      "displayName": "रजनीश Kushwaha"
+    },
+    {
+      "id": "held-out-c152",
+      "displayName": "Trilochan Kushwaha"
+    },
+    {
+      "id": "held-out-c153",
+      "displayName": "सुरुचि सोलंकी"
+    },
+    {
+      "id": "held-out-c154",
+      "displayName": "Anjum भदौरिया"
+    },
+    {
+      "id": "held-out-c155",
+      "displayName": "कार्तिकेय Ojha"
+    },
+    {
+      "id": "held-out-c156",
+      "displayName": "Rajneesh Pathak"
+    },
+    {
+      "id": "held-out-c157",
+      "displayName": "कार्तिकेय हलधर"
+    },
+    {
+      "id": "held-out-c158",
+      "displayName": "Rajneesh हलधर"
+    },
+    {
+      "id": "held-out-c159",
+      "displayName": "अभिज्ञा Sisodia"
+    },
+    {
+      "id": "held-out-c160",
+      "displayName": "Rajneesh Dwivedi"
+    },
+    {
+      "id": "held-out-c161",
+      "displayName": "गौरीश भदौरिया"
+    },
+    {
+      "id": "held-out-c162",
+      "displayName": "Anjum सिसोदिया"
+    },
+    {
+      "id": "held-out-c163",
+      "displayName": "सुरुचि Sisodia"
+    },
+    {
+      "id": "held-out-c164",
+      "displayName": "Rajneesh Solanki"
+    },
+    {
+      "id": "held-out-c165",
+      "displayName": "अंजुम सोलंकी"
+    },
+    {
+      "id": "held-out-c166",
+      "displayName": "Anjum ओझा"
+    },
+    {
+      "id": "held-out-c167",
+      "displayName": "गौरीश Solanki"
+    },
+    {
+      "id": "held-out-c168",
+      "displayName": "Kartikeya Bhadauria"
+    },
+    {
+      "id": "held-out-c169",
+      "displayName": "गौरीश द्विवेदी"
+    },
+    {
+      "id": "held-out-c170",
+      "displayName": "Suruchi भदौरिया"
+    },
+    {
+      "id": "held-out-c171",
+      "displayName": "गौरीश Ojha"
+    },
+    {
+      "id": "held-out-c172",
+      "displayName": "Abhigya Haldhar"
+    },
+    {
+      "id": "held-out-c173",
+      "displayName": "सुरुचि पाठक"
+    },
+    {
+      "id": "held-out-c174",
+      "displayName": "Gaurish पाठक"
+    },
+    {
+      "id": "held-out-c175",
+      "displayName": "गौरीश Sisodia"
+    },
+    {
+      "id": "held-out-c176",
+      "displayName": "Rajneesh Ojha"
+    },
+    {
+      "id": "held-out-c177",
+      "displayName": "कनिका द्विवेदी"
+    },
+    {
+      "id": "held-out-c178",
+      "displayName": "Kanika सिसोदिया"
+    },
+    {
+      "id": "held-out-c179",
+      "displayName": "कार्तिकेय Kushwaha"
+    },
+    {
+      "id": "held-out-c180",
+      "displayName": "Kartikeya Sisodia"
+    }
+  ],
+  "queries": [
+    {
+      "id": "held-out-q001",
+      "query": "Anagh",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002",
+        "held-out-c003",
+        "held-out-c004"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c001",
+        "held-out-c003"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005",
+        "held-out-c006"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first अनघ; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q002",
+      "query": "अनघ",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002",
+        "held-out-c003",
+        "held-out-c004"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c002",
+        "held-out-c004"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005",
+        "held-out-c006"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Anagh; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q003",
+      "query": "Anog",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c001",
+        "held-out-c002",
+        "held-out-c003",
+        "held-out-c004",
+        "held-out-c005",
+        "held-out-c006"
+      ],
+      "intent": "The query refers to an absent synthetic identity Anog."
+    },
+    {
+      "id": "held-out-q004",
+      "query": "अनोग",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c001",
+        "held-out-c002",
+        "held-out-c003",
+        "held-out-c004",
+        "held-out-c005",
+        "held-out-c006"
+      ],
+      "intent": "The query refers to an absent synthetic identity अनोग."
+    },
+    {
+      "id": "held-out-q005",
+      "query": "Anagh Bhadauria",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "direct control",
+      "expectedIDs": [
+        "held-out-c002",
+        "held-out-c004"
+      ],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c001",
+        "held-out-c003",
+        "held-out-c005",
+        "held-out-c006"
+      ],
+      "intent": "Direct full-name lookup of only the Roman record(s)."
+    },
+    {
+      "id": "held-out-q006",
+      "query": "Indu",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c007"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c007"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c008",
+        "held-out-c009",
+        "held-out-c010"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first इन्दु; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q007",
+      "query": "इन्दु",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c008"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c008"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c007",
+        "held-out-c009",
+        "held-out-c010"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Indu; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q008",
+      "query": "Indo",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c007",
+        "held-out-c008",
+        "held-out-c009",
+        "held-out-c010"
+      ],
+      "intent": "The query refers to an absent synthetic identity Indo."
+    },
+    {
+      "id": "held-out-q009",
+      "query": "इन्दो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c007",
+        "held-out-c008",
+        "held-out-c009",
+        "held-out-c010"
+      ],
+      "intent": "The query refers to an absent synthetic identity इन्दो."
+    },
+    {
+      "id": "held-out-q010",
+      "query": "Utkarsh",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c011"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c011"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c012",
+        "held-out-c013",
+        "held-out-c014"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first उत्कर्ष; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q011",
+      "query": "उत्कर्ष",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c012"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c012"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c011",
+        "held-out-c013",
+        "held-out-c014"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Utkarsh; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q012",
+      "query": "Utkarshi",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c011",
+        "held-out-c012",
+        "held-out-c013",
+        "held-out-c014"
+      ],
+      "intent": "The query refers to an absent synthetic identity Utkarshi."
+    },
+    {
+      "id": "held-out-q013",
+      "query": "उत्कर्षि",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c011",
+        "held-out-c012",
+        "held-out-c013",
+        "held-out-c014"
+      ],
+      "intent": "The query refers to an absent synthetic identity उत्कर्षि."
+    },
+    {
+      "id": "held-out-q014",
+      "query": "Harshit",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c015",
+        "held-out-c016"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c017",
+        "held-out-c018"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first हर्षित; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q015",
+      "query": "हर्षित",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c015",
+        "held-out-c016"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c016"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c017",
+        "held-out-c018"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Harshit; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q016",
+      "query": "Harshut",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c015",
+        "held-out-c016",
+        "held-out-c017",
+        "held-out-c018"
+      ],
+      "intent": "The query refers to an absent synthetic identity Harshut."
+    },
+    {
+      "id": "held-out-q017",
+      "query": "हर्षुत",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c015",
+        "held-out-c016",
+        "held-out-c017",
+        "held-out-c018"
+      ],
+      "intent": "The query refers to an absent synthetic identity हर्षुत."
+    },
+    {
+      "id": "held-out-q018",
+      "query": "Saurav",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c019"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c019"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c020",
+        "held-out-c021",
+        "held-out-c022"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first सौरव; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q019",
+      "query": "सौरव",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c020"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c020"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c019",
+        "held-out-c021",
+        "held-out-c022"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Saurav; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q020",
+      "query": "Saurov",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c019",
+        "held-out-c020",
+        "held-out-c021",
+        "held-out-c022"
+      ],
+      "intent": "The query refers to an absent synthetic identity Saurov."
+    },
+    {
+      "id": "held-out-q021",
+      "query": "सौरोव",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c019",
+        "held-out-c020",
+        "held-out-c021",
+        "held-out-c022"
+      ],
+      "intent": "The query refers to an absent synthetic identity सौरोव."
+    },
+    {
+      "id": "held-out-q022",
+      "query": "Bhoovika",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c023"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c023"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c024",
+        "held-out-c025",
+        "held-out-c026"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first भुविका; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q023",
+      "query": "भुविका",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c024"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c024"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c023",
+        "held-out-c025",
+        "held-out-c026"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Bhuvika; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q024",
+      "query": "Bhuviko",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c023",
+        "held-out-c024",
+        "held-out-c025",
+        "held-out-c026"
+      ],
+      "intent": "The query refers to an absent synthetic identity Bhuviko."
+    },
+    {
+      "id": "held-out-q025",
+      "query": "भुविको",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c023",
+        "held-out-c024",
+        "held-out-c025",
+        "held-out-c026"
+      ],
+      "intent": "The query refers to an absent synthetic identity भुविको."
+    },
+    {
+      "id": "held-out-q026",
+      "query": "Shaila",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c027"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029",
+        "held-out-c030"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first शैला; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q027",
+      "query": "शैला",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029",
+        "held-out-c030"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Shaila; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q028",
+      "query": "Shailo",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c027",
+        "held-out-c028",
+        "held-out-c029",
+        "held-out-c030"
+      ],
+      "intent": "The query refers to an absent synthetic identity Shailo."
+    },
+    {
+      "id": "held-out-q029",
+      "query": "शैलो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c027",
+        "held-out-c028",
+        "held-out-c029",
+        "held-out-c030"
+      ],
+      "intent": "The query refers to an absent synthetic identity शैलो."
+    },
+    {
+      "id": "held-out-q030",
+      "query": "Daivik",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c031"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c031"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c032",
+        "held-out-c033",
+        "held-out-c034"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first दैविक; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q031",
+      "query": "दैविक",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c032"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c032"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c031",
+        "held-out-c033",
+        "held-out-c034"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Daivik; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q032",
+      "query": "Daivok",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c031",
+        "held-out-c032",
+        "held-out-c033",
+        "held-out-c034"
+      ],
+      "intent": "The query refers to an absent synthetic identity Daivok."
+    },
+    {
+      "id": "held-out-q033",
+      "query": "दैवोक",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c031",
+        "held-out-c032",
+        "held-out-c033",
+        "held-out-c034"
+      ],
+      "intent": "The query refers to an absent synthetic identity दैवोक."
+    },
+    {
+      "id": "held-out-q034",
+      "query": "Prabhakar",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c035"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c035"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c036",
+        "held-out-c037",
+        "held-out-c038"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first प्रभाकर; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q035",
+      "query": "प्रभाकर",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c036"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c035",
+        "held-out-c037",
+        "held-out-c038"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Prabhakar; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q036",
+      "query": "Prabhakor",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c035",
+        "held-out-c036",
+        "held-out-c037",
+        "held-out-c038"
+      ],
+      "intent": "The query refers to an absent synthetic identity Prabhakor."
+    },
+    {
+      "id": "held-out-q037",
+      "query": "प्रभाकोर",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c035",
+        "held-out-c036",
+        "held-out-c037",
+        "held-out-c038"
+      ],
+      "intent": "The query refers to an absent synthetic identity प्रभाकोर."
+    },
+    {
+      "id": "held-out-q038",
+      "query": "Prabhakar Bhadauria",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "direct control",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c035",
+        "held-out-c037",
+        "held-out-c038"
+      ],
+      "intent": "Direct full-name lookup of only the Roman record(s)."
+    },
+    {
+      "id": "held-out-q039",
+      "query": "Apoorva",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c039",
+        "held-out-c040",
+        "held-out-c041"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c039",
+        "held-out-c041"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c042",
+        "held-out-c043"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first अपूर्व; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q040",
+      "query": "अपूर्व",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c039",
+        "held-out-c040",
+        "held-out-c041"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c040"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c042",
+        "held-out-c043"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Apurva; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q041",
+      "query": "Apoorvi",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c039",
+        "held-out-c040",
+        "held-out-c041",
+        "held-out-c042",
+        "held-out-c043"
+      ],
+      "intent": "The query refers to an absent synthetic identity Apoorvi."
+    },
+    {
+      "id": "held-out-q042",
+      "query": "अपूर्वि",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c039",
+        "held-out-c040",
+        "held-out-c041",
+        "held-out-c042",
+        "held-out-c043"
+      ],
+      "intent": "The query refers to an absent synthetic identity अपूर्वि."
+    },
+    {
+      "id": "held-out-q043",
+      "query": "Naina",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c044"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c044"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c045",
+        "held-out-c046",
+        "held-out-c047"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first नैना; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q044",
+      "query": "नैना",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c045"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c045"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c044",
+        "held-out-c046",
+        "held-out-c047"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Naina; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q045",
+      "query": "Naino",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c044",
+        "held-out-c045",
+        "held-out-c046",
+        "held-out-c047"
+      ],
+      "intent": "The query refers to an absent synthetic identity Naino."
+    },
+    {
+      "id": "held-out-q046",
+      "query": "नैनो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c044",
+        "held-out-c045",
+        "held-out-c046",
+        "held-out-c047"
+      ],
+      "intent": "The query refers to an absent synthetic identity नैनो."
+    },
+    {
+      "id": "held-out-q047",
+      "query": "Kritika",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c048"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c048"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c049",
+        "held-out-c050",
+        "held-out-c051",
+        "held-out-c052"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first कृतिका; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q048",
+      "query": "कृतिका",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c049",
+        "held-out-c050"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c049",
+        "held-out-c050"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c048",
+        "held-out-c051",
+        "held-out-c052"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Kritika; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q049",
+      "query": "Kritiko",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c048",
+        "held-out-c049",
+        "held-out-c050",
+        "held-out-c051",
+        "held-out-c052"
+      ],
+      "intent": "The query refers to an absent synthetic identity Kritiko."
+    },
+    {
+      "id": "held-out-q050",
+      "query": "कृतिको",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c048",
+        "held-out-c049",
+        "held-out-c050",
+        "held-out-c051",
+        "held-out-c052"
+      ],
+      "intent": "The query refers to an absent synthetic identity कृतिको."
+    },
+    {
+      "id": "held-out-q051",
+      "query": "Praachee",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c053"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055",
+        "held-out-c056"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first प्राची; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q052",
+      "query": "प्राची",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055",
+        "held-out-c056"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Prachi; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q053",
+      "query": "Pracho",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c053",
+        "held-out-c054",
+        "held-out-c055",
+        "held-out-c056"
+      ],
+      "intent": "The query refers to an absent synthetic identity Pracho."
+    },
+    {
+      "id": "held-out-q054",
+      "query": "प्राचो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c053",
+        "held-out-c054",
+        "held-out-c055",
+        "held-out-c056"
+      ],
+      "intent": "The query refers to an absent synthetic identity प्राचो."
+    },
+    {
+      "id": "held-out-q055",
+      "query": "Vedant",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c057"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c057"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c058",
+        "held-out-c059",
+        "held-out-c060"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first वेदांत; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q056",
+      "query": "वेदांत",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c058"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c058"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c057",
+        "held-out-c059",
+        "held-out-c060"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Vedant; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q057",
+      "query": "Vedont",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c057",
+        "held-out-c058",
+        "held-out-c059",
+        "held-out-c060"
+      ],
+      "intent": "The query refers to an absent synthetic identity Vedont."
+    },
+    {
+      "id": "held-out-q058",
+      "query": "वेदोंत",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c057",
+        "held-out-c058",
+        "held-out-c059",
+        "held-out-c060"
+      ],
+      "intent": "The query refers to an absent synthetic identity वेदोंत."
+    },
+    {
+      "id": "held-out-q059",
+      "query": "Chaitanya",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c061"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c061"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c062",
+        "held-out-c063",
+        "held-out-c064"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first चैतन्य; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q060",
+      "query": "चैतन्य",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c062"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c062"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c061",
+        "held-out-c063",
+        "held-out-c064"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Chaitanya; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q061",
+      "query": "Chaitanyo",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c061",
+        "held-out-c062",
+        "held-out-c063",
+        "held-out-c064"
+      ],
+      "intent": "The query refers to an absent synthetic identity Chaitanyo."
+    },
+    {
+      "id": "held-out-q062",
+      "query": "चैतन्यो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c061",
+        "held-out-c062",
+        "held-out-c063",
+        "held-out-c064"
+      ],
+      "intent": "The query refers to an absent synthetic identity चैतन्यो."
+    },
+    {
+      "id": "held-out-q063",
+      "query": "Dhruv",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c065",
+        "held-out-c066"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c065"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c067",
+        "held-out-c068"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first ध्रुव; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q064",
+      "query": "ध्रुव",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c065",
+        "held-out-c066"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c066"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c067",
+        "held-out-c068"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Dhruv; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q065",
+      "query": "Dhrov",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c065",
+        "held-out-c066",
+        "held-out-c067",
+        "held-out-c068"
+      ],
+      "intent": "The query refers to an absent synthetic identity Dhrov."
+    },
+    {
+      "id": "held-out-q066",
+      "query": "ध्रोव",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c065",
+        "held-out-c066",
+        "held-out-c067",
+        "held-out-c068"
+      ],
+      "intent": "The query refers to an absent synthetic identity ध्रोव."
+    },
+    {
+      "id": "held-out-q067",
+      "query": "Rukminee",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c069"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c069"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c070",
+        "held-out-c071",
+        "held-out-c072"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first रुक्मिणी; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q068",
+      "query": "रुक्मिणी",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c070"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c070"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c069",
+        "held-out-c071",
+        "held-out-c072"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Rukmini; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q069",
+      "query": "Rukmino",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c069",
+        "held-out-c070",
+        "held-out-c071",
+        "held-out-c072"
+      ],
+      "intent": "The query refers to an absent synthetic identity Rukmino."
+    },
+    {
+      "id": "held-out-q070",
+      "query": "रुक्मिनो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c069",
+        "held-out-c070",
+        "held-out-c071",
+        "held-out-c072"
+      ],
+      "intent": "The query refers to an absent synthetic identity रुक्मिनो."
+    },
+    {
+      "id": "held-out-q071",
+      "query": "Rukmini पाठक",
+      "scope": "eligible",
+      "direction": "mixed",
+      "kind": "direct control",
+      "expectedIDs": [
+        "held-out-c070"
+      ],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c069",
+        "held-out-c071",
+        "held-out-c072"
+      ],
+      "intent": "Direct full-name lookup of only the Roman record(s)."
+    },
+    {
+      "id": "held-out-q072",
+      "query": "Mrinaal",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c073"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c073"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c074",
+        "held-out-c075",
+        "held-out-c076"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first मृणाल; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q073",
+      "query": "मृणाल",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c074"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c074"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c073",
+        "held-out-c075",
+        "held-out-c076"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Mrinal; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q074",
+      "query": "Mrinol",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c073",
+        "held-out-c074",
+        "held-out-c075",
+        "held-out-c076"
+      ],
+      "intent": "The query refers to an absent synthetic identity Mrinol."
+    },
+    {
+      "id": "held-out-q075",
+      "query": "मृणोल",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c073",
+        "held-out-c074",
+        "held-out-c075",
+        "held-out-c076"
+      ],
+      "intent": "The query refers to an absent synthetic identity मृणोल."
+    },
+    {
+      "id": "held-out-q076",
+      "query": "Svapnil",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c077",
+        "held-out-c078",
+        "held-out-c079"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c077",
+        "held-out-c079"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c080",
+        "held-out-c081"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first स्वप्निल; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q077",
+      "query": "स्वप्निल",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c077",
+        "held-out-c078",
+        "held-out-c079"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c078"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c080",
+        "held-out-c081"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Swapnil; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q078",
+      "query": "Svapnol",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c077",
+        "held-out-c078",
+        "held-out-c079",
+        "held-out-c080",
+        "held-out-c081"
+      ],
+      "intent": "The query refers to an absent synthetic identity Svapnol."
+    },
+    {
+      "id": "held-out-q079",
+      "query": "स्वप्नोल",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c077",
+        "held-out-c078",
+        "held-out-c079",
+        "held-out-c080",
+        "held-out-c081"
+      ],
+      "intent": "The query refers to an absent synthetic identity स्वप्नोल."
+    },
+    {
+      "id": "held-out-q080",
+      "query": "Samiksha",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c082"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c082"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c083",
+        "held-out-c084",
+        "held-out-c085"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first समीक्षा; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q081",
+      "query": "समीक्षा",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c083"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c083"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c082",
+        "held-out-c084",
+        "held-out-c085"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Sameeksha; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q082",
+      "query": "Samiksho",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c082",
+        "held-out-c083",
+        "held-out-c084",
+        "held-out-c085"
+      ],
+      "intent": "The query refers to an absent synthetic identity Samiksho."
+    },
+    {
+      "id": "held-out-q083",
+      "query": "समीक्षो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c082",
+        "held-out-c083",
+        "held-out-c084",
+        "held-out-c085"
+      ],
+      "intent": "The query refers to an absent synthetic identity समीक्षो."
+    },
+    {
+      "id": "held-out-q084",
+      "query": "Zarina",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c086"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c086"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c087",
+        "held-out-c088",
+        "held-out-c089"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first ज़रीना; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q085",
+      "query": "ज़रीना",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c087"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c087"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c086",
+        "held-out-c088",
+        "held-out-c089"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Zareena; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q086",
+      "query": "Zarino",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c086",
+        "held-out-c087",
+        "held-out-c088",
+        "held-out-c089"
+      ],
+      "intent": "The query refers to an absent synthetic identity Zarino."
+    },
+    {
+      "id": "held-out-q087",
+      "query": "ज़रीनो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c086",
+        "held-out-c087",
+        "held-out-c088",
+        "held-out-c089"
+      ],
+      "intent": "The query refers to an absent synthetic identity ज़रीनो."
+    },
+    {
+      "id": "held-out-q088",
+      "query": "Farid",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c090",
+        "held-out-c091"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c090"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c092",
+        "held-out-c093"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first फ़रीद; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q089",
+      "query": "फ़रीद",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c090",
+        "held-out-c091"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c091"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c092",
+        "held-out-c093"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Fareed; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q090",
+      "query": "Farod",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c090",
+        "held-out-c091",
+        "held-out-c092",
+        "held-out-c093"
+      ],
+      "intent": "The query refers to an absent synthetic identity Farod."
+    },
+    {
+      "id": "held-out-q091",
+      "query": "फ़रोद",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c090",
+        "held-out-c091",
+        "held-out-c092",
+        "held-out-c093"
+      ],
+      "intent": "The query refers to an absent synthetic identity फ़रोद."
+    },
+    {
+      "id": "held-out-q092",
+      "query": "Qaasim",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c094"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c094"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c095",
+        "held-out-c096",
+        "held-out-c097",
+        "held-out-c098"
+      ],
+      "intent": "Roman query for the synthetic Devanagari first क़ासिम; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q093",
+      "query": "क़ासिम",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c095",
+        "held-out-c096"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c095",
+        "held-out-c096"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c094",
+        "held-out-c097",
+        "held-out-c098"
+      ],
+      "intent": "Hindi query for the synthetic Roman first Qasim; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q094",
+      "query": "Qasom",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c094",
+        "held-out-c095",
+        "held-out-c096",
+        "held-out-c097",
+        "held-out-c098"
+      ],
+      "intent": "The query refers to an absent synthetic identity Qasom."
+    },
+    {
+      "id": "held-out-q095",
+      "query": "क़ासोम",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c094",
+        "held-out-c095",
+        "held-out-c096",
+        "held-out-c097",
+        "held-out-c098"
+      ],
+      "intent": "The query refers to an absent synthetic identity क़ासोम."
+    },
+    {
+      "id": "held-out-q096",
+      "query": "Thaakur",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c099"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c099"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c100",
+        "held-out-c101",
+        "held-out-c102"
+      ],
+      "intent": "Roman query for the synthetic Devanagari surname ठाकुर; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q097",
+      "query": "ठाकुर",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c100"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c100"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c099",
+        "held-out-c101",
+        "held-out-c102"
+      ],
+      "intent": "Hindi query for the synthetic Roman surname Thakur; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q098",
+      "query": "Thakor",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c099",
+        "held-out-c100",
+        "held-out-c101",
+        "held-out-c102"
+      ],
+      "intent": "The query refers to an absent synthetic identity Thakor."
+    },
+    {
+      "id": "held-out-q099",
+      "query": "ठाकोर",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c099",
+        "held-out-c100",
+        "held-out-c101",
+        "held-out-c102"
+      ],
+      "intent": "The query refers to an absent synthetic identity ठाकोर."
+    },
+    {
+      "id": "held-out-q100",
+      "query": "Yaadav",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c103",
+        "held-out-c104"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c103"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c105",
+        "held-out-c106"
+      ],
+      "intent": "Roman query for the synthetic Devanagari surname यादव; the explicitly grouped Roman identities also matter."
+    },
+    {
+      "id": "held-out-q101",
+      "query": "यादव",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "group lookup",
+      "expectedIDs": [
+        "held-out-c103",
+        "held-out-c104"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c104"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c105",
+        "held-out-c106"
+      ],
+      "intent": "Hindi query for the synthetic Roman surname Yadav; the explicitly grouped Devanagari identities also matter."
+    },
+    {
+      "id": "held-out-q102",
+      "query": "Yadov",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c103",
+        "held-out-c104",
+        "held-out-c105",
+        "held-out-c106"
+      ],
+      "intent": "The query refers to an absent synthetic identity Yadov."
+    },
+    {
+      "id": "held-out-q103",
+      "query": "यादोव",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c103",
+        "held-out-c104",
+        "held-out-c105",
+        "held-out-c106"
+      ],
+      "intent": "The query refers to an absent synthetic identity यादोव."
+    },
+    {
+      "id": "held-out-q104",
+      "query": "Anjum Yadav",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "direct control",
+      "expectedIDs": [
+        "held-out-c104"
+      ],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c103",
+        "held-out-c105",
+        "held-out-c106"
+      ],
+      "intent": "Direct full-name lookup of only the Roman record(s)."
+    },
+    {
+      "id": "held-out-q105",
+      "query": "Gosvaami",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c107"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c107"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c108",
+        "held-out-c109",
+        "held-out-c110"
+      ],
+      "intent": "Roman query for the synthetic Devanagari surname गोस्वामी; the Roman identities are different people."
+    },
+    {
+      "id": "held-out-q106",
+      "query": "गोस्वामी",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "cross-script variant",
+      "expectedIDs": [
+        "held-out-c108"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c108"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c107",
+        "held-out-c109",
+        "held-out-c110"
+      ],
+      "intent": "Hindi query for the synthetic Roman surname Goswami; the Devanagari identities are different people."
+    },
+    {
+      "id": "held-out-q107",
+      "query": "Gosvomo",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c107",
+        "held-out-c108",
+        "held-out-c109",
+        "held-out-c110"
+      ],
+      "intent": "The query refers to an absent synthetic identity Gosvomo."
+    },
+    {
+      "id": "held-out-q108",
+      "query": "गोस्वामो",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "absent identity",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c107",
+        "held-out-c108",
+        "held-out-c109",
+        "held-out-c110"
+      ],
+      "intent": "The query refers to an absent synthetic identity गोस्वामो."
+    },
+    {
+      "id": "held-out-q109",
+      "query": "Dhruv Pathak",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "multiword group",
+      "expectedIDs": [
+        "held-out-c111",
+        "held-out-c112"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c111"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Explicitly relevant two synthetic full-name records in different scripts."
+    },
+    {
+      "id": "held-out-q110",
+      "query": "ध्रुव पाठक",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "multiword group",
+      "expectedIDs": [
+        "held-out-c111",
+        "held-out-c112"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c112"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Explicitly relevant two synthetic full-name records in different scripts."
+    },
+    {
+      "id": "held-out-q111",
+      "query": "Naina Ojha",
+      "scope": "eligible",
+      "direction": "latinToDevanagari",
+      "kind": "multiword group",
+      "expectedIDs": [
+        "held-out-c113",
+        "held-out-c114"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c113"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Explicitly relevant two synthetic full-name records in different scripts."
+    },
+    {
+      "id": "held-out-q112",
+      "query": "नैना ओझा",
+      "scope": "eligible",
+      "direction": "devanagariToLatin",
+      "kind": "multiword group",
+      "expectedIDs": [
+        "held-out-c113",
+        "held-out-c114"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c114"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Explicitly relevant two synthetic full-name records in different scripts."
+    },
+    {
+      "id": "held-out-q113",
+      "query": "Kritika सोलंकी",
+      "scope": "eligible",
+      "direction": "mixed",
+      "kind": "multiword group",
+      "expectedIDs": [
+        "held-out-c115",
+        "held-out-c116"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c115"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Explicitly relevant two synthetic full-name records in different scripts."
+    },
+    {
+      "id": "held-out-q114",
+      "query": "कृतिका Solanki",
+      "scope": "eligible",
+      "direction": "mixed",
+      "kind": "multiword group",
+      "expectedIDs": [
+        "held-out-c115",
+        "held-out-c116"
+      ],
+      "crossExpectedIDs": [
+        "held-out-c116"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Explicitly relevant two synthetic full-name records in different scripts."
+    },
+    {
+      "id": "held-out-q115",
+      "query": "",
+      "scope": "gated",
+      "direction": "control",
+      "kind": "unsupported or empty",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Outside supported complete query scripts."
+    },
+    {
+      "id": "held-out-q116",
+      "query": "Марина",
+      "scope": "gated",
+      "direction": "control",
+      "kind": "unsupported or empty",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Outside supported complete query scripts."
+    },
+    {
+      "id": "held-out-q117",
+      "query": "محمد",
+      "scope": "gated",
+      "direction": "control",
+      "kind": "unsupported or empty",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Outside supported complete query scripts."
+    },
+    {
+      "id": "held-out-q118",
+      "query": "Rаhul",
+      "scope": "gated",
+      "direction": "control",
+      "kind": "unsupported or empty",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Outside supported complete query scripts."
+    },
+    {
+      "id": "held-out-q119",
+      "query": "नैना🙂",
+      "scope": "gated",
+      "direction": "control",
+      "kind": "unsupported or empty",
+      "expectedIDs": [],
+      "crossExpectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Outside supported complete query scripts."
+    }
+  ]
+}

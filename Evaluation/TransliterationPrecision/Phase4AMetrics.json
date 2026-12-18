@@ -1,0 +1,6193 @@
+{
+  "benchmarks": [
+    {
+      "averageCandidates": 1.1666666666666667,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.193833,
+      "mode": "cached",
+      "p95Milliseconds": 0.324541,
+      "peakRSSIncreaseMiB": 1.5,
+      "peakRSSMiB": 8.203125,
+      "preparationMilliseconds": 3.137542,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 2.5,
+      "contacts": 100,
+      "maximumCandidates": 6,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.1193965000000001,
+      "mode": "combined",
+      "p95Milliseconds": 1.9425,
+      "peakRSSIncreaseMiB": 1.453125,
+      "peakRSSMiB": 8.15625,
+      "preparationMilliseconds": 1.155417,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1,
+      "contacts": 100,
+      "maximumCandidates": 2,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.16972900000000002,
+      "mode": "exact",
+      "p95Milliseconds": 0.297,
+      "peakRSSIncreaseMiB": 0.921875,
+      "peakRSSMiB": 7.625,
+      "preparationMilliseconds": 1.240833,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.3333333333333333,
+      "contacts": 100,
+      "maximumCandidates": 1,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.0123335,
+      "mode": "existing",
+      "p95Milliseconds": 1.055375,
+      "peakRSSIncreaseMiB": 1.3125,
+      "peakRSSMiB": 8.015625,
+      "preparationMilliseconds": 1.2595,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.25,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.5227295,
+      "mode": "native",
+      "p95Milliseconds": 1.674458,
+      "peakRSSIncreaseMiB": 4.1875,
+      "peakRSSMiB": 10.890625,
+      "preparationMilliseconds": 1.585584,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 100,
+      "encodedTokens": 200,
+      "encodingTokens": 200,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 6.566875,
+      "medianMilliseconds": 1.313375,
+      "mode": "nativeEncoding",
+      "p95Milliseconds": 1.435958,
+      "peakRSSIncreaseMiB": 4.140625,
+      "peakRSSMiB": 10.84375,
+      "preparationMilliseconds": 1.733125,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1.1666666666666667,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.787021,
+      "mode": "proposed",
+      "p95Milliseconds": 0.914125,
+      "peakRSSIncreaseMiB": 1.40625,
+      "peakRSSMiB": 8.109375,
+      "preparationMilliseconds": 1.3025,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 100,
+      "encodedTokens": 200,
+      "encodingTokens": 200,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 5.690835,
+      "medianMilliseconds": 1.138167,
+      "mode": "proposedEncoding",
+      "p95Milliseconds": 1.26875,
+      "peakRSSIncreaseMiB": 1.53125,
+      "peakRSSMiB": 8.234375,
+      "preparationMilliseconds": 1.590333,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.75,
+      "contacts": 1000,
+      "maximumCandidates": 26,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.729084,
+      "mode": "cached",
+      "p95Milliseconds": 3.054625,
+      "peakRSSIncreaseMiB": 3.4375,
+      "peakRSSMiB": 10.203125,
+      "preparationMilliseconds": 21.661375,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 23.583333333333332,
+      "contacts": 1000,
+      "maximumCandidates": 79,
+      "measuredRounds": 5,
+      "medianMilliseconds": 11.5145005,
+      "mode": "combined",
+      "p95Milliseconds": 19.783459,
+      "peakRSSIncreaseMiB": 2.046875,
+      "peakRSSMiB": 8.8125,
+      "preparationMilliseconds": 4.915208,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.916666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 46,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.8793335,
+      "mode": "exact",
+      "p95Milliseconds": 3.232666,
+      "peakRSSIncreaseMiB": 1.390625,
+      "peakRSSMiB": 8.15625,
+      "preparationMilliseconds": 4.603792,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1.9166666666666667,
+      "contacts": 1000,
+      "maximumCandidates": 8,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.0125625,
+      "mode": "existing",
+      "p95Milliseconds": 10.411,
+      "peakRSSIncreaseMiB": 1.6875,
+      "peakRSSMiB": 8.453125,
+      "preparationMilliseconds": 5.558417,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 1.5,
+      "contacts": 1000,
+      "maximumCandidates": 18,
+      "measuredRounds": 5,
+      "medianMilliseconds": 15.347895999999999,
+      "mode": "native",
+      "p95Milliseconds": 18.598375,
+      "peakRSSIncreaseMiB": 5.71875,
+      "peakRSSMiB": 12.484375,
+      "preparationMilliseconds": 9.082833,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 1000,
+      "encodedTokens": 2000,
+      "encodingTokens": 2000,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 6.5743125,
+      "medianMilliseconds": 13.148625,
+      "mode": "nativeEncoding",
+      "p95Milliseconds": 13.435791,
+      "peakRSSIncreaseMiB": 5.71875,
+      "peakRSSMiB": 12.484375,
+      "preparationMilliseconds": 9.33625,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.75,
+      "contacts": 1000,
+      "maximumCandidates": 26,
+      "measuredRounds": 5,
+      "medianMilliseconds": 8.0451455,
+      "mode": "proposed",
+      "p95Milliseconds": 10.444125,
+      "peakRSSIncreaseMiB": 1.796875,
+      "peakRSSMiB": 8.5625,
+      "preparationMilliseconds": 4.676959,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 1000,
+      "encodedTokens": 2000,
+      "encodingTokens": 2000,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 5.6775625,
+      "medianMilliseconds": 11.355125,
+      "mode": "proposedEncoding",
+      "p95Milliseconds": 11.495958,
+      "peakRSSIncreaseMiB": 3.109375,
+      "peakRSSMiB": 9.875,
+      "preparationMilliseconds": 9.149375,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 115.91666666666667,
+      "contacts": 10000,
+      "maximumCandidates": 326,
+      "measuredRounds": 5,
+      "medianMilliseconds": 18.624312,
+      "mode": "cached",
+      "p95Milliseconds": 31.829959,
+      "peakRSSIncreaseMiB": 22.1875,
+      "peakRSSMiB": 29.453125,
+      "preparationMilliseconds": 223.288042,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 267.9166666666667,
+      "contacts": 10000,
+      "maximumCandidates": 1018,
+      "measuredRounds": 5,
+      "medianMilliseconds": 117.68225,
+      "mode": "combined",
+      "p95Milliseconds": 201.467959,
+      "peakRSSIncreaseMiB": 6.46875,
+      "peakRSSMiB": 13.71875,
+      "preparationMilliseconds": 39.519459,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 123.41666666666667,
+      "contacts": 10000,
+      "maximumCandidates": 619,
+      "measuredRounds": 5,
+      "medianMilliseconds": 16.414749999999998,
+      "mode": "exact",
+      "p95Milliseconds": 30.103542,
+      "peakRSSIncreaseMiB": 5.234375,
+      "peakRSSMiB": 12.484375,
+      "preparationMilliseconds": 38.878584,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 28.916666666666668,
+      "contacts": 10000,
+      "maximumCandidates": 96,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.0185625,
+      "mode": "existing",
+      "p95Milliseconds": 105.481167,
+      "peakRSSIncreaseMiB": 5.71875,
+      "peakRSSMiB": 12.96875,
+      "preparationMilliseconds": 39.763167,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 15.916666666666666,
+      "contacts": 10000,
+      "maximumCandidates": 191,
+      "measuredRounds": 5,
+      "medianMilliseconds": 157.98012549999999,
+      "mode": "native",
+      "p95Milliseconds": 179.38975,
+      "peakRSSIncreaseMiB": 19.71875,
+      "peakRSSMiB": 26.96875,
+      "preparationMilliseconds": 88.616292,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 10000,
+      "encodedTokens": 20000,
+      "encodingTokens": 20000,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 6.80739375,
+      "medianMilliseconds": 136.147875,
+      "mode": "nativeEncoding",
+      "p95Milliseconds": 157.519209,
+      "peakRSSIncreaseMiB": 22.046875,
+      "peakRSSMiB": 29.296875,
+      "preparationMilliseconds": 82.956875,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 115.91666666666667,
+      "contacts": 10000,
+      "maximumCandidates": 326,
+      "measuredRounds": 5,
+      "medianMilliseconds": 79.8893545,
+      "mode": "proposed",
+      "p95Milliseconds": 104.881625,
+      "peakRSSIncreaseMiB": 5.84375,
+      "peakRSSMiB": 13.09375,
+      "preparationMilliseconds": 39.644125,
+      "queries": [
+        "Dharmendra",
+        "राहुल",
+        "Amit",
+        "पूजा",
+        "Shivam",
+        "कृष्ण",
+        "Kumar",
+        "क़मर",
+        "Rahul Sharma",
+        "शिवम कुमार",
+        "Ram",
+        "अर्चनो"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "contacts": 10000,
+      "encodedTokens": 20000,
+      "encodingTokens": 20000,
+      "measuredRounds": 5,
+      "medianMicrosecondsPerToken": 5.9537666499999995,
+      "medianMilliseconds": 119.075333,
+      "mode": "proposedEncoding",
+      "p95Milliseconds": 136.01425,
+      "peakRSSIncreaseMiB": 20.84375,
+      "peakRSSMiB": 28.09375,
+      "preparationMilliseconds": 85.699458,
+      "queries": [],
+      "samples": 5,
+      "warmupRounds": 2
+    }
+  ],
+  "checkpoint": "ca254b825b1c7400d1db79e9a65b9cbf3610c677",
+  "preliminary": {
+    "selected": "medial",
+    "strategies": {
+      "bounded": {
+        "directions": {
+          "devanagariToLatin": [
+            29,
+            10,
+            2
+          ],
+          "latinToDevanagari": [
+            26,
+            15,
+            5
+          ],
+          "mixed": [
+            0,
+            0,
+            2
+          ]
+        },
+        "fn": 9,
+        "fp": 25,
+        "precision": 0.6875,
+        "recall": 0.859375,
+        "requiredPairs": 9,
+        "tp": 55
+      },
+      "literal": {
+        "directions": {
+          "devanagariToLatin": [
+            5,
+            2,
+            26
+          ],
+          "latinToDevanagari": [
+            5,
+            4,
+            26
+          ],
+          "mixed": [
+            0,
+            0,
+            2
+          ]
+        },
+        "fn": 54,
+        "fp": 6,
+        "precision": 0.625,
+        "recall": 0.15625,
+        "requiredPairs": 2,
+        "tp": 10
+      },
+      "medial": {
+        "directions": {
+          "devanagariToLatin": [
+            30,
+            10,
+            1
+          ],
+          "latinToDevanagari": [
+            30,
+            15,
+            1
+          ],
+          "mixed": [
+            0,
+            0,
+            2
+          ]
+        },
+        "fn": 4,
+        "fp": 25,
+        "precision": 0.7058823529411765,
+        "recall": 0.9375,
+        "requiredPairs": 9,
+        "tp": 60
+      },
+      "native": {
+        "directions": {
+          "devanagariToLatin": [
+            5,
+            7,
+            26
+          ],
+          "latinToDevanagari": [
+            5,
+            3,
+            26
+          ],
+          "mixed": [
+            0,
+            0,
+            2
+          ]
+        },
+        "fn": 54,
+        "fp": 10,
+        "precision": 0.5,
+        "recall": 0.15625,
+        "requiredPairs": 2,
+        "tp": 10
+      }
+    }
+  },
+  "quality": {
+    "development": {
+      "additionalPairs": [
+        {
+          "classification": "relevant",
+          "contactID": "development-c001",
+          "direction": "latinToDevanagari",
+          "displayName": "धर्मेंद्र Rao",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "धर्मेंद्र",
+              "latinKey": "dharmendra",
+              "queryScript": "latin",
+              "queryToken": "dharmendra"
+            }
+          ],
+          "query": "Dharmendra",
+          "queryID": "development-q001"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c003",
+          "direction": "latinToDevanagari",
+          "displayName": "धर्मेंद्र Rao",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "धर्मेंद्र",
+              "latinKey": "dharmendra",
+              "queryScript": "latin",
+              "queryToken": "dharmendra"
+            }
+          ],
+          "query": "Dharmendra",
+          "queryID": "development-q001"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c005",
+          "direction": "latinToDevanagari",
+          "displayName": "धर्मेन्द्र राव",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "धर्मेन्द्र",
+              "latinKey": "dharmendra",
+              "queryScript": "latin",
+              "queryToken": "dharmendra"
+            }
+          ],
+          "query": "Dharmendra",
+          "queryID": "development-q001"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c002",
+          "direction": "devanagariToLatin",
+          "displayName": "Dharmendra Kapoor",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "dharmendra",
+              "latinKey": "dharmendra",
+              "queryScript": "devanagari",
+              "queryToken": "धर्मेंद्र"
+            }
+          ],
+          "query": "धर्मेंद्र",
+          "queryID": "development-q002"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c004",
+          "direction": "devanagariToLatin",
+          "displayName": "Dharmendra Kapoor",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "dharmendra",
+              "latinKey": "dharmendra",
+              "queryScript": "devanagari",
+              "queryToken": "धर्मेंद्र"
+            }
+          ],
+          "query": "धर्मेंद्र",
+          "queryID": "development-q002"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c006",
+          "direction": "devanagariToLatin",
+          "displayName": "Dharmendri Kapoor",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "latin",
+              "contactToken": "dharmendri",
+              "latinKey": "dharmendri",
+              "queryScript": "devanagari",
+              "queryToken": "धर्मेंद्री"
+            }
+          ],
+          "query": "धर्मेंद्री",
+          "queryID": "development-q004"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c007",
+          "direction": "latinToDevanagari",
+          "displayName": "राहुल भट्ट",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "राहुल",
+              "latinKey": "raahul",
+              "queryScript": "latin",
+              "queryToken": "raahul"
+            }
+          ],
+          "query": "Raahul",
+          "queryID": "development-q006"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c111",
+          "direction": "latinToDevanagari",
+          "displayName": "राहुल शर्मा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "राहुल",
+              "latinKey": "raahul",
+              "queryScript": "latin",
+              "queryToken": "raahul"
+            }
+          ],
+          "query": "Raahul",
+          "queryID": "development-q006"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c008",
+          "direction": "devanagariToLatin",
+          "displayName": "Rahul मेहता",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "rahul",
+              "latinKey": "rahul",
+              "queryScript": "devanagari",
+              "queryToken": "राहुल"
+            }
+          ],
+          "query": "राहुल",
+          "queryID": "development-q007"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c112",
+          "direction": "devanagariToLatin",
+          "displayName": "Rahul Sharma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "rahul",
+              "latinKey": "rahul",
+              "queryScript": "devanagari",
+              "queryToken": "राहुल"
+            }
+          ],
+          "query": "राहुल",
+          "queryID": "development-q007"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c011",
+          "direction": "latinToDevanagari",
+          "displayName": "अमित राव",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अमित",
+              "latinKey": "amit",
+              "queryScript": "latin",
+              "queryToken": "amit"
+            }
+          ],
+          "query": "Amit",
+          "queryID": "development-q010"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c013",
+          "direction": "latinToDevanagari",
+          "displayName": "अमीत राव",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अमीत",
+              "latinKey": "amit",
+              "queryScript": "latin",
+              "queryToken": "amit"
+            }
+          ],
+          "query": "Amit",
+          "queryID": "development-q010"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c115",
+          "direction": "latinToDevanagari",
+          "displayName": "अमित Verma",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अमित",
+              "latinKey": "amit",
+              "queryScript": "latin",
+              "queryToken": "amit"
+            }
+          ],
+          "query": "Amit",
+          "queryID": "development-q010"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c012",
+          "direction": "devanagariToLatin",
+          "displayName": "Amit Kapoor",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "amit",
+              "latinKey": "amit",
+              "queryScript": "devanagari",
+              "queryToken": "अमित"
+            }
+          ],
+          "query": "अमित",
+          "queryID": "development-q011"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c116",
+          "direction": "devanagariToLatin",
+          "displayName": "Amit वर्मा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "amit",
+              "latinKey": "amit",
+              "queryScript": "devanagari",
+              "queryToken": "अमित"
+            }
+          ],
+          "query": "अमित",
+          "queryID": "development-q011"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c015",
+          "direction": "latinToDevanagari",
+          "displayName": "पूजा जैन",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "shortenedOO"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "पूजा",
+              "latinKey": "puja",
+              "queryScript": "latin",
+              "queryToken": "puja"
+            }
+          ],
+          "query": "Puja",
+          "queryID": "development-q014"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c017",
+          "direction": "latinToDevanagari",
+          "displayName": "पुजा जैन",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "पुजा",
+              "latinKey": "puja",
+              "queryScript": "latin",
+              "queryToken": "puja"
+            }
+          ],
+          "query": "Puja",
+          "queryID": "development-q014"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c016",
+          "direction": "devanagariToLatin",
+          "displayName": "Pooja Verma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "pooja",
+              "latinKey": "pooja",
+              "queryScript": "devanagari",
+              "queryToken": "पूजा"
+            }
+          ],
+          "query": "पूजा",
+          "queryID": "development-q015"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c015",
+          "direction": "latinToDevanagari",
+          "displayName": "पूजा जैन",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "पूजा",
+              "latinKey": "poojaa",
+              "queryScript": "latin",
+              "queryToken": "poojaa"
+            }
+          ],
+          "query": "Poojaa",
+          "queryID": "development-q016"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c019",
+          "direction": "latinToDevanagari",
+          "displayName": "शिवम भट्ट",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शिवम",
+              "latinKey": "shivam",
+              "queryScript": "latin",
+              "queryToken": "shivam"
+            }
+          ],
+          "query": "Shivam",
+          "queryID": "development-q018"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c113",
+          "direction": "latinToDevanagari",
+          "displayName": "शिवम कुमार",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शिवम",
+              "latinKey": "shivam",
+              "queryScript": "latin",
+              "queryToken": "shivam"
+            }
+          ],
+          "query": "Shivam",
+          "queryID": "development-q018"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c020",
+          "direction": "devanagariToLatin",
+          "displayName": "Shivam Mehta",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "shivam",
+              "latinKey": "shivam",
+              "queryScript": "devanagari",
+              "queryToken": "शिवम"
+            }
+          ],
+          "query": "शिवम",
+          "queryID": "development-q019"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c114",
+          "direction": "devanagariToLatin",
+          "displayName": "Shivam Kumar",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "shivam",
+              "latinKey": "shivam",
+              "queryScript": "devanagari",
+              "queryToken": "शिवम"
+            }
+          ],
+          "query": "शिवम",
+          "queryID": "development-q019"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c023",
+          "direction": "latinToDevanagari",
+          "displayName": "कृष्ण Nair",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "कृष्ण",
+              "latinKey": "krishna",
+              "queryScript": "latin",
+              "queryToken": "krishna"
+            }
+          ],
+          "query": "Krishna",
+          "queryID": "development-q022"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c025",
+          "direction": "latinToDevanagari",
+          "displayName": "कृष्णा नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कृष्णा",
+              "latinKey": "krishna",
+              "queryScript": "latin",
+              "queryToken": "krishna"
+            }
+          ],
+          "query": "Krishna",
+          "queryID": "development-q022"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c024",
+          "direction": "devanagariToLatin",
+          "displayName": "Krishna Mehta",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "krishna",
+              "latinKey": "krishna",
+              "queryScript": "devanagari",
+              "queryToken": "कृष्ण"
+            }
+          ],
+          "query": "कृष्ण",
+          "queryID": "development-q023"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c027",
+          "direction": "latinToDevanagari",
+          "displayName": "रोहन शर्मा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शर्मा",
+              "latinKey": "sharma",
+              "queryScript": "latin",
+              "queryToken": "sharma"
+            }
+          ],
+          "query": "Sharma",
+          "queryID": "development-q026"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c111",
+          "direction": "latinToDevanagari",
+          "displayName": "राहुल शर्मा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शर्मा",
+              "latinKey": "sharma",
+              "queryScript": "latin",
+              "queryToken": "sharma"
+            }
+          ],
+          "query": "Sharma",
+          "queryID": "development-q026"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c028",
+          "direction": "devanagariToLatin",
+          "displayName": "दीपा Sharma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "sharma",
+              "latinKey": "sharma",
+              "queryScript": "devanagari",
+              "queryToken": "शर्मा"
+            }
+          ],
+          "query": "शर्मा",
+          "queryID": "development-q027"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c112",
+          "direction": "devanagariToLatin",
+          "displayName": "Rahul Sharma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "sharma",
+              "latinKey": "sharma",
+              "queryScript": "devanagari",
+              "queryToken": "शर्मा"
+            }
+          ],
+          "query": "शर्मा",
+          "queryID": "development-q027"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c031",
+          "direction": "latinToDevanagari",
+          "displayName": "अजय गुप्ता",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "गुप्ता",
+              "latinKey": "gupta",
+              "queryScript": "latin",
+              "queryToken": "gupta"
+            }
+          ],
+          "query": "Gupta",
+          "queryID": "development-q030"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c033",
+          "direction": "latinToDevanagari",
+          "displayName": "अजय गुप्त",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "गुप्त",
+              "latinKey": "gupta",
+              "queryScript": "latin",
+              "queryToken": "gupta"
+            }
+          ],
+          "query": "Gupta",
+          "queryID": "development-q030"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c032",
+          "direction": "devanagariToLatin",
+          "displayName": "Tanisha Gupta",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "gupta",
+              "latinKey": "gupta",
+              "queryScript": "devanagari",
+              "queryToken": "गुप्ता"
+            }
+          ],
+          "query": "गुप्ता",
+          "queryID": "development-q031"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c035",
+          "direction": "latinToDevanagari",
+          "displayName": "रोहन कुमार",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कुमार",
+              "latinKey": "kumaar",
+              "queryScript": "latin",
+              "queryToken": "kumaar"
+            }
+          ],
+          "query": "Kumaar",
+          "queryID": "development-q034"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c113",
+          "direction": "latinToDevanagari",
+          "displayName": "शिवम कुमार",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कुमार",
+              "latinKey": "kumaar",
+              "queryScript": "latin",
+              "queryToken": "kumaar"
+            }
+          ],
+          "query": "Kumaar",
+          "queryID": "development-q034"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c036",
+          "direction": "devanagariToLatin",
+          "displayName": "Deepa Kumar",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kumar",
+              "latinKey": "kumar",
+              "queryScript": "devanagari",
+              "queryToken": "कुमार"
+            }
+          ],
+          "query": "कुमार",
+          "queryID": "development-q035"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c114",
+          "direction": "devanagariToLatin",
+          "displayName": "Shivam Kumar",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kumar",
+              "latinKey": "kumar",
+              "queryScript": "devanagari",
+              "queryToken": "कुमार"
+            }
+          ],
+          "query": "कुमार",
+          "queryID": "development-q035"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c039",
+          "direction": "latinToDevanagari",
+          "displayName": "राम राव",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "राम",
+              "latinKey": "raam",
+              "queryScript": "latin",
+              "queryToken": "raam"
+            }
+          ],
+          "query": "Raam",
+          "queryID": "development-q039"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c041",
+          "direction": "latinToDevanagari",
+          "displayName": "राम राव",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "राम",
+              "latinKey": "raam",
+              "queryScript": "latin",
+              "queryToken": "raam"
+            }
+          ],
+          "query": "Raam",
+          "queryID": "development-q039"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c040",
+          "direction": "devanagariToLatin",
+          "displayName": "Ram Nair",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "ram",
+              "latinKey": "ram",
+              "queryScript": "devanagari",
+              "queryToken": "राम"
+            }
+          ],
+          "query": "राम",
+          "queryID": "development-q040"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c043",
+          "direction": "devanagariToLatin",
+          "displayName": "Rama Nair",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "rama",
+              "latinKey": "rama",
+              "queryScript": "devanagari",
+              "queryToken": "राम"
+            }
+          ],
+          "query": "राम",
+          "queryID": "development-q040"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c044",
+          "direction": "latinToDevanagari",
+          "displayName": "सुनील Kapoor",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "सुनील",
+              "latinKey": "suneel",
+              "queryScript": "latin",
+              "queryToken": "suneel"
+            }
+          ],
+          "query": "Suneel",
+          "queryID": "development-q043"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c045",
+          "direction": "devanagariToLatin",
+          "displayName": "Sunil Verma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "sunil",
+              "latinKey": "sunil",
+              "queryScript": "devanagari",
+              "queryToken": "सुनील"
+            }
+          ],
+          "query": "सुनील",
+          "queryID": "development-q044"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c047",
+          "direction": "devanagariToLatin",
+          "displayName": "Sunila Verma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "latin",
+              "contactToken": "sunila",
+              "latinKey": "sunila",
+              "queryScript": "devanagari",
+              "queryToken": "सुनील"
+            }
+          ],
+          "query": "सुनील",
+          "queryID": "development-q044"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c048",
+          "direction": "latinToDevanagari",
+          "displayName": "अंकित जैन",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अंकित",
+              "latinKey": "ankit",
+              "queryScript": "latin",
+              "queryToken": "ankit"
+            }
+          ],
+          "query": "Ankit",
+          "queryID": "development-q047"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c049",
+          "direction": "devanagariToLatin",
+          "displayName": "Ankit दत्त",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "ankit",
+              "latinKey": "ankit",
+              "queryScript": "devanagari",
+              "queryToken": "अंकित"
+            }
+          ],
+          "query": "अंकित",
+          "queryID": "development-q048"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c050",
+          "direction": "devanagariToLatin",
+          "displayName": "Ankit दत्त",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "ankit",
+              "latinKey": "ankit",
+              "queryScript": "devanagari",
+              "queryToken": "अंकित"
+            }
+          ],
+          "query": "अंकित",
+          "queryID": "development-q048"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c052",
+          "direction": "devanagariToLatin",
+          "displayName": "Ankita Dutt",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "ankita",
+              "latinKey": "ankita",
+              "queryScript": "devanagari",
+              "queryToken": "अंकित"
+            }
+          ],
+          "query": "अंकित",
+          "queryID": "development-q048"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c053",
+          "direction": "latinToDevanagari",
+          "displayName": "ज़ोया नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ज़ोया",
+              "latinKey": "zoya",
+              "queryScript": "latin",
+              "queryToken": "zoya"
+            }
+          ],
+          "query": "Zoya",
+          "queryID": "development-q051"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c054",
+          "direction": "devanagariToLatin",
+          "displayName": "Zoya Kapoor",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "zoya",
+              "latinKey": "zoya",
+              "queryScript": "devanagari",
+              "queryToken": "ज़ोया"
+            }
+          ],
+          "query": "ज़ोया",
+          "queryID": "development-q052"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c057",
+          "direction": "latinToDevanagari",
+          "displayName": "क़मर जैन",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "क़मर",
+              "latinKey": "qamar",
+              "queryScript": "latin",
+              "queryToken": "qamar"
+            }
+          ],
+          "query": "Qamar",
+          "queryID": "development-q055"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c058",
+          "direction": "devanagariToLatin",
+          "displayName": "Qamar Mehta",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "qamar",
+              "latinKey": "qamar",
+              "queryScript": "devanagari",
+              "queryToken": "क़मर"
+            }
+          ],
+          "query": "क़मर",
+          "queryID": "development-q056"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c061",
+          "direction": "latinToDevanagari",
+          "displayName": "फ़ैज़ जैन",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "फ़ैज़",
+              "latinKey": "faiz",
+              "queryScript": "latin",
+              "queryToken": "faiz"
+            }
+          ],
+          "query": "Faiz",
+          "queryID": "development-q059"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c062",
+          "direction": "devanagariToLatin",
+          "displayName": "Faiz Dutt",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "faiz",
+              "latinKey": "faiz",
+              "queryScript": "devanagari",
+              "queryToken": "फ़ैज़"
+            }
+          ],
+          "query": "फ़ैज़",
+          "queryID": "development-q060"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c065",
+          "direction": "latinToDevanagari",
+          "displayName": "दीपक Nair",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "दीपक",
+              "latinKey": "dipak",
+              "queryScript": "latin",
+              "queryToken": "dipak"
+            }
+          ],
+          "query": "Dipak",
+          "queryID": "development-q063"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c067",
+          "direction": "latinToDevanagari",
+          "displayName": "दिपक नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "दिपक",
+              "latinKey": "dipak",
+              "queryScript": "latin",
+              "queryToken": "dipak"
+            }
+          ],
+          "query": "Dipak",
+          "queryID": "development-q063"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c066",
+          "direction": "devanagariToLatin",
+          "displayName": "Deepak Mehta",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "deepak",
+              "latinKey": "deepak",
+              "queryScript": "devanagari",
+              "queryToken": "दीपक"
+            }
+          ],
+          "query": "दीपक",
+          "queryID": "development-q064"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c069",
+          "direction": "latinToDevanagari",
+          "displayName": "प्रज्ञा दत्त",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "प्रज्ञा",
+              "latinKey": "pragya",
+              "queryScript": "latin",
+              "queryToken": "pragya"
+            }
+          ],
+          "query": "Pragya",
+          "queryID": "development-q067"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c070",
+          "direction": "devanagariToLatin",
+          "displayName": "Pragya राव",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "pragya",
+              "latinKey": "pragya",
+              "queryScript": "devanagari",
+              "queryToken": "प्रज्ञा"
+            }
+          ],
+          "query": "प्रज्ञा",
+          "queryID": "development-q068"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c073",
+          "direction": "latinToDevanagari",
+          "displayName": "ऋषि नायर",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "ऋषि",
+              "latinKey": "rishi",
+              "queryScript": "latin",
+              "queryToken": "rishi"
+            }
+          ],
+          "query": "Rishi",
+          "queryID": "development-q072"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c075",
+          "direction": "latinToDevanagari",
+          "displayName": "रिशी नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "रिशी",
+              "latinKey": "rishi",
+              "queryScript": "latin",
+              "queryToken": "rishi"
+            }
+          ],
+          "query": "Rishi",
+          "queryID": "development-q072"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c074",
+          "direction": "devanagariToLatin",
+          "displayName": "Rishi Bhatt",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "rishi",
+              "latinKey": "rishi",
+              "queryScript": "devanagari",
+              "queryToken": "ऋषि"
+            }
+          ],
+          "query": "ऋषि",
+          "queryID": "development-q073"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c077",
+          "direction": "latinToDevanagari",
+          "displayName": "विमला कपूर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedMedialSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "विमला",
+              "latinKey": "vimla",
+              "queryScript": "latin",
+              "queryToken": "vimla"
+            }
+          ],
+          "query": "Vimla",
+          "queryID": "development-q076"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c079",
+          "direction": "latinToDevanagari",
+          "displayName": "विमला कपूर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedMedialSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "विमला",
+              "latinKey": "vimla",
+              "queryScript": "latin",
+              "queryToken": "vimla"
+            }
+          ],
+          "query": "Vimla",
+          "queryID": "development-q076"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c078",
+          "direction": "devanagariToLatin",
+          "displayName": "Vimla Rao",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedMedialSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "vimla",
+              "latinKey": "vimla",
+              "queryScript": "devanagari",
+              "queryToken": "विमला"
+            }
+          ],
+          "query": "विमला",
+          "queryID": "development-q077"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c082",
+          "direction": "latinToDevanagari",
+          "displayName": "कमला जैन",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedMedialSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कमला",
+              "latinKey": "kamla",
+              "queryScript": "latin",
+              "queryToken": "kamla"
+            }
+          ],
+          "query": "Kamla",
+          "queryID": "development-q080"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c083",
+          "direction": "devanagariToLatin",
+          "displayName": "Kamala Verma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kamala",
+              "latinKey": "kamala",
+              "queryScript": "devanagari",
+              "queryToken": "कमला"
+            }
+          ],
+          "query": "कमला",
+          "queryID": "development-q081"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c086",
+          "direction": "latinToDevanagari",
+          "displayName": "अर्चना Bhatt",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedMedialSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अर्चना",
+              "latinKey": "archna",
+              "queryScript": "latin",
+              "queryToken": "archna"
+            }
+          ],
+          "query": "Archna",
+          "queryID": "development-q084"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c087",
+          "direction": "devanagariToLatin",
+          "displayName": "Archana Rao",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "archana",
+              "latinKey": "archana",
+              "queryScript": "devanagari",
+              "queryToken": "अर्चना"
+            }
+          ],
+          "query": "अर्चना",
+          "queryID": "development-q085"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c090",
+          "direction": "latinToDevanagari",
+          "displayName": "मोहित नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "मोहित",
+              "latinKey": "mohit",
+              "queryScript": "latin",
+              "queryToken": "mohit"
+            }
+          ],
+          "query": "Mohit",
+          "queryID": "development-q088"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c092",
+          "direction": "latinToDevanagari",
+          "displayName": "मोहीत नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "मोहीत",
+              "latinKey": "mohit",
+              "queryScript": "latin",
+              "queryToken": "mohit"
+            }
+          ],
+          "query": "Mohit",
+          "queryID": "development-q088"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c091",
+          "direction": "devanagariToLatin",
+          "displayName": "Mohit वर्मा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "mohit",
+              "latinKey": "mohit",
+              "queryScript": "devanagari",
+              "queryToken": "मोहित"
+            }
+          ],
+          "query": "मोहित",
+          "queryID": "development-q089"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c094",
+          "direction": "latinToDevanagari",
+          "displayName": "शेखर भट्ट",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शेखर",
+              "latinKey": "shekhar",
+              "queryScript": "latin",
+              "queryToken": "shekhar"
+            }
+          ],
+          "query": "Shekhar",
+          "queryID": "development-q092"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c095",
+          "direction": "devanagariToLatin",
+          "displayName": "Shekhar Mehta",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "shekhar",
+              "latinKey": "shekhar",
+              "queryScript": "devanagari",
+              "queryToken": "शेखर"
+            }
+          ],
+          "query": "शेखर",
+          "queryID": "development-q093"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c096",
+          "direction": "devanagariToLatin",
+          "displayName": "Shekhar Mehta",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "shekhar",
+              "latinKey": "shekhar",
+              "queryScript": "devanagari",
+              "queryToken": "शेखर"
+            }
+          ],
+          "query": "शेखर",
+          "queryID": "development-q093"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c099",
+          "direction": "latinToDevanagari",
+          "displayName": "शक्ति मेहता",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "शक्ति",
+              "latinKey": "shakti",
+              "queryScript": "latin",
+              "queryToken": "shakti"
+            }
+          ],
+          "query": "Shakti",
+          "queryID": "development-q096"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c100",
+          "direction": "devanagariToLatin",
+          "displayName": "Shakti Dutt",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "shakti",
+              "latinKey": "shakti",
+              "queryScript": "devanagari",
+              "queryToken": "शक्ति"
+            }
+          ],
+          "query": "शक्ति",
+          "queryID": "development-q097"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c103",
+          "direction": "latinToDevanagari",
+          "displayName": "लक्ष्मी नायर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "लक्ष्मी",
+              "latinKey": "lakshmi",
+              "queryScript": "latin",
+              "queryToken": "lakshmi"
+            }
+          ],
+          "query": "Lakshmi",
+          "queryID": "development-q100"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c105",
+          "direction": "latinToDevanagari",
+          "displayName": "लक्ष्मि नायर",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "लक्ष्मि",
+              "latinKey": "lakshmi",
+              "queryScript": "latin",
+              "queryToken": "lakshmi"
+            }
+          ],
+          "query": "Lakshmi",
+          "queryID": "development-q100"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c104",
+          "direction": "devanagariToLatin",
+          "displayName": "Lakshmi Mehta",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "latin",
+              "contactToken": "lakshmi",
+              "latinKey": "lakshmi",
+              "queryScript": "devanagari",
+              "queryToken": "लक्ष्मी"
+            }
+          ],
+          "query": "लक्ष्मी",
+          "queryID": "development-q101"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "development-c110",
+          "direction": "devanagariToLatin",
+          "displayName": "Rohan Sinha",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "sinha",
+              "latinKey": "sinha",
+              "queryScript": "devanagari",
+              "queryToken": "सिंह"
+            }
+          ],
+          "query": "सिंह",
+          "queryID": "development-q106"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c111",
+          "direction": "latinToDevanagari",
+          "displayName": "राहुल शर्मा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "राहुल",
+              "latinKey": "rahul",
+              "queryScript": "latin",
+              "queryToken": "rahul"
+            },
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शर्मा",
+              "latinKey": "sharma",
+              "queryScript": "latin",
+              "queryToken": "sharma"
+            }
+          ],
+          "query": "Rahul Sharma",
+          "queryID": "development-q109"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c112",
+          "direction": "devanagariToLatin",
+          "displayName": "Rahul Sharma",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "rahul",
+              "latinKey": "rahul",
+              "queryScript": "devanagari",
+              "queryToken": "राहुल"
+            },
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "sharma",
+              "latinKey": "sharma",
+              "queryScript": "devanagari",
+              "queryToken": "शर्मा"
+            }
+          ],
+          "query": "राहुल शर्मा",
+          "queryID": "development-q110"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c113",
+          "direction": "latinToDevanagari",
+          "displayName": "शिवम कुमार",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शिवम",
+              "latinKey": "shivam",
+              "queryScript": "latin",
+              "queryToken": "shivam"
+            },
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कुमार",
+              "latinKey": "kumar",
+              "queryScript": "latin",
+              "queryToken": "kumar"
+            }
+          ],
+          "query": "Shivam Kumar",
+          "queryID": "development-q111"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "development-c114",
+          "direction": "devanagariToLatin",
+          "displayName": "Shivam Kumar",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "shivam",
+              "latinKey": "shivam",
+              "queryScript": "devanagari",
+              "queryToken": "शिवम"
+            },
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kumar",
+              "latinKey": "kumar",
+              "queryScript": "devanagari",
+              "queryToken": "कुमार"
+            }
+          ],
+          "query": "शिवम कुमार",
+          "queryID": "development-q112"
+        }
+      ],
+      "collisions": {
+        "native": {
+          "ambiguousDevanagariTokens": {},
+          "ambiguousLatinTokens": {
+            "ankita": [
+              "अंकित",
+              "अंकिता"
+            ],
+            "dharmendra": [
+              "धर्मेंद्र",
+              "धर्मेन्द्र"
+            ],
+            "gupta": [
+              "गुप्त",
+              "गुप्ता"
+            ],
+            "kamala": [
+              "कमल",
+              "कमला"
+            ],
+            "rama": [
+              "रम",
+              "राम"
+            ],
+            "sakti": [
+              "शक्ति",
+              "सक्ति"
+            ],
+            "sinha": [
+              "सिंह",
+              "सिन्हा"
+            ],
+            "sunila": [
+              "सुनिल",
+              "सुनील"
+            ]
+          },
+          "devanagariDistinctTokens": 68,
+          "latinDistinctTokens": 68,
+          "sharedKeyPairRate": 0.004541522491349481,
+          "sharedKeyPairs": 21,
+          "totalCrossPairs": 4624
+        },
+        "proposed": {
+          "ambiguousDevanagariTokens": {
+            "अंकित": [
+              "ankit",
+              "ankita"
+            ],
+            "अमीत": [
+              "ameet",
+              "amit"
+            ],
+            "कमल": [
+              "kamal",
+              "kamala"
+            ],
+            "गुप्त": [
+              "gupt",
+              "gupta"
+            ],
+            "मोहीत": [
+              "moheet",
+              "mohit"
+            ],
+            "रम": [
+              "ram",
+              "rama"
+            ],
+            "राम": [
+              "ram",
+              "rama"
+            ],
+            "सुनिल": [
+              "sunil",
+              "sunila"
+            ],
+            "सुनील": [
+              "sunil",
+              "sunila"
+            ]
+          },
+          "ambiguousLatinTokens": {
+            "amit": [
+              "अमित",
+              "अमीत"
+            ],
+            "ankita": [
+              "अंकित",
+              "अंकिता"
+            ],
+            "dharmendra": [
+              "धर्मेंद्र",
+              "धर्मेन्द्र"
+            ],
+            "gupta": [
+              "गुप्त",
+              "गुप्ता"
+            ],
+            "kamala": [
+              "कमल",
+              "कमला"
+            ],
+            "krishna": [
+              "कृष्ण",
+              "कृष्णा"
+            ],
+            "lakshmi": [
+              "लक्ष्मि",
+              "लक्ष्मी"
+            ],
+            "mohit": [
+              "मोहित",
+              "मोहीत"
+            ],
+            "ram": [
+              "रम",
+              "राम"
+            ],
+            "rama": [
+              "रम",
+              "राम"
+            ],
+            "rishi": [
+              "ऋषि",
+              "रिशी"
+            ],
+            "sinha": [
+              "सिंह",
+              "सिन्हा"
+            ],
+            "sunil": [
+              "सुनिल",
+              "सुनील"
+            ],
+            "sunila": [
+              "सुनिल",
+              "सुनील"
+            ]
+          },
+          "devanagariDistinctTokens": 68,
+          "latinDistinctTokens": 68,
+          "sharedKeyPairRate": 0.01513840830449827,
+          "sharedKeyPairs": 70,
+          "totalCrossPairs": 4624
+        }
+      },
+      "contactCount": 180,
+      "directions": {
+        "allEligible": {
+          "additionalFalsePositive": 25,
+          "additionalRelevant": 60,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 58,
+              "averageCandidates": 1.894736842105263,
+              "counts": {
+                "fn": 4,
+                "fp": 156,
+                "tn": 20300,
+                "tp": 60
+              },
+              "falsePositiveRate": 0.007626124364489636,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.5,
+              "precision": 0.2777777777777778,
+              "precisionAt5": 0.10526315789473678,
+              "queries": 114,
+              "recall": 0.9375,
+              "recallAt5": 0.9310344827586207,
+              "top1Accuracy": 0.017241379310344827
+            },
+            "exact": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.6228070175438597,
+              "counts": {
+                "fn": 64,
+                "fp": 71,
+                "tn": 20385,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.003470864294094642,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.9285714285714286,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 114,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.5263157894736842,
+              "counts": {
+                "fn": 64,
+                "fp": 60,
+                "tn": 20396,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.002933124755572937,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.5892857142857143,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 114,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.17543859649122806,
+              "counts": {
+                "fn": 54,
+                "fp": 10,
+                "tn": 20446,
+                "tp": 10
+              },
+              "falsePositiveRate": 0.0004888541259288229,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.9821428571428571,
+              "precision": 0.5,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 114,
+              "recall": 0.15625,
+              "recallAt5": 0.13793103448275862,
+              "top1Accuracy": 0.10344827586206896
+            },
+            "proposed": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.7456140350877193,
+              "counts": {
+                "fn": 4,
+                "fp": 25,
+                "tn": 20431,
+                "tp": 60
+              },
+              "falsePositiveRate": 0.0012221353148220572,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.9642857142857143,
+              "precision": 0.7058823529411765,
+              "precisionAt5": 0.10526315789473678,
+              "queries": 114,
+              "recall": 0.9375,
+              "recallAt5": 0.9310344827586207,
+              "top1Accuracy": 0.7068965517241379
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 62,
+              "averageCandidates": 1.894736842105263,
+              "counts": {
+                "fn": 5,
+                "fp": 124,
+                "tn": 20299,
+                "tp": 92
+              },
+              "falsePositiveRate": 0.006071585957009254,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.5384615384615384,
+              "precision": 0.42592592592592593,
+              "precisionAt5": 0.1614035087719297,
+              "queries": 114,
+              "recall": 0.9484536082474226,
+              "recallAt5": 0.946236559139785,
+              "top1Accuracy": 0.41935483870967744
+            },
+            "exact": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.6228070175438597,
+              "counts": {
+                "fn": 67,
+                "fp": 41,
+                "tn": 20382,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.0020075405180433824,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 1,
+              "precision": 0.4225352112676056,
+              "precisionAt5": 0.052631578947368446,
+              "queries": 114,
+              "recall": 0.30927835051546393,
+              "recallAt5": 0.23655913978494622,
+              "top1Accuracy": 0.3709677419354839
+            },
+            "existing": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.5263157894736842,
+              "counts": {
+                "fn": 95,
+                "fp": 58,
+                "tn": 20365,
+                "tp": 2
+              },
+              "falsePositiveRate": 0.0028399353669881994,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.5576923076923077,
+              "precision": 0.03333333333333333,
+              "precisionAt5": 0.0035087719298245615,
+              "queries": 114,
+              "recall": 0.020618556701030927,
+              "recallAt5": 0.016129032258064516,
+              "top1Accuracy": 0.03225806451612903
+            },
+            "native": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.17543859649122806,
+              "counts": {
+                "fn": 87,
+                "fp": 10,
+                "tn": 20413,
+                "tp": 10
+              },
+              "falsePositiveRate": 0.0004896440287910689,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.9807692307692307,
+              "precision": 0.5,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 114,
+              "recall": 0.10309278350515463,
+              "recallAt5": 0.08870967741935484,
+              "top1Accuracy": 0.0967741935483871
+            },
+            "proposed": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.7456140350877193,
+              "counts": {
+                "fn": 37,
+                "fp": 25,
+                "tn": 20398,
+                "tp": 60
+              },
+              "falsePositiveRate": 0.0012241100719776721,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.7058823529411765,
+              "precisionAt5": 0.10526315789473678,
+              "queries": 114,
+              "recall": 0.6185567010309279,
+              "recallAt5": 0.6935483870967742,
+              "top1Accuracy": 0.6612903225806451
+            }
+          }
+        },
+        "control": {
+          "additionalFalsePositive": 0,
+          "additionalRelevant": 0,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "exact": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "existing": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "native": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "proposed": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "exact": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "existing": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "native": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "proposed": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            }
+          }
+        },
+        "devanagariToLatin": {
+          "additionalFalsePositive": 10,
+          "additionalRelevant": 30,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 28,
+              "averageCandidates": 1.4074074074074074,
+              "counts": {
+                "fn": 1,
+                "fp": 46,
+                "tn": 9643,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.00474765197646816,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.39473684210526316,
+              "precisionAt5": 0.11111111111111116,
+              "queries": 54,
+              "recall": 0.967741935483871,
+              "recallAt5": 0.9642857142857143,
+              "top1Accuracy": 0
+            },
+            "exact": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 31,
+                "fp": 36,
+                "tn": 9653,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.003715553720714212,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 54,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 28,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 31,
+                "fp": 0,
+                "tn": 9689,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 54,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.2222222222222222,
+              "counts": {
+                "fn": 26,
+                "fp": 7,
+                "tn": 9682,
+                "tp": 5
+              },
+              "falsePositiveRate": 0.0007224687790277634,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.4166666666666667,
+              "precisionAt5": 0.018518518518518517,
+              "queries": 54,
+              "recall": 0.16129032258064516,
+              "recallAt5": 0.14285714285714285,
+              "top1Accuracy": 0.14285714285714285
+            },
+            "proposed": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.7407407407407407,
+              "counts": {
+                "fn": 1,
+                "fp": 10,
+                "tn": 9679,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.0010320982557539477,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.75,
+              "precisionAt5": 0.11111111111111116,
+              "queries": 54,
+              "recall": 0.967741935483871,
+              "recallAt5": 0.9642857142857143,
+              "top1Accuracy": 0.75
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 28,
+              "averageCandidates": 1.4074074074074074,
+              "counts": {
+                "fn": 1,
+                "fp": 32,
+                "tn": 9643,
+                "tp": 44
+              },
+              "falsePositiveRate": 0.0033074935400516795,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.5789473684210527,
+              "precisionAt5": 0.16296296296296303,
+              "queries": 54,
+              "recall": 0.9777777777777777,
+              "recallAt5": 0.9642857142857143,
+              "top1Accuracy": 0.35714285714285715
+            },
+            "exact": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 31,
+                "fp": 22,
+                "tn": 9653,
+                "tp": 14
+              },
+              "falsePositiveRate": 0.00227390180878553,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.3888888888888889,
+              "precisionAt5": 0.051851851851851864,
+              "queries": 54,
+              "recall": 0.3111111111111111,
+              "recallAt5": 0.20833333333333331,
+              "top1Accuracy": 0.35714285714285715
+            },
+            "existing": {
+              "answerableQueries": 28,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 45,
+                "fp": 0,
+                "tn": 9675,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 54,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.2222222222222222,
+              "counts": {
+                "fn": 40,
+                "fp": 7,
+                "tn": 9668,
+                "tp": 5
+              },
+              "falsePositiveRate": 0.0007235142118863049,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.4166666666666667,
+              "precisionAt5": 0.018518518518518517,
+              "queries": 54,
+              "recall": 0.1111111111111111,
+              "recallAt5": 0.10714285714285714,
+              "top1Accuracy": 0.14285714285714285
+            },
+            "proposed": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.7407407407407407,
+              "counts": {
+                "fn": 15,
+                "fp": 10,
+                "tn": 9665,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.0010335917312661498,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.75,
+              "precisionAt5": 0.11111111111111116,
+              "queries": 54,
+              "recall": 0.6666666666666666,
+              "recallAt5": 0.7559523809523808,
+              "top1Accuracy": 0.75
+            }
+          }
+        },
+        "latinToDevanagari": {
+          "additionalFalsePositive": 15,
+          "additionalRelevant": 30,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 28,
+              "averageCandidates": 2.4035087719298245,
+              "counts": {
+                "fn": 1,
+                "fp": 107,
+                "tn": 10122,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.010460455567504155,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.10344827586206896,
+              "precision": 0.21897810218978103,
+              "precisionAt5": 0.10526315789473689,
+              "queries": 57,
+              "recall": 0.967741935483871,
+              "recallAt5": 0.9642857142857143,
+              "top1Accuracy": 0.03571428571428571
+            },
+            "exact": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.5614035087719298,
+              "counts": {
+                "fn": 31,
+                "fp": 32,
+                "tn": 10197,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.0031283605435526445,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.896551724137931,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 57,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 28,
+              "averageCandidates": 1.0526315789473684,
+              "counts": {
+                "fn": 31,
+                "fp": 60,
+                "tn": 10169,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.005865676019161208,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.20689655172413793,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 57,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.14035087719298245,
+              "counts": {
+                "fn": 26,
+                "fp": 3,
+                "tn": 10226,
+                "tp": 5
+              },
+              "falsePositiveRate": 0.00029328380095806043,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 1,
+              "precision": 0.625,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 57,
+              "recall": 0.16129032258064516,
+              "recallAt5": 0.14285714285714285,
+              "top1Accuracy": 0.07142857142857142
+            },
+            "proposed": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.7894736842105263,
+              "counts": {
+                "fn": 1,
+                "fp": 15,
+                "tn": 10214,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.001466419004790302,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.9655172413793104,
+              "precision": 0.6666666666666666,
+              "precisionAt5": 0.10526315789473689,
+              "queries": 57,
+              "recall": 0.967741935483871,
+              "recallAt5": 0.9642857142857143,
+              "top1Accuracy": 0.7142857142857143
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 31,
+              "averageCandidates": 2.4035087719298245,
+              "counts": {
+                "fn": 2,
+                "fp": 92,
+                "tn": 10121,
+                "tp": 45
+              },
+              "falsePositiveRate": 0.009008126897091942,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.11538461538461539,
+              "precision": 0.3284671532846715,
+              "precisionAt5": 0.15789473684210534,
+              "queries": 57,
+              "recall": 0.9574468085106383,
+              "recallAt5": 0.9569892473118279,
+              "top1Accuracy": 0.41935483870967744
+            },
+            "exact": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.5614035087719298,
+              "counts": {
+                "fn": 34,
+                "fp": 19,
+                "tn": 10194,
+                "tp": 13
+              },
+              "falsePositiveRate": 0.001860374033095075,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.40625,
+              "precisionAt5": 0.0456140350877193,
+              "queries": 57,
+              "recall": 0.2765957446808511,
+              "recallAt5": 0.22043010752688175,
+              "top1Accuracy": 0.3225806451612903
+            },
+            "existing": {
+              "answerableQueries": 31,
+              "averageCandidates": 1.0526315789473684,
+              "counts": {
+                "fn": 45,
+                "fp": 58,
+                "tn": 10155,
+                "tp": 2
+              },
+              "falsePositiveRate": 0.0056790365220797025,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.11538461538461539,
+              "precision": 0.03333333333333333,
+              "precisionAt5": 0.007017543859649123,
+              "queries": 57,
+              "recall": 0.0425531914893617,
+              "recallAt5": 0.03225806451612903,
+              "top1Accuracy": 0.06451612903225806
+            },
+            "native": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.14035087719298245,
+              "counts": {
+                "fn": 42,
+                "fp": 3,
+                "tn": 10210,
+                "tp": 5
+              },
+              "falsePositiveRate": 0.0002937432683834329,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.625,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 57,
+              "recall": 0.10638297872340426,
+              "recallAt5": 0.08064516129032258,
+              "top1Accuracy": 0.06451612903225806
+            },
+            "proposed": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.7894736842105263,
+              "counts": {
+                "fn": 17,
+                "fp": 15,
+                "tn": 10198,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.0014687163419171644,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.6666666666666666,
+              "precisionAt5": 0.10526315789473689,
+              "queries": 57,
+              "recall": 0.6382978723404256,
+              "recallAt5": 0.7043010752688171,
+              "top1Accuracy": 0.6451612903225806
+            }
+          }
+        },
+        "mixed": {
+          "additionalFalsePositive": 0,
+          "additionalRelevant": 0,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 2,
+              "averageCandidates": 1,
+              "counts": {
+                "fn": 2,
+                "fp": 3,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.0055762081784386614,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 0,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "exact": {
+              "answerableQueries": 2,
+              "averageCandidates": 1,
+              "counts": {
+                "fn": 2,
+                "fp": 3,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.0055762081784386614,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 0,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 2,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 538,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 2,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 538,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "proposed": {
+              "answerableQueries": 2,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 538,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 3,
+              "averageCandidates": 1,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 535,
+                "tp": 3
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precision": 1,
+              "precisionAt5": 0.20000000000000004,
+              "queries": 3,
+              "recall": 0.6,
+              "recallAt5": 0.6666666666666666,
+              "top1Accuracy": 1
+            },
+            "exact": {
+              "answerableQueries": 3,
+              "averageCandidates": 1,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 535,
+                "tp": 3
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precision": 1,
+              "precisionAt5": 0.20000000000000004,
+              "queries": 3,
+              "recall": 0.6,
+              "recallAt5": 0.6666666666666666,
+              "top1Accuracy": 1
+            },
+            "existing": {
+              "answerableQueries": 3,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 5,
+                "fp": 0,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 3,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 5,
+                "fp": 0,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "proposed": {
+              "answerableQueries": 3,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 5,
+                "fp": 0,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            }
+          }
+        }
+      },
+      "distinctAdditionalFalsePositiveIDs": 21,
+      "distinctAdditionalRelevantIDs": 60,
+      "queryCount": 119
+    },
+    "held-out": {
+      "additionalPairs": [
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c001",
+          "direction": "latinToDevanagari",
+          "displayName": "अनघ Sisodia",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अनघ",
+              "latinKey": "anagh",
+              "queryScript": "latin",
+              "queryToken": "anagh"
+            }
+          ],
+          "query": "Anagh",
+          "queryID": "held-out-q001"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c003",
+          "direction": "latinToDevanagari",
+          "displayName": "अनघ Sisodia",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "अनघ",
+              "latinKey": "anagh",
+              "queryScript": "latin",
+              "queryToken": "anagh"
+            }
+          ],
+          "query": "Anagh",
+          "queryID": "held-out-q001"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c002",
+          "direction": "devanagariToLatin",
+          "displayName": "Anagh Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "anagh",
+              "latinKey": "anagh",
+              "queryScript": "devanagari",
+              "queryToken": "अनघ"
+            }
+          ],
+          "query": "अनघ",
+          "queryID": "held-out-q002"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c004",
+          "direction": "devanagariToLatin",
+          "displayName": "Anagh Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "anagh",
+              "latinKey": "anagh",
+              "queryScript": "devanagari",
+              "queryToken": "अनघ"
+            }
+          ],
+          "query": "अनघ",
+          "queryID": "held-out-q002"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c007",
+          "direction": "latinToDevanagari",
+          "displayName": "इन्दु ओझा",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "इन्दु",
+              "latinKey": "indu",
+              "queryScript": "latin",
+              "queryToken": "indu"
+            }
+          ],
+          "query": "Indu",
+          "queryID": "held-out-q006"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c009",
+          "direction": "latinToDevanagari",
+          "displayName": "इन्दू ओझा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedOO"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "इन्दू",
+              "latinKey": "indu",
+              "queryScript": "latin",
+              "queryToken": "indu"
+            }
+          ],
+          "query": "Indu",
+          "queryID": "held-out-q006"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c008",
+          "direction": "devanagariToLatin",
+          "displayName": "Indu हलधर",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "indu",
+              "latinKey": "indu",
+              "queryScript": "devanagari",
+              "queryToken": "इन्दु"
+            }
+          ],
+          "query": "इन्दु",
+          "queryID": "held-out-q007"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c011",
+          "direction": "latinToDevanagari",
+          "displayName": "उत्कर्ष ओझा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "उत्कर्ष",
+              "latinKey": "utkarsh",
+              "queryScript": "latin",
+              "queryToken": "utkarsh"
+            }
+          ],
+          "query": "Utkarsh",
+          "queryID": "held-out-q010"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c012",
+          "direction": "devanagariToLatin",
+          "displayName": "Utkarsh Sisodia",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "utkarsh",
+              "latinKey": "utkarsh",
+              "queryScript": "devanagari",
+              "queryToken": "उत्कर्ष"
+            }
+          ],
+          "query": "उत्कर्ष",
+          "queryID": "held-out-q011"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c015",
+          "direction": "latinToDevanagari",
+          "displayName": "हर्षित पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "हर्षित",
+              "latinKey": "harshit",
+              "queryScript": "latin",
+              "queryToken": "harshit"
+            }
+          ],
+          "query": "Harshit",
+          "queryID": "held-out-q014"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c016",
+          "direction": "devanagariToLatin",
+          "displayName": "Harshit Dwivedi",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "harshit",
+              "latinKey": "harshit",
+              "queryScript": "devanagari",
+              "queryToken": "हर्षित"
+            }
+          ],
+          "query": "हर्षित",
+          "queryID": "held-out-q015"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c018",
+          "direction": "devanagariToLatin",
+          "displayName": "Harshita Dwivedi",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "harshita",
+              "latinKey": "harshita",
+              "queryScript": "devanagari",
+              "queryToken": "हर्षित"
+            }
+          ],
+          "query": "हर्षित",
+          "queryID": "held-out-q015"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c019",
+          "direction": "latinToDevanagari",
+          "displayName": "सौरव हलधर",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "सौरव",
+              "latinKey": "saurav",
+              "queryScript": "latin",
+              "queryToken": "saurav"
+            }
+          ],
+          "query": "Saurav",
+          "queryID": "held-out-q018"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c020",
+          "direction": "devanagariToLatin",
+          "displayName": "Saurav Ojha",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "saurav",
+              "latinKey": "saurav",
+              "queryScript": "devanagari",
+              "queryToken": "सौरव"
+            }
+          ],
+          "query": "सौरव",
+          "queryID": "held-out-q019"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c024",
+          "direction": "devanagariToLatin",
+          "displayName": "Bhuvika Haldhar",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "bhuvika",
+              "latinKey": "bhuvika",
+              "queryScript": "devanagari",
+              "queryToken": "भुविका"
+            }
+          ],
+          "query": "भुविका",
+          "queryID": "held-out-q023"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c027",
+          "direction": "latinToDevanagari",
+          "displayName": "शैला कुशवाहा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "शैला",
+              "latinKey": "shaila",
+              "queryScript": "latin",
+              "queryToken": "shaila"
+            }
+          ],
+          "query": "Shaila",
+          "queryID": "held-out-q026"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c028",
+          "direction": "devanagariToLatin",
+          "displayName": "Shaila पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "shaila",
+              "latinKey": "shaila",
+              "queryScript": "devanagari",
+              "queryToken": "शैला"
+            }
+          ],
+          "query": "शैला",
+          "queryID": "held-out-q027"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c031",
+          "direction": "latinToDevanagari",
+          "displayName": "दैविक सिसोदिया",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "दैविक",
+              "latinKey": "daivik",
+              "queryScript": "latin",
+              "queryToken": "daivik"
+            }
+          ],
+          "query": "Daivik",
+          "queryID": "held-out-q030"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c032",
+          "direction": "devanagariToLatin",
+          "displayName": "Daivik Pathak",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "daivik",
+              "latinKey": "daivik",
+              "queryScript": "devanagari",
+              "queryToken": "दैविक"
+            }
+          ],
+          "query": "दैविक",
+          "queryID": "held-out-q031"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c035",
+          "direction": "latinToDevanagari",
+          "displayName": "प्रभाकर सिसोदिया",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "प्रभाकर",
+              "latinKey": "prabhakar",
+              "queryScript": "latin",
+              "queryToken": "prabhakar"
+            }
+          ],
+          "query": "Prabhakar",
+          "queryID": "held-out-q034"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c036",
+          "direction": "devanagariToLatin",
+          "displayName": "Prabhakar Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "prabhakar",
+              "latinKey": "prabhakar",
+              "queryScript": "devanagari",
+              "queryToken": "प्रभाकर"
+            }
+          ],
+          "query": "प्रभाकर",
+          "queryID": "held-out-q035"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c039",
+          "direction": "latinToDevanagari",
+          "displayName": "अपूर्व सिसोदिया",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "अपूर्व",
+              "latinKey": "apoorva",
+              "queryScript": "latin",
+              "queryToken": "apoorva"
+            }
+          ],
+          "query": "Apoorva",
+          "queryID": "held-out-q039"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c041",
+          "direction": "latinToDevanagari",
+          "displayName": "अपूर्व सिसोदिया",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "अपूर्व",
+              "latinKey": "apoorva",
+              "queryScript": "latin",
+              "queryToken": "apoorva"
+            }
+          ],
+          "query": "Apoorva",
+          "queryID": "held-out-q039"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c040",
+          "direction": "devanagariToLatin",
+          "displayName": "Apurva Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedOO"
+              ],
+              "contactScript": "latin",
+              "contactToken": "apurva",
+              "latinKey": "apurva",
+              "queryScript": "devanagari",
+              "queryToken": "अपूर्व"
+            }
+          ],
+          "query": "अपूर्व",
+          "queryID": "held-out-q040"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c043",
+          "direction": "devanagariToLatin",
+          "displayName": "Apurv Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedOO",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "apurv",
+              "latinKey": "apurv",
+              "queryScript": "devanagari",
+              "queryToken": "अपूर्व"
+            }
+          ],
+          "query": "अपूर्व",
+          "queryID": "held-out-q040"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c044",
+          "direction": "latinToDevanagari",
+          "displayName": "नैना Solanki",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "नैना",
+              "latinKey": "naina",
+              "queryScript": "latin",
+              "queryToken": "naina"
+            }
+          ],
+          "query": "Naina",
+          "queryID": "held-out-q043"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c113",
+          "direction": "latinToDevanagari",
+          "displayName": "नैना ओझा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "नैना",
+              "latinKey": "naina",
+              "queryScript": "latin",
+              "queryToken": "naina"
+            }
+          ],
+          "query": "Naina",
+          "queryID": "held-out-q043"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c045",
+          "direction": "devanagariToLatin",
+          "displayName": "Naina Pathak",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "naina",
+              "latinKey": "naina",
+              "queryScript": "devanagari",
+              "queryToken": "नैना"
+            }
+          ],
+          "query": "नैना",
+          "queryID": "held-out-q044"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c114",
+          "direction": "devanagariToLatin",
+          "displayName": "Naina Ojha",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "naina",
+              "latinKey": "naina",
+              "queryScript": "devanagari",
+              "queryToken": "नैना"
+            }
+          ],
+          "query": "नैना",
+          "queryID": "held-out-q044"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c048",
+          "direction": "latinToDevanagari",
+          "displayName": "कृतिका कुशवाहा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कृतिका",
+              "latinKey": "kritika",
+              "queryScript": "latin",
+              "queryToken": "kritika"
+            }
+          ],
+          "query": "Kritika",
+          "queryID": "held-out-q047"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c051",
+          "direction": "latinToDevanagari",
+          "displayName": "क्रितिका कुशवाहा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "क्रितिका",
+              "latinKey": "kritika",
+              "queryScript": "latin",
+              "queryToken": "kritika"
+            }
+          ],
+          "query": "Kritika",
+          "queryID": "held-out-q047"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c115",
+          "direction": "latinToDevanagari",
+          "displayName": "कृतिका Solanki",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कृतिका",
+              "latinKey": "kritika",
+              "queryScript": "latin",
+              "queryToken": "kritika"
+            }
+          ],
+          "query": "Kritika",
+          "queryID": "held-out-q047"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c049",
+          "direction": "devanagariToLatin",
+          "displayName": "Kritika भदौरिया",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kritika",
+              "latinKey": "kritika",
+              "queryScript": "devanagari",
+              "queryToken": "कृतिका"
+            }
+          ],
+          "query": "कृतिका",
+          "queryID": "held-out-q048"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c050",
+          "direction": "devanagariToLatin",
+          "displayName": "Kritika भदौरिया",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kritika",
+              "latinKey": "kritika",
+              "queryScript": "devanagari",
+              "queryToken": "कृतिका"
+            }
+          ],
+          "query": "कृतिका",
+          "queryID": "held-out-q048"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c116",
+          "direction": "devanagariToLatin",
+          "displayName": "Kritika सोलंकी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kritika",
+              "latinKey": "kritika",
+              "queryScript": "devanagari",
+              "queryToken": "कृतिका"
+            }
+          ],
+          "query": "कृतिका",
+          "queryID": "held-out-q048"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c053",
+          "direction": "latinToDevanagari",
+          "displayName": "प्राची भदौरिया",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "प्राची",
+              "latinKey": "praachee",
+              "queryScript": "latin",
+              "queryToken": "praachee"
+            }
+          ],
+          "query": "Praachee",
+          "queryID": "held-out-q051"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c054",
+          "direction": "devanagariToLatin",
+          "displayName": "Prachi Pathak",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "shortenedEE"
+              ],
+              "contactScript": "latin",
+              "contactToken": "prachi",
+              "latinKey": "prachi",
+              "queryScript": "devanagari",
+              "queryToken": "प्राची"
+            }
+          ],
+          "query": "प्राची",
+          "queryID": "held-out-q052"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c057",
+          "direction": "latinToDevanagari",
+          "displayName": "वेदांत द्विवेदी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "वेदांत",
+              "latinKey": "vedant",
+              "queryScript": "latin",
+              "queryToken": "vedant"
+            }
+          ],
+          "query": "Vedant",
+          "queryID": "held-out-q055"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c059",
+          "direction": "latinToDevanagari",
+          "displayName": "वेदन्त द्विवेदी",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "वेदन्त",
+              "latinKey": "vedant",
+              "queryScript": "latin",
+              "queryToken": "vedant"
+            }
+          ],
+          "query": "Vedant",
+          "queryID": "held-out-q055"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c058",
+          "direction": "devanagariToLatin",
+          "displayName": "Vedant Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "vedant",
+              "latinKey": "vedant",
+              "queryScript": "devanagari",
+              "queryToken": "वेदांत"
+            }
+          ],
+          "query": "वेदांत",
+          "queryID": "held-out-q056"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c061",
+          "direction": "latinToDevanagari",
+          "displayName": "चैतन्य कुशवाहा",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "चैतन्य",
+              "latinKey": "chaitanya",
+              "queryScript": "latin",
+              "queryToken": "chaitanya"
+            }
+          ],
+          "query": "Chaitanya",
+          "queryID": "held-out-q059"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c062",
+          "direction": "devanagariToLatin",
+          "displayName": "Chaitanya Solanki",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "latin",
+              "contactToken": "chaitanya",
+              "latinKey": "chaitanya",
+              "queryScript": "devanagari",
+              "queryToken": "चैतन्य"
+            }
+          ],
+          "query": "चैतन्य",
+          "queryID": "held-out-q060"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c065",
+          "direction": "latinToDevanagari",
+          "displayName": "ध्रुव Sisodia",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ध्रुव",
+              "latinKey": "dhruv",
+              "queryScript": "latin",
+              "queryToken": "dhruv"
+            }
+          ],
+          "query": "Dhruv",
+          "queryID": "held-out-q063"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c111",
+          "direction": "latinToDevanagari",
+          "displayName": "ध्रुव पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ध्रुव",
+              "latinKey": "dhruv",
+              "queryScript": "latin",
+              "queryToken": "dhruv"
+            }
+          ],
+          "query": "Dhruv",
+          "queryID": "held-out-q063"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c066",
+          "direction": "devanagariToLatin",
+          "displayName": "Dhruv Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "dhruv",
+              "latinKey": "dhruv",
+              "queryScript": "devanagari",
+              "queryToken": "ध्रुव"
+            }
+          ],
+          "query": "ध्रुव",
+          "queryID": "held-out-q064"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c112",
+          "direction": "devanagariToLatin",
+          "displayName": "Dhruv Pathak",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "dhruv",
+              "latinKey": "dhruv",
+              "queryScript": "devanagari",
+              "queryToken": "ध्रुव"
+            }
+          ],
+          "query": "ध्रुव",
+          "queryID": "held-out-q064"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c069",
+          "direction": "latinToDevanagari",
+          "displayName": "रुक्मिणी सिसोदिया",
+          "evidence": [
+            {
+              "adjustments": [],
+              "contactScript": "devanagari",
+              "contactToken": "रुक्मिणी",
+              "latinKey": "rukminee",
+              "queryScript": "latin",
+              "queryToken": "rukminee"
+            }
+          ],
+          "query": "Rukminee",
+          "queryID": "held-out-q067"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c070",
+          "direction": "devanagariToLatin",
+          "displayName": "Rukmini पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "latin",
+              "contactToken": "rukmini",
+              "latinKey": "rukmini",
+              "queryScript": "devanagari",
+              "queryToken": "रुक्मिणी"
+            }
+          ],
+          "query": "रुक्मिणी",
+          "queryID": "held-out-q068"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c073",
+          "direction": "latinToDevanagari",
+          "displayName": "मृणाल ओझा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "मृणाल",
+              "latinKey": "mrinaal",
+              "queryScript": "latin",
+              "queryToken": "mrinaal"
+            }
+          ],
+          "query": "Mrinaal",
+          "queryID": "held-out-q072"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c074",
+          "direction": "devanagariToLatin",
+          "displayName": "Mrinal Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "mrinal",
+              "latinKey": "mrinal",
+              "queryScript": "devanagari",
+              "queryToken": "मृणाल"
+            }
+          ],
+          "query": "मृणाल",
+          "queryID": "held-out-q073"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c076",
+          "direction": "devanagariToLatin",
+          "displayName": "Mrinala Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "mrinala",
+              "latinKey": "mrinala",
+              "queryScript": "devanagari",
+              "queryToken": "मृणाल"
+            }
+          ],
+          "query": "मृणाल",
+          "queryID": "held-out-q073"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c077",
+          "direction": "latinToDevanagari",
+          "displayName": "स्वप्निल कुशवाहा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "स्वप्निल",
+              "latinKey": "svapnil",
+              "queryScript": "latin",
+              "queryToken": "svapnil"
+            }
+          ],
+          "query": "Svapnil",
+          "queryID": "held-out-q076"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c079",
+          "direction": "latinToDevanagari",
+          "displayName": "स्वप्निल कुशवाहा",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "स्वप्निल",
+              "latinKey": "svapnil",
+              "queryScript": "latin",
+              "queryToken": "svapnil"
+            }
+          ],
+          "query": "Svapnil",
+          "queryID": "held-out-q076"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c082",
+          "direction": "latinToDevanagari",
+          "displayName": "समीक्षा सोलंकी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "shortenedEE"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "समीक्षा",
+              "latinKey": "samiksha",
+              "queryScript": "latin",
+              "queryToken": "samiksha"
+            }
+          ],
+          "query": "Samiksha",
+          "queryID": "held-out-q080"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c084",
+          "direction": "latinToDevanagari",
+          "displayName": "समिक्षा सोलंकी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "समिक्षा",
+              "latinKey": "samiksha",
+              "queryScript": "latin",
+              "queryToken": "samiksha"
+            }
+          ],
+          "query": "Samiksha",
+          "queryID": "held-out-q080"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c083",
+          "direction": "devanagariToLatin",
+          "displayName": "Sameeksha Dwivedi",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "sameeksha",
+              "latinKey": "sameeksha",
+              "queryScript": "devanagari",
+              "queryToken": "समीक्षा"
+            }
+          ],
+          "query": "समीक्षा",
+          "queryID": "held-out-q081"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c086",
+          "direction": "latinToDevanagari",
+          "displayName": "ज़रीना Kushwaha",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "shortenedEE"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ज़रीना",
+              "latinKey": "zarina",
+              "queryScript": "latin",
+              "queryToken": "zarina"
+            }
+          ],
+          "query": "Zarina",
+          "queryID": "held-out-q084"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c087",
+          "direction": "devanagariToLatin",
+          "displayName": "Zareena Bhadauria",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "zareena",
+              "latinKey": "zareena",
+              "queryScript": "devanagari",
+              "queryToken": "ज़रीना"
+            }
+          ],
+          "query": "ज़रीना",
+          "queryID": "held-out-q085"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c090",
+          "direction": "latinToDevanagari",
+          "displayName": "फ़रीद हलधर",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "फ़रीद",
+              "latinKey": "farid",
+              "queryScript": "latin",
+              "queryToken": "farid"
+            }
+          ],
+          "query": "Farid",
+          "queryID": "held-out-q088"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c091",
+          "direction": "devanagariToLatin",
+          "displayName": "Fareed पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "fareed",
+              "latinKey": "fareed",
+              "queryScript": "devanagari",
+              "queryToken": "फ़रीद"
+            }
+          ],
+          "query": "फ़रीद",
+          "queryID": "held-out-q089"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c094",
+          "direction": "latinToDevanagari",
+          "displayName": "क़ासिम पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "क़ासिम",
+              "latinKey": "qaasim",
+              "queryScript": "latin",
+              "queryToken": "qaasim"
+            }
+          ],
+          "query": "Qaasim",
+          "queryID": "held-out-q092"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c095",
+          "direction": "devanagariToLatin",
+          "displayName": "Qasim Ojha",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "qasim",
+              "latinKey": "qasim",
+              "queryScript": "devanagari",
+              "queryToken": "क़ासिम"
+            }
+          ],
+          "query": "क़ासिम",
+          "queryID": "held-out-q093"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c096",
+          "direction": "devanagariToLatin",
+          "displayName": "Qasim Ojha",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "qasim",
+              "latinKey": "qasim",
+              "queryScript": "devanagari",
+              "queryToken": "क़ासिम"
+            }
+          ],
+          "query": "क़ासिम",
+          "queryID": "held-out-q093"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c099",
+          "direction": "latinToDevanagari",
+          "displayName": "गौरीश ठाकुर",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ठाकुर",
+              "latinKey": "thaakur",
+              "queryScript": "latin",
+              "queryToken": "thaakur"
+            }
+          ],
+          "query": "Thaakur",
+          "queryID": "held-out-q096"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c100",
+          "direction": "devanagariToLatin",
+          "displayName": "Abhigya Thakur",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "thakur",
+              "latinKey": "thakur",
+              "queryScript": "devanagari",
+              "queryToken": "ठाकुर"
+            }
+          ],
+          "query": "ठाकुर",
+          "queryID": "held-out-q097"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c103",
+          "direction": "latinToDevanagari",
+          "displayName": "अभिज्ञा यादव",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "यादव",
+              "latinKey": "yaadav",
+              "queryScript": "latin",
+              "queryToken": "yaadav"
+            }
+          ],
+          "query": "Yaadav",
+          "queryID": "held-out-q100"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c104",
+          "direction": "devanagariToLatin",
+          "displayName": "Anjum Yadav",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "yadav",
+              "latinKey": "yadav",
+              "queryScript": "devanagari",
+              "queryToken": "यादव"
+            }
+          ],
+          "query": "यादव",
+          "queryID": "held-out-q101"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c106",
+          "direction": "devanagariToLatin",
+          "displayName": "Anjum Yadava",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "yadava",
+              "latinKey": "yadava",
+              "queryScript": "devanagari",
+              "queryToken": "यादव"
+            }
+          ],
+          "query": "यादव",
+          "queryID": "held-out-q101"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c107",
+          "direction": "latinToDevanagari",
+          "displayName": "Abhigya गोस्वामी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "गोस्वामी",
+              "latinKey": "gosvaami",
+              "queryScript": "latin",
+              "queryToken": "gosvaami"
+            }
+          ],
+          "query": "Gosvaami",
+          "queryID": "held-out-q105"
+        },
+        {
+          "classification": "falsePositive",
+          "contactID": "held-out-c109",
+          "direction": "latinToDevanagari",
+          "displayName": "अभिज्ञा गोसवामी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedEE",
+                "omittedMedialSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "गोसवामी",
+              "latinKey": "gosvaami",
+              "queryScript": "latin",
+              "queryToken": "gosvaami"
+            }
+          ],
+          "query": "Gosvaami",
+          "queryID": "held-out-q105"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c111",
+          "direction": "latinToDevanagari",
+          "displayName": "ध्रुव पाठक",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ध्रुव",
+              "latinKey": "dhruv",
+              "queryScript": "latin",
+              "queryToken": "dhruv"
+            },
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "पाठक",
+              "latinKey": "pathak",
+              "queryScript": "latin",
+              "queryToken": "pathak"
+            }
+          ],
+          "query": "Dhruv Pathak",
+          "queryID": "held-out-q109"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c112",
+          "direction": "devanagariToLatin",
+          "displayName": "Dhruv Pathak",
+          "evidence": [
+            {
+              "adjustments": [
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "dhruv",
+              "latinKey": "dhruv",
+              "queryScript": "devanagari",
+              "queryToken": "ध्रुव"
+            },
+            {
+              "adjustments": [
+                "shortenedAA",
+                "omittedFinalSchwa"
+              ],
+              "contactScript": "latin",
+              "contactToken": "pathak",
+              "latinKey": "pathak",
+              "queryScript": "devanagari",
+              "queryToken": "पाठक"
+            }
+          ],
+          "query": "ध्रुव पाठक",
+          "queryID": "held-out-q110"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c113",
+          "direction": "latinToDevanagari",
+          "displayName": "नैना ओझा",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "नैना",
+              "latinKey": "naina",
+              "queryScript": "latin",
+              "queryToken": "naina"
+            },
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "ओझा",
+              "latinKey": "ojha",
+              "queryScript": "latin",
+              "queryToken": "ojha"
+            }
+          ],
+          "query": "Naina Ojha",
+          "queryID": "held-out-q111"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c114",
+          "direction": "devanagariToLatin",
+          "displayName": "Naina Ojha",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "naina",
+              "latinKey": "naina",
+              "queryScript": "devanagari",
+              "queryToken": "नैना"
+            },
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "ojha",
+              "latinKey": "ojha",
+              "queryScript": "devanagari",
+              "queryToken": "ओझा"
+            }
+          ],
+          "query": "नैना ओझा",
+          "queryID": "held-out-q112"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c115",
+          "direction": "mixed",
+          "displayName": "कृतिका Solanki",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "कृतिका",
+              "latinKey": "kritika",
+              "queryScript": "latin",
+              "queryToken": "kritika"
+            },
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "latin",
+              "contactToken": "solanki",
+              "latinKey": "solanki",
+              "queryScript": "devanagari",
+              "queryToken": "सोलंकी"
+            }
+          ],
+          "query": "Kritika सोलंकी",
+          "queryID": "held-out-q113"
+        },
+        {
+          "classification": "relevant",
+          "contactID": "held-out-c116",
+          "direction": "mixed",
+          "displayName": "Kritika सोलंकी",
+          "evidence": [
+            {
+              "adjustments": [
+                "shortenedAA"
+              ],
+              "contactScript": "latin",
+              "contactToken": "kritika",
+              "latinKey": "kritika",
+              "queryScript": "devanagari",
+              "queryToken": "कृतिका"
+            },
+            {
+              "adjustments": [
+                "shortenedEE"
+              ],
+              "contactScript": "devanagari",
+              "contactToken": "सोलंकी",
+              "latinKey": "solanki",
+              "queryScript": "latin",
+              "queryToken": "solanki"
+            }
+          ],
+          "query": "कृतिका Solanki",
+          "queryID": "held-out-q114"
+        }
+      ],
+      "collisions": {
+        "native": {
+          "ambiguousDevanagariTokens": {},
+          "ambiguousLatinTokens": {
+            "apurva": [
+              "अपुर्व",
+              "अपूर्व"
+            ],
+            "indu": [
+              "इन्दु",
+              "इन्दू"
+            ],
+            "rukmini": [
+              "रुक्मिणी",
+              "रुक्मिनि"
+            ],
+            "samiksa": [
+              "समिक्षा",
+              "समीक्षा"
+            ],
+            "yadava": [
+              "यादव",
+              "यादाव"
+            ]
+          },
+          "devanagariDistinctTokens": 66,
+          "latinDistinctTokens": 68,
+          "sharedKeyPairRate": 0.004679144385026738,
+          "sharedKeyPairs": 21,
+          "totalCrossPairs": 4488
+        },
+        "proposed": {
+          "ambiguousDevanagariTokens": {
+            "अपुर्व": [
+              "apurv",
+              "apurva"
+            ],
+            "अपूर्व": [
+              "apurv",
+              "apurva"
+            ],
+            "इन्दू": [
+              "indoo",
+              "indu"
+            ],
+            "मृणाल": [
+              "mrinal",
+              "mrinala"
+            ],
+            "म्रिनल": [
+              "mrinal",
+              "mrinala"
+            ],
+            "यादव": [
+              "yadav",
+              "yadava"
+            ],
+            "यादाव": [
+              "yadav",
+              "yadava"
+            ],
+            "हर्षित": [
+              "harshit",
+              "harshita"
+            ]
+          },
+          "ambiguousLatinTokens": {
+            "apurv": [
+              "अपुर्व",
+              "अपूर्व"
+            ],
+            "apurva": [
+              "अपुर्व",
+              "अपूर्व"
+            ],
+            "harshita": [
+              "हर्षित",
+              "हर्षिता"
+            ],
+            "indu": [
+              "इन्दु",
+              "इन्दू"
+            ],
+            "kritika": [
+              "कृतिका",
+              "क्रितिका"
+            ],
+            "mrinal": [
+              "मृणाल",
+              "म्रिनल"
+            ],
+            "mrinala": [
+              "मृणाल",
+              "म्रिनल"
+            ],
+            "prachi": [
+              "प्रचि",
+              "प्राची"
+            ],
+            "rukmini": [
+              "रुक्मिणी",
+              "रुक्मिनि"
+            ],
+            "vedant": [
+              "वेदन्त",
+              "वेदांत"
+            ],
+            "yadav": [
+              "यादव",
+              "यादाव"
+            ],
+            "yadava": [
+              "यादव",
+              "यादाव"
+            ]
+          },
+          "devanagariDistinctTokens": 68,
+          "latinDistinctTokens": 68,
+          "sharedKeyPairRate": 0.01448961937716263,
+          "sharedKeyPairs": 67,
+          "totalCrossPairs": 4624
+        }
+      },
+      "contactCount": 180,
+      "directions": {
+        "allEligible": {
+          "additionalFalsePositive": 15,
+          "additionalRelevant": 61,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 58,
+              "averageCandidates": 1.7280701754385965,
+              "counts": {
+                "fn": 3,
+                "fp": 136,
+                "tn": 20320,
+                "tp": 61
+              },
+              "falsePositiveRate": 0.00664841611263199,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.5714285714285714,
+              "precision": 0.3096446700507614,
+              "precisionAt5": 0.10526315789473677,
+              "queries": 114,
+              "recall": 0.953125,
+              "recallAt5": 0.9310344827586207,
+              "top1Accuracy": 0
+            },
+            "exact": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.5701754385964912,
+              "counts": {
+                "fn": 64,
+                "fp": 65,
+                "tn": 20391,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.0031775518185373484,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.9107142857142857,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 114,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.49122807017543857,
+              "counts": {
+                "fn": 64,
+                "fp": 56,
+                "tn": 20400,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.002737583105201408,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 0.6607142857142857,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 114,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.14035087719298245,
+              "counts": {
+                "fn": 54,
+                "fp": 6,
+                "tn": 20450,
+                "tp": 10
+              },
+              "falsePositiveRate": 0.0002933124755572937,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 1,
+              "precision": 0.625,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 114,
+              "recall": 0.15625,
+              "recallAt5": 0.1724137931034483,
+              "top1Accuracy": 0.15517241379310345
+            },
+            "proposed": {
+              "answerableQueries": 58,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 3,
+                "fp": 15,
+                "tn": 20441,
+                "tp": 61
+              },
+              "falsePositiveRate": 0.0007332811888932343,
+              "noMatchQueries": 56,
+              "noMatchRejectionRate": 1,
+              "precision": 0.8026315789473685,
+              "precisionAt5": 0.10701754385964905,
+              "queries": 114,
+              "recall": 0.953125,
+              "recallAt5": 0.9482758620689655,
+              "top1Accuracy": 0.8275862068965517
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 62,
+              "averageCandidates": 1.7280701754385965,
+              "counts": {
+                "fn": 3,
+                "fp": 103,
+                "tn": 20320,
+                "tp": 94
+              },
+              "falsePositiveRate": 0.00504333349654801,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.6153846153846154,
+              "precision": 0.47715736040609136,
+              "precisionAt5": 0.16315789473684197,
+              "queries": 114,
+              "recall": 0.9690721649484536,
+              "recallAt5": 0.9462365591397849,
+              "top1Accuracy": 0.43548387096774194
+            },
+            "exact": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.5701754385964912,
+              "counts": {
+                "fn": 69,
+                "fp": 37,
+                "tn": 20386,
+                "tp": 28
+              },
+              "falsePositiveRate": 0.0018116829065269549,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.9807692307692307,
+              "precision": 0.4307692307692308,
+              "precisionAt5": 0.04912280701754388,
+              "queries": 114,
+              "recall": 0.28865979381443296,
+              "recallAt5": 0.22311827956989247,
+              "top1Accuracy": 0.3709677419354839
+            },
+            "existing": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.49122807017543857,
+              "counts": {
+                "fn": 92,
+                "fp": 51,
+                "tn": 20372,
+                "tp": 5
+              },
+              "falsePositiveRate": 0.0024971845468344514,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 0.6346153846153846,
+              "precision": 0.08928571428571429,
+              "precisionAt5": 0.008771929824561403,
+              "queries": 114,
+              "recall": 0.05154639175257732,
+              "recallAt5": 0.03494623655913978,
+              "top1Accuracy": 0.06451612903225806
+            },
+            "native": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.14035087719298245,
+              "counts": {
+                "fn": 87,
+                "fp": 6,
+                "tn": 20417,
+                "tp": 10
+              },
+              "falsePositiveRate": 0.00029378641727464136,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 1,
+              "precision": 0.625,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 114,
+              "recall": 0.10309278350515463,
+              "recallAt5": 0.13440860215053765,
+              "top1Accuracy": 0.14516129032258066
+            },
+            "proposed": {
+              "answerableQueries": 62,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 36,
+                "fp": 15,
+                "tn": 20408,
+                "tp": 61
+              },
+              "falsePositiveRate": 0.0007344660431866033,
+              "noMatchQueries": 52,
+              "noMatchRejectionRate": 1,
+              "precision": 0.8026315789473685,
+              "precisionAt5": 0.10701754385964905,
+              "queries": 114,
+              "recall": 0.6288659793814433,
+              "recallAt5": 0.7043010752688172,
+              "top1Accuracy": 0.7741935483870968
+            }
+          }
+        },
+        "control": {
+          "additionalFalsePositive": 0,
+          "additionalRelevant": 0,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "exact": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "existing": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "native": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "proposed": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "exact": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "existing": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "native": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            },
+            "proposed": {
+              "answerableQueries": 0,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 900,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 5,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 5
+            }
+          }
+        },
+        "devanagariToLatin": {
+          "additionalFalsePositive": 7,
+          "additionalRelevant": 29,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 28,
+              "averageCandidates": 1.2962962962962963,
+              "counts": {
+                "fn": 2,
+                "fp": 41,
+                "tn": 9648,
+                "tp": 29
+              },
+              "falsePositiveRate": 0.004231602848591186,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.4142857142857143,
+              "precisionAt5": 0.10740740740740745,
+              "queries": 54,
+              "recall": 0.9354838709677419,
+              "recallAt5": 0.9285714285714286,
+              "top1Accuracy": 0
+            },
+            "exact": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6296296296296297,
+              "counts": {
+                "fn": 31,
+                "fp": 34,
+                "tn": 9655,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.0035091340695634224,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 54,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 28,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 31,
+                "fp": 0,
+                "tn": 9689,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 54,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.16666666666666666,
+              "counts": {
+                "fn": 25,
+                "fp": 3,
+                "tn": 9686,
+                "tp": 6
+              },
+              "falsePositiveRate": 0.0003096294767261843,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.6666666666666666,
+              "precisionAt5": 0.022222222222222223,
+              "queries": 54,
+              "recall": 0.1935483870967742,
+              "recallAt5": 0.21428571428571427,
+              "top1Accuracy": 0.17857142857142858
+            },
+            "proposed": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 2,
+                "fp": 7,
+                "tn": 9682,
+                "tp": 29
+              },
+              "falsePositiveRate": 0.0007224687790277634,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.8055555555555556,
+              "precisionAt5": 0.10740740740740745,
+              "queries": 54,
+              "recall": 0.9354838709677419,
+              "recallAt5": 0.9285714285714286,
+              "top1Accuracy": 0.7857142857142857
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 28,
+              "averageCandidates": 1.2962962962962963,
+              "counts": {
+                "fn": 2,
+                "fp": 27,
+                "tn": 9648,
+                "tp": 43
+              },
+              "falsePositiveRate": 0.0027906976744186047,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.6142857142857143,
+              "precisionAt5": 0.15925925925925935,
+              "queries": 54,
+              "recall": 0.9555555555555556,
+              "recallAt5": 0.9523809523809524,
+              "top1Accuracy": 0.39285714285714285
+            },
+            "exact": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6296296296296297,
+              "counts": {
+                "fn": 31,
+                "fp": 20,
+                "tn": 9655,
+                "tp": 14
+              },
+              "falsePositiveRate": 0.0020671834625322996,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.4117647058823529,
+              "precisionAt5": 0.051851851851851864,
+              "queries": 54,
+              "recall": 0.3111111111111111,
+              "recallAt5": 0.20833333333333331,
+              "top1Accuracy": 0.39285714285714285
+            },
+            "existing": {
+              "answerableQueries": 28,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 45,
+                "fp": 0,
+                "tn": 9675,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 54,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.16666666666666666,
+              "counts": {
+                "fn": 39,
+                "fp": 3,
+                "tn": 9672,
+                "tp": 6
+              },
+              "falsePositiveRate": 0.000310077519379845,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.6666666666666666,
+              "precisionAt5": 0.022222222222222223,
+              "queries": 54,
+              "recall": 0.13333333333333333,
+              "recallAt5": 0.17261904761904764,
+              "top1Accuracy": 0.17857142857142858
+            },
+            "proposed": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 16,
+                "fp": 7,
+                "tn": 9668,
+                "tp": 29
+              },
+              "falsePositiveRate": 0.0007235142118863049,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.8055555555555556,
+              "precisionAt5": 0.10740740740740745,
+              "queries": 54,
+              "recall": 0.6444444444444445,
+              "recallAt5": 0.744047619047619,
+              "top1Accuracy": 0.7857142857142857
+            }
+          }
+        },
+        "latinToDevanagari": {
+          "additionalFalsePositive": 8,
+          "additionalRelevant": 30,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 28,
+              "averageCandidates": 2.1403508771929824,
+              "counts": {
+                "fn": 1,
+                "fp": 92,
+                "tn": 10137,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.008994036562713853,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.20689655172413793,
+              "precision": 0.2459016393442623,
+              "precisionAt5": 0.10175438596491232,
+              "queries": 57,
+              "recall": 0.967741935483871,
+              "recallAt5": 0.9285714285714286,
+              "top1Accuracy": 0
+            },
+            "exact": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.49122807017543857,
+              "counts": {
+                "fn": 31,
+                "fp": 28,
+                "tn": 10201,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.002737315475608564,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.8620689655172413,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 57,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.9824561403508771,
+              "counts": {
+                "fn": 31,
+                "fp": 56,
+                "tn": 10173,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.005474630951217128,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 0.3448275862068966,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 57,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.12280701754385964,
+              "counts": {
+                "fn": 27,
+                "fp": 3,
+                "tn": 10226,
+                "tp": 4
+              },
+              "falsePositiveRate": 0.00029328380095806043,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 1,
+              "precision": 0.5714285714285714,
+              "precisionAt5": 0.014035087719298246,
+              "queries": 57,
+              "recall": 0.12903225806451613,
+              "recallAt5": 0.14285714285714285,
+              "top1Accuracy": 0.14285714285714285
+            },
+            "proposed": {
+              "answerableQueries": 28,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 1,
+                "fp": 8,
+                "tn": 10221,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.0007820901358881611,
+              "noMatchQueries": 29,
+              "noMatchRejectionRate": 1,
+              "precision": 0.7894736842105263,
+              "precisionAt5": 0.10526315789473689,
+              "queries": 57,
+              "recall": 0.967741935483871,
+              "recallAt5": 0.9642857142857143,
+              "top1Accuracy": 0.8571428571428571
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 31,
+              "averageCandidates": 2.1403508771929824,
+              "counts": {
+                "fn": 1,
+                "fp": 76,
+                "tn": 10137,
+                "tp": 46
+              },
+              "falsePositiveRate": 0.0074414961323803,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.23076923076923078,
+              "precision": 0.3770491803278688,
+              "precisionAt5": 0.15789473684210534,
+              "queries": 57,
+              "recall": 0.9787234042553191,
+              "recallAt5": 0.9354838709677419,
+              "top1Accuracy": 0.41935483870967744
+            },
+            "exact": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.49122807017543857,
+              "counts": {
+                "fn": 36,
+                "fp": 17,
+                "tn": 10196,
+                "tp": 11
+              },
+              "falsePositiveRate": 0.0016645451875061197,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.9615384615384616,
+              "precision": 0.39285714285714285,
+              "precisionAt5": 0.03859649122807017,
+              "queries": 57,
+              "recall": 0.23404255319148937,
+              "recallAt5": 0.1935483870967742,
+              "top1Accuracy": 0.2903225806451613
+            },
+            "existing": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.9824561403508771,
+              "counts": {
+                "fn": 42,
+                "fp": 51,
+                "tn": 10162,
+                "tp": 5
+              },
+              "falsePositiveRate": 0.004993635562518359,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 0.2692307692307692,
+              "precision": 0.08928571428571429,
+              "precisionAt5": 0.017543859649122806,
+              "queries": 57,
+              "recall": 0.10638297872340426,
+              "recallAt5": 0.06989247311827956,
+              "top1Accuracy": 0.12903225806451613
+            },
+            "native": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.12280701754385964,
+              "counts": {
+                "fn": 43,
+                "fp": 3,
+                "tn": 10210,
+                "tp": 4
+              },
+              "falsePositiveRate": 0.0002937432683834329,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.5714285714285714,
+              "precisionAt5": 0.014035087719298246,
+              "queries": 57,
+              "recall": 0.0851063829787234,
+              "recallAt5": 0.11290322580645161,
+              "top1Accuracy": 0.12903225806451613
+            },
+            "proposed": {
+              "answerableQueries": 31,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 17,
+                "fp": 8,
+                "tn": 10205,
+                "tp": 30
+              },
+              "falsePositiveRate": 0.000783315382355821,
+              "noMatchQueries": 26,
+              "noMatchRejectionRate": 1,
+              "precision": 0.7894736842105263,
+              "precisionAt5": 0.10526315789473689,
+              "queries": 57,
+              "recall": 0.6382978723404256,
+              "recallAt5": 0.7043010752688172,
+              "top1Accuracy": 0.7741935483870968
+            }
+          }
+        },
+        "mixed": {
+          "additionalFalsePositive": 0,
+          "additionalRelevant": 2,
+          "crossIntent": {
+            "combined": {
+              "answerableQueries": 2,
+              "averageCandidates": 1.6666666666666667,
+              "counts": {
+                "fn": 0,
+                "fp": 3,
+                "tn": 535,
+                "tp": 2
+              },
+              "falsePositiveRate": 0.0055762081784386614,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 0,
+              "precision": 0.4,
+              "precisionAt5": 0.13333333333333333,
+              "queries": 3,
+              "recall": 1,
+              "recallAt5": 1,
+              "top1Accuracy": 0
+            },
+            "exact": {
+              "answerableQueries": 2,
+              "averageCandidates": 1,
+              "counts": {
+                "fn": 2,
+                "fp": 3,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0.0055762081784386614,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 0,
+              "precision": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "existing": {
+              "answerableQueries": 2,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 538,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 2,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 538,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 1,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "proposed": {
+              "answerableQueries": 2,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 538,
+                "tp": 2
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 1,
+              "noMatchRejectionRate": 1,
+              "precision": 1,
+              "precisionAt5": 0.13333333333333333,
+              "queries": 3,
+              "recall": 1,
+              "recallAt5": 1,
+              "top1Accuracy": 1
+            }
+          },
+          "fullIntent": {
+            "combined": {
+              "answerableQueries": 3,
+              "averageCandidates": 1.6666666666666667,
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "tn": 535,
+                "tp": 5
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precision": 1,
+              "precisionAt5": 0.3333333333333333,
+              "queries": 3,
+              "recall": 1,
+              "recallAt5": 1,
+              "top1Accuracy": 1
+            },
+            "exact": {
+              "answerableQueries": 3,
+              "averageCandidates": 1,
+              "counts": {
+                "fn": 2,
+                "fp": 0,
+                "tn": 535,
+                "tp": 3
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precision": 1,
+              "precisionAt5": 0.20000000000000004,
+              "queries": 3,
+              "recall": 0.6,
+              "recallAt5": 0.6666666666666666,
+              "top1Accuracy": 1
+            },
+            "existing": {
+              "answerableQueries": 3,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 5,
+                "fp": 0,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "native": {
+              "answerableQueries": 3,
+              "averageCandidates": 0,
+              "counts": {
+                "fn": 5,
+                "fp": 0,
+                "tn": 535,
+                "tp": 0
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precisionAt5": 0,
+              "queries": 3,
+              "recall": 0,
+              "recallAt5": 0,
+              "top1Accuracy": 0
+            },
+            "proposed": {
+              "answerableQueries": 3,
+              "averageCandidates": 0.6666666666666666,
+              "counts": {
+                "fn": 3,
+                "fp": 0,
+                "tn": 535,
+                "tp": 2
+              },
+              "falsePositiveRate": 0,
+              "noMatchQueries": 0,
+              "precision": 1,
+              "precisionAt5": 0.13333333333333333,
+              "queries": 3,
+              "recall": 0.4,
+              "recallAt5": 0.3333333333333333,
+              "top1Accuracy": 0.6666666666666666
+            }
+          }
+        }
+      },
+      "distinctAdditionalFalsePositiveIDs": 15,
+      "distinctAdditionalRelevantIDs": 61,
+      "queryCount": 119
+    }
+  },
+  "verification": {
+    "baselineDebugPassed": 134,
+    "baselineReleasePassed": 134,
+    "debugPassed": 153,
+    "failed": 0,
+    "phase2CByteIdentical": true,
+    "phase3AByteIdentical": true,
+    "releasePassed": 153
+  }
+}
