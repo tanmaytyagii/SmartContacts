@@ -1,11 +1,11 @@
 import Foundation
 import SmartContactsCore
 
-private enum Scope: String, Codable {
+enum Scope: String, Codable {
     case eligible, gated, unsupportedScript
 }
 
-private struct Fixture: Decodable {
+struct Fixture: Decodable {
     struct Contact: Codable {
         let id: String
         let displayName: String
@@ -25,11 +25,18 @@ private struct Fixture: Decodable {
     let queries: [Query]
 }
 
-private struct Hit: Encodable {
+struct Hit: Encodable {
     let id: String
     let displayName: String
     let token: String
     let distance: Int
+
+    init(id: String, displayName: String, token: String, distance: Int) {
+        self.id = id
+        self.displayName = displayName
+        self.token = token
+        self.distance = distance
+    }
 
     init(_ result: FuzzyMatch) {
         id = result.contact.id
@@ -50,7 +57,7 @@ private struct Judgment: Encodable {
     let missedIDsCoveredByExactPartial: [String]
 }
 
-private enum Policy: String, CaseIterable {
+enum Policy: String, CaseIterable {
     case current, capAtOne, uniqueDistanceTwoToken
 
     func apply(to hits: [Hit]) -> [Hit] {
@@ -66,7 +73,7 @@ private enum Policy: String, CaseIterable {
     }
 }
 
-private struct Counts: Encodable {
+struct Counts: Encodable {
     var tp = 0
     var fp = 0
     var fn = 0
@@ -84,11 +91,11 @@ private struct Counts: Encodable {
     }
 }
 
-private func ratio(_ numerator: Int, _ denominator: Int) -> Double? {
+func ratio(_ numerator: Int, _ denominator: Int) -> Double? {
     denominator > 0 ? Double(numerator) / Double(denominator) : nil
 }
 
-private struct Average {
+struct Average {
     var sum = 0.0
     var count = 0
 
@@ -167,7 +174,7 @@ private struct Metrics: Encodable {
 }
 
 // Independent, unbounded reference calculation for reporting and result checks.
-private func referenceDistance(_ lhs: String, _ rhs: String) -> Int {
+func referenceDistance(_ lhs: String, _ rhs: String) -> Int {
     let right = Array(rhs)
     var previous = Array(0...right.count)
     for (offset, character) in lhs.enumerated() {
@@ -292,14 +299,20 @@ private func auditText(_ positives: [FalsePositive]) -> String {
 }
 
 let arguments = CommandLine.arguments
-guard arguments.count == 4 else {
-    fatalError("Usage: FuzzyPrecision <fixtures.json> <report.json> <false-positives.txt>")
+if arguments.dropFirst().first == "research" {
+    try runResearch(arguments: Array(arguments.dropFirst(2)))
+} else if arguments.dropFirst().first == "benchmark" {
+    try runBenchmark(arguments: Array(arguments.dropFirst(2)))
+} else {
+    guard arguments.count == 4 else {
+        fatalError("Usage: FuzzyPrecision <fixtures.json> <report.json> <false-positives.txt>")
+    }
+    let fixtureData = try Data(contentsOf: URL(fileURLWithPath: arguments[1]))
+    let fixture = try JSONDecoder().decode(Fixture.self, from: fixtureData)
+    let report = evaluate(fixture)
+    let encoder = JSONEncoder()
+    encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+    try encoder.encode(report).write(to: URL(fileURLWithPath: arguments[2]), options: .atomic)
+    try auditText(report.falsePositives).write(toFile: arguments[3], atomically: true, encoding: .utf8)
+    print("Evaluated \(report.evaluations.count) queries over \(report.contactCount) contacts.")
 }
-let fixtureData = try Data(contentsOf: URL(fileURLWithPath: arguments[1]))
-private let fixture = try JSONDecoder().decode(Fixture.self, from: fixtureData)
-private let report = evaluate(fixture)
-let encoder = JSONEncoder()
-encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
-try encoder.encode(report).write(to: URL(fileURLWithPath: arguments[2]), options: .atomic)
-try auditText(report.falsePositives).write(toFile: arguments[3], atomically: true, encoding: .utf8)
-print("Evaluated \(report.evaluations.count) queries over \(report.contactCount) contacts.")

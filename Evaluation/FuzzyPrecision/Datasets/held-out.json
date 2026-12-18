@@ -1,0 +1,3702 @@
+{
+  "contacts": [
+    {
+      "id": "held-out-c001",
+      "displayName": "Siddharth Kamat"
+    },
+    {
+      "id": "held-out-c002",
+      "displayName": "Siddharth Kamat"
+    },
+    {
+      "id": "held-out-c003",
+      "displayName": "Siddhartha Kamat"
+    },
+    {
+      "id": "held-out-c004",
+      "displayName": "Abhishek Chitale"
+    },
+    {
+      "id": "held-out-c005",
+      "displayName": "Abhisik Bhasin"
+    },
+    {
+      "id": "held-out-c006",
+      "displayName": "Abhinav Jadhav"
+    },
+    {
+      "id": "held-out-c007",
+      "displayName": "Abhinad Wadhwa"
+    },
+    {
+      "id": "held-out-c008",
+      "displayName": "Vaibhav Saini"
+    },
+    {
+      "id": "held-out-c009",
+      "displayName": "Vaibhavi Chhibber"
+    },
+    {
+      "id": "held-out-c010",
+      "displayName": "Akshay Ranganathan"
+    },
+    {
+      "id": "held-out-c011",
+      "displayName": "Akshaya Talwar"
+    },
+    {
+      "id": "held-out-c012",
+      "displayName": "Gaurav Borkar"
+    },
+    {
+      "id": "held-out-c013",
+      "displayName": "Gauravi Jadhav"
+    },
+    {
+      "id": "held-out-c014",
+      "displayName": "Nishant Saini"
+    },
+    {
+      "id": "held-out-c015",
+      "displayName": "Nishant Saini"
+    },
+    {
+      "id": "held-out-c016",
+      "displayName": "Nishanta Naik"
+    },
+    {
+      "id": "held-out-c017",
+      "displayName": "Nitish Jadhav"
+    },
+    {
+      "id": "held-out-c018",
+      "displayName": "Nitika Talwar"
+    },
+    {
+      "id": "held-out-c019",
+      "displayName": "Kartik Gaitonde"
+    },
+    {
+      "id": "held-out-c020",
+      "displayName": "Kartika Acharya"
+    },
+    {
+      "id": "held-out-c021",
+      "displayName": "Gayatri Patwardhan"
+    },
+    {
+      "id": "held-out-c022",
+      "displayName": "Gayatra Chhibber"
+    },
+    {
+      "id": "held-out-c023",
+      "displayName": "Gitanjali Acharya"
+    },
+    {
+      "id": "held-out-c024",
+      "displayName": "Gitanjala Patwardhan"
+    },
+    {
+      "id": "held-out-c025",
+      "displayName": "Meenakshi Kamat"
+    },
+    {
+      "id": "held-out-c026",
+      "displayName": "Meenaksha Naik"
+    },
+    {
+      "id": "held-out-c027",
+      "displayName": "Ishita Jadhav"
+    },
+    {
+      "id": "held-out-c028",
+      "displayName": "Ishita Jadhav"
+    },
+    {
+      "id": "held-out-c029",
+      "displayName": "Ishika Unni"
+    },
+    {
+      "id": "held-out-c030",
+      "displayName": "Rishika Chitale"
+    },
+    {
+      "id": "held-out-c031",
+      "displayName": "Rishita Unni"
+    },
+    {
+      "id": "held-out-c032",
+      "displayName": "Namrata Chitale"
+    },
+    {
+      "id": "held-out-c033",
+      "displayName": "Namrita Zaveri"
+    },
+    {
+      "id": "held-out-c034",
+      "displayName": "Soumya Yeravdekar"
+    },
+    {
+      "id": "held-out-c035",
+      "displayName": "Soumyajit Iyengar"
+    },
+    {
+      "id": "held-out-c036",
+      "displayName": "Ananya Oberoi"
+    },
+    {
+      "id": "held-out-c037",
+      "displayName": "Ananyaash Bhasin"
+    },
+    {
+      "id": "held-out-c038",
+      "displayName": "Varun Ranganathan"
+    },
+    {
+      "id": "held-out-c039",
+      "displayName": "Varuna Vaid"
+    },
+    {
+      "id": "held-out-c040",
+      "displayName": "Uma Oberoi"
+    },
+    {
+      "id": "held-out-c041",
+      "displayName": "Uma Oberoi"
+    },
+    {
+      "id": "held-out-c042",
+      "displayName": "Umar Dandekar"
+    },
+    {
+      "id": "held-out-c043",
+      "displayName": "Asha Saini"
+    },
+    {
+      "id": "held-out-c044",
+      "displayName": "Ashaa Ranganathan"
+    },
+    {
+      "id": "held-out-c045",
+      "displayName": "Tarun Unni"
+    },
+    {
+      "id": "held-out-c046",
+      "displayName": "Taruna Yeravdekar"
+    },
+    {
+      "id": "held-out-c047",
+      "displayName": "Naman Banerjee"
+    },
+    {
+      "id": "held-out-c048",
+      "displayName": "Ojas Banerji"
+    },
+    {
+      "id": "held-out-c049",
+      "displayName": "Aarav Choudhury"
+    },
+    {
+      "id": "held-out-c050",
+      "displayName": "Mohan Choudhary"
+    },
+    {
+      "id": "held-out-c051",
+      "displayName": "Pallavi Chakraborty"
+    },
+    {
+      "id": "held-out-c052",
+      "displayName": "Charu Chakravarty"
+    },
+    {
+      "id": "held-out-c053",
+      "displayName": "Ojas Rajagopalan"
+    },
+    {
+      "id": "held-out-c054",
+      "displayName": "Ojas Rajagopalan"
+    },
+    {
+      "id": "held-out-c055",
+      "displayName": "Mohan Rajagopal"
+    },
+    {
+      "id": "held-out-c056",
+      "displayName": "Aarav Srinivasan"
+    },
+    {
+      "id": "held-out-c057",
+      "displayName": "Bhavna Srinivasa"
+    },
+    {
+      "id": "held-out-c058",
+      "displayName": "Pallavi Upadhyay"
+    },
+    {
+      "id": "held-out-c059",
+      "displayName": "Zoya Upadhye"
+    },
+    {
+      "id": "held-out-c060",
+      "displayName": "Ojas Viswanathan"
+    },
+    {
+      "id": "held-out-c061",
+      "displayName": "Janhavi Viswanath"
+    },
+    {
+      "id": "held-out-c062",
+      "displayName": "Sanjana Iyengar"
+    },
+    {
+      "id": "held-out-c063",
+      "displayName": "Gautam Chitale"
+    },
+    {
+      "id": "held-out-c064",
+      "displayName": "Tejas Vaid"
+    },
+    {
+      "id": "held-out-c065",
+      "displayName": "Naman Dalvi"
+    },
+    {
+      "id": "held-out-c066",
+      "displayName": "Zoya Kamat"
+    },
+    {
+      "id": "held-out-c067",
+      "displayName": "Ojas Borkar"
+    },
+    {
+      "id": "held-out-c068",
+      "displayName": "Yuvraj Dandekar"
+    },
+    {
+      "id": "held-out-c069",
+      "displayName": "Sanjana Dandekar"
+    },
+    {
+      "id": "held-out-c070",
+      "displayName": "Hema Oberoi"
+    },
+    {
+      "id": "held-out-c071",
+      "displayName": "Indira Hegde"
+    },
+    {
+      "id": "held-out-c072",
+      "displayName": "Sanjana Gaitonde"
+    },
+    {
+      "id": "held-out-c073",
+      "displayName": "Aniket Zaveri"
+    },
+    {
+      "id": "held-out-c074",
+      "displayName": "Aarav Vaid"
+    },
+    {
+      "id": "held-out-c075",
+      "displayName": "Janhavi Unni"
+    },
+    {
+      "id": "held-out-c076",
+      "displayName": "Raghav Makhija"
+    },
+    {
+      "id": "held-out-c077",
+      "displayName": "Aarav Chhibber"
+    },
+    {
+      "id": "held-out-c078",
+      "displayName": "Ojas Ranganathan"
+    },
+    {
+      "id": "held-out-c079",
+      "displayName": "Yuvraj Chitale"
+    },
+    {
+      "id": "held-out-c080",
+      "displayName": "Janhavi Bhasin"
+    },
+    {
+      "id": "held-out-c081",
+      "displayName": "Aniket Iyengar"
+    },
+    {
+      "id": "held-out-c082",
+      "displayName": "Gautam Zaveri"
+    },
+    {
+      "id": "held-out-c083",
+      "displayName": "Vidya Chhibber"
+    },
+    {
+      "id": "held-out-c084",
+      "displayName": "Advika Ranganathan"
+    },
+    {
+      "id": "held-out-c085",
+      "displayName": "Mohan Chhibber"
+    },
+    {
+      "id": "held-out-c086",
+      "displayName": "Devika Borkar"
+    },
+    {
+      "id": "held-out-c087",
+      "displayName": "Aniket Ranganathan"
+    },
+    {
+      "id": "held-out-c088",
+      "displayName": "Esha Borkar"
+    },
+    {
+      "id": "held-out-c089",
+      "displayName": "Hema Bhasin"
+    },
+    {
+      "id": "held-out-c090",
+      "displayName": "Aparna Bhasin"
+    },
+    {
+      "id": "held-out-c091",
+      "displayName": "Devika Gaitonde"
+    },
+    {
+      "id": "held-out-c092",
+      "displayName": "Advika Acharya"
+    },
+    {
+      "id": "held-out-c093",
+      "displayName": "Janhavi Saini"
+    },
+    {
+      "id": "held-out-c094",
+      "displayName": "Esha Ranganathan"
+    },
+    {
+      "id": "held-out-c095",
+      "displayName": "Aparna Acharya"
+    },
+    {
+      "id": "held-out-c096",
+      "displayName": "Aniket Jadhav"
+    },
+    {
+      "id": "held-out-c097",
+      "displayName": "Sanjana Luthra"
+    },
+    {
+      "id": "held-out-c098",
+      "displayName": "Zoya Zaveri"
+    },
+    {
+      "id": "held-out-c099",
+      "displayName": "Esha Kamat"
+    },
+    {
+      "id": "held-out-c100",
+      "displayName": "Devika Jadhav"
+    },
+    {
+      "id": "held-out-c101",
+      "displayName": "Gautam Borkar"
+    },
+    {
+      "id": "held-out-c102",
+      "displayName": "Janhavi Zaveri"
+    },
+    {
+      "id": "held-out-c103",
+      "displayName": "Zoya Jadhav"
+    },
+    {
+      "id": "held-out-c104",
+      "displayName": "Indira Yeravdekar"
+    },
+    {
+      "id": "held-out-c105",
+      "displayName": "Nupur Bhasin"
+    },
+    {
+      "id": "held-out-c106",
+      "displayName": "Devika Dalvi"
+    },
+    {
+      "id": "held-out-c107",
+      "displayName": "Devika Wadhwa"
+    },
+    {
+      "id": "held-out-c108",
+      "displayName": "Yuvraj Ranganathan"
+    },
+    {
+      "id": "held-out-c109",
+      "displayName": "Sanjana Patwardhan"
+    },
+    {
+      "id": "held-out-c110",
+      "displayName": "Aparna Hegde"
+    },
+    {
+      "id": "held-out-c111",
+      "displayName": "Devika Kamat"
+    },
+    {
+      "id": "held-out-c112",
+      "displayName": "Aparna Qureshi"
+    },
+    {
+      "id": "held-out-c113",
+      "displayName": "Nupur Chitale"
+    },
+    {
+      "id": "held-out-c114",
+      "displayName": "Charu Yeravdekar"
+    },
+    {
+      "id": "held-out-c115",
+      "displayName": "Zoya Saini"
+    },
+    {
+      "id": "held-out-c116",
+      "displayName": "Bhavna Chhibber"
+    },
+    {
+      "id": "held-out-c117",
+      "displayName": "Urvashi Unni"
+    },
+    {
+      "id": "held-out-c118",
+      "displayName": "Kiran Talwar"
+    },
+    {
+      "id": "held-out-c119",
+      "displayName": "Lavanya Hegde"
+    },
+    {
+      "id": "held-out-c120",
+      "displayName": "Gautam Unni"
+    },
+    {
+      "id": "held-out-c121",
+      "displayName": "Sanjana Yeravdekar"
+    },
+    {
+      "id": "held-out-c122",
+      "displayName": "Zoya Iyengar"
+    },
+    {
+      "id": "held-out-c123",
+      "displayName": "Kiran Bhasin"
+    },
+    {
+      "id": "held-out-c124",
+      "displayName": "Bhavna Hegde"
+    },
+    {
+      "id": "held-out-c125",
+      "displayName": "Ojas Qureshi"
+    },
+    {
+      "id": "held-out-c126",
+      "displayName": "Esha Jadhav"
+    },
+    {
+      "id": "held-out-c127",
+      "displayName": "Indira Talwar"
+    },
+    {
+      "id": "held-out-c128",
+      "displayName": "Tejas Patwardhan"
+    },
+    {
+      "id": "held-out-c129",
+      "displayName": "Pallavi Saini"
+    },
+    {
+      "id": "held-out-c130",
+      "displayName": "Kiran Borkar"
+    },
+    {
+      "id": "held-out-c131",
+      "displayName": "Pallavi Jadhav"
+    },
+    {
+      "id": "held-out-c132",
+      "displayName": "Janhavi Oberoi"
+    },
+    {
+      "id": "held-out-c133",
+      "displayName": "Indira Patwardhan"
+    },
+    {
+      "id": "held-out-c134",
+      "displayName": "Aniket Yeravdekar"
+    },
+    {
+      "id": "held-out-c135",
+      "displayName": "Sanjana Jadhav"
+    },
+    {
+      "id": "held-out-c136",
+      "displayName": "Hema Kamat"
+    },
+    {
+      "id": "held-out-c137",
+      "displayName": "Indira Jadhav"
+    },
+    {
+      "id": "held-out-c138",
+      "displayName": "Mohan Kamat"
+    },
+    {
+      "id": "held-out-c139",
+      "displayName": "Nupur Ranganathan"
+    },
+    {
+      "id": "held-out-c140",
+      "displayName": "Janhavi Iyengar"
+    },
+    {
+      "id": "held-out-c141",
+      "displayName": "Tejas Zaveri"
+    },
+    {
+      "id": "held-out-c142",
+      "displayName": "Bhavna Jadhav"
+    },
+    {
+      "id": "held-out-c143",
+      "displayName": "Ojas Zaveri"
+    },
+    {
+      "id": "held-out-c144",
+      "displayName": "Nupur Luthra"
+    },
+    {
+      "id": "held-out-c145",
+      "displayName": "Ojas Wadhwa"
+    },
+    {
+      "id": "held-out-c146",
+      "displayName": "Tejas Luthra"
+    },
+    {
+      "id": "held-out-c147",
+      "displayName": "Ojas Naik"
+    },
+    {
+      "id": "held-out-c148",
+      "displayName": "Yuvraj Kamat"
+    },
+    {
+      "id": "held-out-c149",
+      "displayName": "Mohan Makhija"
+    },
+    {
+      "id": "held-out-c150",
+      "displayName": "Lavanya Borkar"
+    },
+    {
+      "id": "held-out-c151",
+      "displayName": "Kiran Oberoi"
+    },
+    {
+      "id": "held-out-c152",
+      "displayName": "Zoya Ranganathan"
+    },
+    {
+      "id": "held-out-c153",
+      "displayName": "Ojas Jadhav"
+    },
+    {
+      "id": "held-out-c154",
+      "displayName": "Raghav Saini"
+    },
+    {
+      "id": "held-out-c155",
+      "displayName": "Yuvraj Yeravdekar"
+    },
+    {
+      "id": "held-out-c156",
+      "displayName": "Urvashi Talwar"
+    },
+    {
+      "id": "held-out-c157",
+      "displayName": "Zoya Talwar"
+    },
+    {
+      "id": "held-out-c158",
+      "displayName": "Nupur Oberoi"
+    },
+    {
+      "id": "held-out-c159",
+      "displayName": "Aparna Chitale"
+    },
+    {
+      "id": "held-out-c160",
+      "displayName": "Raghav Chitale"
+    },
+    {
+      "id": "held-out-c161",
+      "displayName": "Advika Luthra"
+    },
+    {
+      "id": "held-out-c162",
+      "displayName": "Nupur Zaveri"
+    },
+    {
+      "id": "held-out-c163",
+      "displayName": "Devika Luthra"
+    },
+    {
+      "id": "held-out-c164",
+      "displayName": "Devika Naik"
+    },
+    {
+      "id": "held-out-c165",
+      "displayName": "Aniket Borkar"
+    },
+    {
+      "id": "held-out-c166",
+      "displayName": "Aarav Acharya"
+    },
+    {
+      "id": "held-out-c167",
+      "displayName": "Raghav Naik"
+    },
+    {
+      "id": "held-out-c168",
+      "displayName": "Pallavi Borkar"
+    },
+    {
+      "id": "held-out-c169",
+      "displayName": "Bhavna Gaitonde"
+    },
+    {
+      "id": "held-out-c170",
+      "displayName": "Indira Dalvi"
+    },
+    {
+      "id": "held-out-c171",
+      "displayName": "Raghav Unni"
+    },
+    {
+      "id": "held-out-c172",
+      "displayName": "Tejas Oberoi"
+    },
+    {
+      "id": "held-out-c173",
+      "displayName": "Aarav Talwar"
+    },
+    {
+      "id": "held-out-c174",
+      "displayName": "Bhavna Unni"
+    },
+    {
+      "id": "held-out-c175",
+      "displayName": "Tejas Qureshi"
+    },
+    {
+      "id": "held-out-c176",
+      "displayName": "Vidya Vaid"
+    },
+    {
+      "id": "held-out-c177",
+      "displayName": "Sanjana Vaid"
+    },
+    {
+      "id": "held-out-c178",
+      "displayName": "Urvashi Chitale"
+    },
+    {
+      "id": "held-out-c179",
+      "displayName": "Devika Yeravdekar"
+    },
+    {
+      "id": "held-out-c180",
+      "displayName": "Advika Qureshi"
+    },
+    {
+      "id": "held-out-c181",
+      "displayName": "Esha Bhasin"
+    },
+    {
+      "id": "held-out-c182",
+      "displayName": "Lavanya Unni"
+    },
+    {
+      "id": "held-out-c183",
+      "displayName": "Charu Bhasin"
+    },
+    {
+      "id": "held-out-c184",
+      "displayName": "Aparna Talwar"
+    },
+    {
+      "id": "held-out-c185",
+      "displayName": "Tejas Unni"
+    },
+    {
+      "id": "held-out-c186",
+      "displayName": "Esha Yeravdekar"
+    },
+    {
+      "id": "held-out-c187",
+      "displayName": "Ojas Kamat"
+    },
+    {
+      "id": "held-out-c188",
+      "displayName": "Yuvraj Vaid"
+    },
+    {
+      "id": "held-out-c189",
+      "displayName": "Hema Wadhwa"
+    },
+    {
+      "id": "held-out-c190",
+      "displayName": "Bhavna Naik"
+    },
+    {
+      "id": "held-out-c191",
+      "displayName": "Pallavi Chitale"
+    },
+    {
+      "id": "held-out-c192",
+      "displayName": "Kiran Chitale"
+    },
+    {
+      "id": "held-out-c193",
+      "displayName": "Zoya Patwardhan"
+    },
+    {
+      "id": "held-out-c194",
+      "displayName": "Aarav Kamat"
+    },
+    {
+      "id": "held-out-c195",
+      "displayName": "Indira Saini"
+    },
+    {
+      "id": "held-out-c196",
+      "displayName": "Kiran Acharya"
+    },
+    {
+      "id": "held-out-c197",
+      "displayName": "Sanjana Hegde"
+    },
+    {
+      "id": "held-out-c198",
+      "displayName": "Hema Borkar"
+    },
+    {
+      "id": "held-out-c199",
+      "displayName": "Naman Vaid"
+    },
+    {
+      "id": "held-out-c200",
+      "displayName": "Raghav Borkar"
+    },
+    {
+      "id": "held-out-c201",
+      "displayName": "Pallavi Chhibber"
+    },
+    {
+      "id": "held-out-c202",
+      "displayName": "Charu Wadhwa"
+    },
+    {
+      "id": "held-out-c203",
+      "displayName": "Pallavi Kamat"
+    },
+    {
+      "id": "held-out-c204",
+      "displayName": "Aniket Dalvi"
+    },
+    {
+      "id": "held-out-c205",
+      "displayName": "Mohan Bhasin"
+    },
+    {
+      "id": "held-out-c206",
+      "displayName": "Indira Ranganathan"
+    },
+    {
+      "id": "held-out-c207",
+      "displayName": "Ojas Chhibber"
+    },
+    {
+      "id": "held-out-c208",
+      "displayName": "Esha Makhija"
+    },
+    {
+      "id": "held-out-c209",
+      "displayName": "Zoya Gaitonde"
+    },
+    {
+      "id": "held-out-c210",
+      "displayName": "Esha Acharya"
+    },
+    {
+      "id": "held-out-c211",
+      "displayName": "Pallavi Vaid"
+    },
+    {
+      "id": "held-out-c212",
+      "displayName": "Yuvraj Luthra"
+    },
+    {
+      "id": "held-out-c213",
+      "displayName": "Zoya Dandekar"
+    },
+    {
+      "id": "held-out-c214",
+      "displayName": "Aparna Zaveri"
+    },
+    {
+      "id": "held-out-c215",
+      "displayName": "Esha Dandekar"
+    },
+    {
+      "id": "held-out-c216",
+      "displayName": "Indira Zaveri"
+    },
+    {
+      "id": "held-out-c217",
+      "displayName": "Devika Chhibber"
+    },
+    {
+      "id": "held-out-c218",
+      "displayName": "Bhavna Saini"
+    },
+    {
+      "id": "held-out-c219",
+      "displayName": "Ojas Hegde"
+    },
+    {
+      "id": "held-out-c220",
+      "displayName": "Mohan Iyengar"
+    },
+    {
+      "id": "held-out-c221",
+      "displayName": "Ojas Iyengar"
+    },
+    {
+      "id": "held-out-c222",
+      "displayName": "Hema Hegde"
+    },
+    {
+      "id": "held-out-c223",
+      "displayName": "Mohan Talwar"
+    },
+    {
+      "id": "held-out-c224",
+      "displayName": "Aparna Jadhav"
+    },
+    {
+      "id": "held-out-c225",
+      "displayName": "Esha Zaveri"
+    },
+    {
+      "id": "held-out-c226",
+      "displayName": "Yuvraj Naik"
+    },
+    {
+      "id": "held-out-c227",
+      "displayName": "Janhavi Qureshi"
+    },
+    {
+      "id": "held-out-c228",
+      "displayName": "Aniket Patwardhan"
+    },
+    {
+      "id": "held-out-c229",
+      "displayName": "Tejas Hegde"
+    },
+    {
+      "id": "held-out-c230",
+      "displayName": "Gautam Acharya"
+    },
+    {
+      "id": "held-out-c231",
+      "displayName": "Advika Chitale"
+    },
+    {
+      "id": "held-out-c232",
+      "displayName": "Urvashi Qureshi"
+    },
+    {
+      "id": "held-out-c233",
+      "displayName": "Advika Dandekar"
+    },
+    {
+      "id": "held-out-c234",
+      "displayName": "Janhavi Talwar"
+    },
+    {
+      "id": "held-out-c235",
+      "displayName": "Pallavi Talwar"
+    },
+    {
+      "id": "held-out-c236",
+      "displayName": "Tejas Talwar"
+    },
+    {
+      "id": "held-out-c237",
+      "displayName": "Gautam Chhibber"
+    },
+    {
+      "id": "held-out-c238",
+      "displayName": "Urvashi Ranganathan"
+    },
+    {
+      "id": "held-out-c239",
+      "displayName": "Aniket Qureshi"
+    },
+    {
+      "id": "held-out-c240",
+      "displayName": "Advika Talwar"
+    },
+    {
+      "id": "held-out-c241",
+      "displayName": "Gautam Iyengar"
+    },
+    {
+      "id": "held-out-c242",
+      "displayName": "Urvashi Chhibber"
+    },
+    {
+      "id": "held-out-c243",
+      "displayName": "Devika Vaid"
+    },
+    {
+      "id": "held-out-c244",
+      "displayName": "Hema Iyengar"
+    },
+    {
+      "id": "held-out-c245",
+      "displayName": "Zoya Luthra"
+    },
+    {
+      "id": "held-out-c246",
+      "displayName": "Nupur Makhija"
+    },
+    {
+      "id": "held-out-c247",
+      "displayName": "Indira Naik"
+    },
+    {
+      "id": "held-out-c248",
+      "displayName": "Advika Bhasin"
+    },
+    {
+      "id": "held-out-c249",
+      "displayName": "Lavanya Ranganathan"
+    },
+    {
+      "id": "held-out-c250",
+      "displayName": "Sanjana Acharya"
+    },
+    {
+      "id": "held-out-c251",
+      "displayName": "Mohan Unni"
+    },
+    {
+      "id": "held-out-c252",
+      "displayName": "Aniket Chhibber"
+    },
+    {
+      "id": "held-out-c253",
+      "displayName": "Pallavi Patwardhan"
+    },
+    {
+      "id": "held-out-c254",
+      "displayName": "Aniket Chitale"
+    },
+    {
+      "id": "held-out-c255",
+      "displayName": "Mohan Acharya"
+    },
+    {
+      "id": "held-out-c256",
+      "displayName": "Zoya Chitale"
+    },
+    {
+      "id": "held-out-c257",
+      "displayName": "Janhavi Chitale"
+    },
+    {
+      "id": "held-out-c258",
+      "displayName": "Devika Iyengar"
+    },
+    {
+      "id": "held-out-c259",
+      "displayName": "Urvashi Vaid"
+    },
+    {
+      "id": "held-out-c260",
+      "displayName": "Aarav Chitale"
+    },
+    {
+      "id": "held-out-c261",
+      "displayName": "Advika Dalvi"
+    },
+    {
+      "id": "held-out-c262",
+      "displayName": "Aarav Yeravdekar"
+    },
+    {
+      "id": "held-out-c263",
+      "displayName": "Ojas Gaitonde"
+    },
+    {
+      "id": "held-out-c264",
+      "displayName": "Ojas Patwardhan"
+    },
+    {
+      "id": "held-out-c265",
+      "displayName": "Janhavi Kamat"
+    },
+    {
+      "id": "held-out-c266",
+      "displayName": "Raghav Gaitonde"
+    },
+    {
+      "id": "held-out-c267",
+      "displayName": "Nupur Gaitonde"
+    },
+    {
+      "id": "held-out-c268",
+      "displayName": "Indira Makhija"
+    },
+    {
+      "id": "held-out-c269",
+      "displayName": "Aparna Naik"
+    },
+    {
+      "id": "held-out-c270",
+      "displayName": "Charu Chitale"
+    },
+    {
+      "id": "held-out-c271",
+      "displayName": "Advika Gaitonde"
+    },
+    {
+      "id": "held-out-c272",
+      "displayName": "Aarav Borkar"
+    },
+    {
+      "id": "held-out-c273",
+      "displayName": "Devika Chitale"
+    },
+    {
+      "id": "held-out-c274",
+      "displayName": "Pallavi Qureshi"
+    },
+    {
+      "id": "held-out-c275",
+      "displayName": "Yuvraj Qureshi"
+    },
+    {
+      "id": "held-out-c276",
+      "displayName": "Tejas Bhasin"
+    },
+    {
+      "id": "held-out-c277",
+      "displayName": "Aarav Wadhwa"
+    },
+    {
+      "id": "held-out-c278",
+      "displayName": "Esha Wadhwa"
+    },
+    {
+      "id": "held-out-c279",
+      "displayName": "Naman Qureshi"
+    },
+    {
+      "id": "held-out-c280",
+      "displayName": "Lavanya Chhibber"
+    },
+    {
+      "id": "held-out-c281",
+      "displayName": "Zoya Yeravdekar"
+    },
+    {
+      "id": "held-out-c282",
+      "displayName": "Sanjana Dalvi"
+    },
+    {
+      "id": "held-out-c283",
+      "displayName": "Mohan Jadhav"
+    },
+    {
+      "id": "held-out-c284",
+      "displayName": "Bhavna Oberoi"
+    },
+    {
+      "id": "held-out-c285",
+      "displayName": "Raghav Qureshi"
+    },
+    {
+      "id": "held-out-c286",
+      "displayName": "Lavanya Wadhwa"
+    },
+    {
+      "id": "held-out-c287",
+      "displayName": "Janhavi Dandekar"
+    },
+    {
+      "id": "held-out-c288",
+      "displayName": "Janhavi Gaitonde"
+    },
+    {
+      "id": "held-out-c289",
+      "displayName": "Janhavi Yeravdekar"
+    },
+    {
+      "id": "held-out-c290",
+      "displayName": "Zoya Makhija"
+    },
+    {
+      "id": "held-out-c291",
+      "displayName": "Yuvraj Acharya"
+    },
+    {
+      "id": "held-out-c292",
+      "displayName": "Aarav Gaitonde"
+    },
+    {
+      "id": "held-out-c293",
+      "displayName": "Bhavna Borkar"
+    },
+    {
+      "id": "held-out-c294",
+      "displayName": "Naman Patwardhan"
+    },
+    {
+      "id": "held-out-c295",
+      "displayName": "Raghav Talwar"
+    },
+    {
+      "id": "held-out-c296",
+      "displayName": "Charu Oberoi"
+    },
+    {
+      "id": "held-out-c297",
+      "displayName": "Hema Qureshi"
+    },
+    {
+      "id": "held-out-c298",
+      "displayName": "Pallavi Acharya"
+    },
+    {
+      "id": "held-out-c299",
+      "displayName": "Bhavna Chitale"
+    },
+    {
+      "id": "held-out-c300",
+      "displayName": "Urvashi Zaveri"
+    },
+    {
+      "id": "held-out-c301",
+      "displayName": "Advika Vaid"
+    },
+    {
+      "id": "held-out-c302",
+      "displayName": "Aarav Oberoi"
+    },
+    {
+      "id": "held-out-c303",
+      "displayName": "Esha Naik"
+    },
+    {
+      "id": "held-out-c304",
+      "displayName": "Lavanya Oberoi"
+    },
+    {
+      "id": "held-out-c305",
+      "displayName": "Pallavi Ranganathan"
+    },
+    {
+      "id": "held-out-c306",
+      "displayName": "Raghav Wadhwa"
+    },
+    {
+      "id": "held-out-c307",
+      "displayName": "Naman Chitale"
+    },
+    {
+      "id": "held-out-c308",
+      "displayName": "Vidya Makhija"
+    },
+    {
+      "id": "held-out-c309",
+      "displayName": "Lavanya Jadhav"
+    },
+    {
+      "id": "held-out-c310",
+      "displayName": "Charu Iyengar"
+    },
+    {
+      "id": "held-out-c311",
+      "displayName": "Yuvraj Chhibber"
+    }
+  ],
+  "queries": [
+    {
+      "id": "held-out-q001",
+      "query": "Sidharth",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c003"
+      ],
+      "intent": "Lookup of synthetic first name Siddharth, IDs held-out-c001, held-out-c002."
+    },
+    {
+      "id": "held-out-q002",
+      "query": "Siddhharth",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c003"
+      ],
+      "intent": "Lookup of synthetic first name Siddharth, IDs held-out-c001, held-out-c002."
+    },
+    {
+      "id": "held-out-q003",
+      "query": "Siddarth",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c003"
+      ],
+      "intent": "Lookup of synthetic first name Siddharth, IDs held-out-c001, held-out-c002."
+    },
+    {
+      "id": "held-out-q004",
+      "query": "Siddxarth",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c003"
+      ],
+      "intent": "Lookup of synthetic first name Siddharth, IDs held-out-c001, held-out-c002."
+    },
+    {
+      "id": "held-out-q005",
+      "query": "Sdidharth",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c003"
+      ],
+      "intent": "Lookup of synthetic first name Siddharth, IDs held-out-c001, held-out-c002."
+    },
+    {
+      "id": "held-out-q006",
+      "query": "Siddharx",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c001",
+        "held-out-c003"
+      ],
+      "intent": "Invented absent identity Siddharx, distinct from both Siddharth and Siddhartha."
+    },
+    {
+      "id": "held-out-q007",
+      "query": "Siddharth",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c001",
+        "held-out-c002",
+        "held-out-c003"
+      ],
+      "intent": "Lookup of synthetic first name Siddharth, IDs held-out-c001, held-out-c002. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q008",
+      "query": "Siddharthz",
+      "scope": "eligible",
+      "kind": "ambiguous duplicate display names",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c003"
+      ],
+      "intent": "Both synthetic records with display name Siddharth Kamat are relevant."
+    },
+    {
+      "id": "held-out-q009",
+      "query": "Siddhartq",
+      "scope": "eligible",
+      "kind": "ambiguous group lookup",
+      "expectedIDs": [
+        "held-out-c001",
+        "held-out-c002",
+        "held-out-c003"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Group lookup intended to find both Siddharth and Siddhartha identities."
+    },
+    {
+      "id": "held-out-q010",
+      "query": "Abhishekh",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c004"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005"
+      ],
+      "intent": "Lookup of synthetic first name Abhishek, IDs held-out-c004."
+    },
+    {
+      "id": "held-out-q011",
+      "query": "Abhisshek",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c004"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005"
+      ],
+      "intent": "Lookup of synthetic first name Abhishek, IDs held-out-c004."
+    },
+    {
+      "id": "held-out-q012",
+      "query": "Abhihek",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c004"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005"
+      ],
+      "intent": "Lookup of synthetic first name Abhishek, IDs held-out-c004."
+    },
+    {
+      "id": "held-out-q013",
+      "query": "Abhixhek",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c004"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005"
+      ],
+      "intent": "Lookup of synthetic first name Abhishek, IDs held-out-c004."
+    },
+    {
+      "id": "held-out-q014",
+      "query": "Ahbishek",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c004"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c005"
+      ],
+      "intent": "Lookup of synthetic first name Abhishek, IDs held-out-c004."
+    },
+    {
+      "id": "held-out-q015",
+      "query": "Abhishex",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c004",
+        "held-out-c005"
+      ],
+      "intent": "Invented absent identity Abhishex, distinct from both Abhishek and Abhisik."
+    },
+    {
+      "id": "held-out-q016",
+      "query": "Abhinabh",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c006"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c007"
+      ],
+      "intent": "Lookup of synthetic first name Abhinav, IDs held-out-c006."
+    },
+    {
+      "id": "held-out-q017",
+      "query": "Abhiinav",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c006"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c007"
+      ],
+      "intent": "Lookup of synthetic first name Abhinav, IDs held-out-c006."
+    },
+    {
+      "id": "held-out-q018",
+      "query": "Abhnav",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c006"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c007"
+      ],
+      "intent": "Lookup of synthetic first name Abhinav, IDs held-out-c006."
+    },
+    {
+      "id": "held-out-q019",
+      "query": "Abhxnav",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c006"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c007"
+      ],
+      "intent": "Lookup of synthetic first name Abhinav, IDs held-out-c006."
+    },
+    {
+      "id": "held-out-q020",
+      "query": "Ahbinav",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c006"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c007"
+      ],
+      "intent": "Lookup of synthetic first name Abhinav, IDs held-out-c006."
+    },
+    {
+      "id": "held-out-q021",
+      "query": "Abhinax",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c006",
+        "held-out-c007"
+      ],
+      "intent": "Invented absent identity Abhinax, distinct from both Abhinav and Abhinad."
+    },
+    {
+      "id": "held-out-q022",
+      "query": "Vibhav",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c008"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c009"
+      ],
+      "intent": "Lookup of synthetic first name Vaibhav, IDs held-out-c008."
+    },
+    {
+      "id": "held-out-q023",
+      "query": "Vaibbhav",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c008"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c009"
+      ],
+      "intent": "Lookup of synthetic first name Vaibhav, IDs held-out-c008."
+    },
+    {
+      "id": "held-out-q024",
+      "query": "Vaihav",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c008"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c009"
+      ],
+      "intent": "Lookup of synthetic first name Vaibhav, IDs held-out-c008."
+    },
+    {
+      "id": "held-out-q025",
+      "query": "Vaixhav",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c008"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c009"
+      ],
+      "intent": "Lookup of synthetic first name Vaibhav, IDs held-out-c008."
+    },
+    {
+      "id": "held-out-q026",
+      "query": "Viabhav",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c008"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c009"
+      ],
+      "intent": "Lookup of synthetic first name Vaibhav, IDs held-out-c008."
+    },
+    {
+      "id": "held-out-q027",
+      "query": "Vaibhax",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c008",
+        "held-out-c009"
+      ],
+      "intent": "Invented absent identity Vaibhax, distinct from both Vaibhav and Vaibhavi."
+    },
+    {
+      "id": "held-out-q028",
+      "query": "Akshai",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c010"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c011"
+      ],
+      "intent": "Lookup of synthetic first name Akshay, IDs held-out-c010."
+    },
+    {
+      "id": "held-out-q029",
+      "query": "Akshhay",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c010"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c011"
+      ],
+      "intent": "Lookup of synthetic first name Akshay, IDs held-out-c010."
+    },
+    {
+      "id": "held-out-q030",
+      "query": "Aksay",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c010"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c011"
+      ],
+      "intent": "Lookup of synthetic first name Akshay, IDs held-out-c010."
+    },
+    {
+      "id": "held-out-q031",
+      "query": "Aksxay",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c010"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c011"
+      ],
+      "intent": "Lookup of synthetic first name Akshay, IDs held-out-c010."
+    },
+    {
+      "id": "held-out-q032",
+      "query": "Askhay",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c010"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c011"
+      ],
+      "intent": "Lookup of synthetic first name Akshay, IDs held-out-c010."
+    },
+    {
+      "id": "held-out-q033",
+      "query": "Akshax",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c010",
+        "held-out-c011"
+      ],
+      "intent": "Invented absent identity Akshax, distinct from both Akshay and Akshaya."
+    },
+    {
+      "id": "held-out-q034",
+      "query": "Akshay",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c010",
+        "held-out-c011"
+      ],
+      "intent": "Lookup of synthetic first name Akshay, IDs held-out-c010. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q035",
+      "query": "Gourav",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c012"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c013"
+      ],
+      "intent": "Lookup of synthetic first name Gaurav, IDs held-out-c012."
+    },
+    {
+      "id": "held-out-q036",
+      "query": "Gaurrav",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c012"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c013"
+      ],
+      "intent": "Lookup of synthetic first name Gaurav, IDs held-out-c012."
+    },
+    {
+      "id": "held-out-q037",
+      "query": "Gauav",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c012"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c013"
+      ],
+      "intent": "Lookup of synthetic first name Gaurav, IDs held-out-c012."
+    },
+    {
+      "id": "held-out-q038",
+      "query": "Gauxav",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c012"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c013"
+      ],
+      "intent": "Lookup of synthetic first name Gaurav, IDs held-out-c012."
+    },
+    {
+      "id": "held-out-q039",
+      "query": "Guarav",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c012"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c013"
+      ],
+      "intent": "Lookup of synthetic first name Gaurav, IDs held-out-c012."
+    },
+    {
+      "id": "held-out-q040",
+      "query": "Gaurax",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c012",
+        "held-out-c013"
+      ],
+      "intent": "Invented absent identity Gaurax, distinct from both Gaurav and Gauravi."
+    },
+    {
+      "id": "held-out-q041",
+      "query": "Gauraq",
+      "scope": "eligible",
+      "kind": "ambiguous group lookup",
+      "expectedIDs": [
+        "held-out-c012",
+        "held-out-c013"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Group lookup intended to find both Gaurav and Gauravi identities."
+    },
+    {
+      "id": "held-out-q042",
+      "query": "Nishanth",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c014",
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c016"
+      ],
+      "intent": "Lookup of synthetic first name Nishant, IDs held-out-c014, held-out-c015."
+    },
+    {
+      "id": "held-out-q043",
+      "query": "Nishhant",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c014",
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c016"
+      ],
+      "intent": "Lookup of synthetic first name Nishant, IDs held-out-c014, held-out-c015."
+    },
+    {
+      "id": "held-out-q044",
+      "query": "Nisant",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c014",
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c016"
+      ],
+      "intent": "Lookup of synthetic first name Nishant, IDs held-out-c014, held-out-c015."
+    },
+    {
+      "id": "held-out-q045",
+      "query": "Nisxant",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c014",
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c016"
+      ],
+      "intent": "Lookup of synthetic first name Nishant, IDs held-out-c014, held-out-c015."
+    },
+    {
+      "id": "held-out-q046",
+      "query": "Nsihant",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c014",
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c016"
+      ],
+      "intent": "Lookup of synthetic first name Nishant, IDs held-out-c014, held-out-c015."
+    },
+    {
+      "id": "held-out-q047",
+      "query": "Nishanx",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c014",
+        "held-out-c016"
+      ],
+      "intent": "Invented absent identity Nishanx, distinct from both Nishant and Nishanta."
+    },
+    {
+      "id": "held-out-q048",
+      "query": "Nishantz",
+      "scope": "eligible",
+      "kind": "ambiguous duplicate display names",
+      "expectedIDs": [
+        "held-out-c014",
+        "held-out-c015"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c016"
+      ],
+      "intent": "Both synthetic records with display name Nishant Saini are relevant."
+    },
+    {
+      "id": "held-out-q049",
+      "query": "Niteesh",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c017"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c018"
+      ],
+      "intent": "Lookup of synthetic first name Nitish, IDs held-out-c017."
+    },
+    {
+      "id": "held-out-q050",
+      "query": "Nitiish",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c017"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c018"
+      ],
+      "intent": "Lookup of synthetic first name Nitish, IDs held-out-c017."
+    },
+    {
+      "id": "held-out-q051",
+      "query": "Nitsh",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c017"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c018"
+      ],
+      "intent": "Lookup of synthetic first name Nitish, IDs held-out-c017."
+    },
+    {
+      "id": "held-out-q052",
+      "query": "Nitxsh",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c017"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c018"
+      ],
+      "intent": "Lookup of synthetic first name Nitish, IDs held-out-c017."
+    },
+    {
+      "id": "held-out-q053",
+      "query": "Ntiish",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c017"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c018"
+      ],
+      "intent": "Lookup of synthetic first name Nitish, IDs held-out-c017."
+    },
+    {
+      "id": "held-out-q054",
+      "query": "Nitixh",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c017",
+        "held-out-c018"
+      ],
+      "intent": "Invented absent identity Nitixh, distinct from both Nitish and Nitika."
+    },
+    {
+      "id": "held-out-q055",
+      "query": "Karthik",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c019"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c020"
+      ],
+      "intent": "Lookup of synthetic first name Kartik, IDs held-out-c019."
+    },
+    {
+      "id": "held-out-q056",
+      "query": "Karttik",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c019"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c020"
+      ],
+      "intent": "Lookup of synthetic first name Kartik, IDs held-out-c019."
+    },
+    {
+      "id": "held-out-q057",
+      "query": "Karik",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c019"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c020"
+      ],
+      "intent": "Lookup of synthetic first name Kartik, IDs held-out-c019."
+    },
+    {
+      "id": "held-out-q058",
+      "query": "Karxik",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c019"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c020"
+      ],
+      "intent": "Lookup of synthetic first name Kartik, IDs held-out-c019."
+    },
+    {
+      "id": "held-out-q059",
+      "query": "Kratik",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c019"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c020"
+      ],
+      "intent": "Lookup of synthetic first name Kartik, IDs held-out-c019."
+    },
+    {
+      "id": "held-out-q060",
+      "query": "Kartix",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c019",
+        "held-out-c020"
+      ],
+      "intent": "Invented absent identity Kartix, distinct from both Kartik and Kartika."
+    },
+    {
+      "id": "held-out-q061",
+      "query": "Kartik",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c019",
+        "held-out-c020"
+      ],
+      "intent": "Lookup of synthetic first name Kartik, IDs held-out-c019. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q062",
+      "query": "Gayathri",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c021"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c022"
+      ],
+      "intent": "Lookup of synthetic first name Gayatri, IDs held-out-c021."
+    },
+    {
+      "id": "held-out-q063",
+      "query": "Gayaatri",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c021"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c022"
+      ],
+      "intent": "Lookup of synthetic first name Gayatri, IDs held-out-c021."
+    },
+    {
+      "id": "held-out-q064",
+      "query": "Gaytri",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c021"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c022"
+      ],
+      "intent": "Lookup of synthetic first name Gayatri, IDs held-out-c021."
+    },
+    {
+      "id": "held-out-q065",
+      "query": "Gayxtri",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c021"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c022"
+      ],
+      "intent": "Lookup of synthetic first name Gayatri, IDs held-out-c021."
+    },
+    {
+      "id": "held-out-q066",
+      "query": "Gyaatri",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c021"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c022"
+      ],
+      "intent": "Lookup of synthetic first name Gayatri, IDs held-out-c021."
+    },
+    {
+      "id": "held-out-q067",
+      "query": "Gayatro",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c021",
+        "held-out-c022"
+      ],
+      "intent": "Invented absent identity Gayatro, distinct from both Gayatri and Gayatra."
+    },
+    {
+      "id": "held-out-q068",
+      "query": "Geetanjali",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c023"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c024"
+      ],
+      "intent": "Lookup of synthetic first name Gitanjali, IDs held-out-c023."
+    },
+    {
+      "id": "held-out-q069",
+      "query": "Gitannjali",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c023"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c024"
+      ],
+      "intent": "Lookup of synthetic first name Gitanjali, IDs held-out-c023."
+    },
+    {
+      "id": "held-out-q070",
+      "query": "Gitajali",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c023"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c024"
+      ],
+      "intent": "Lookup of synthetic first name Gitanjali, IDs held-out-c023."
+    },
+    {
+      "id": "held-out-q071",
+      "query": "Gitaxjali",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c023"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c024"
+      ],
+      "intent": "Lookup of synthetic first name Gitanjali, IDs held-out-c023."
+    },
+    {
+      "id": "held-out-q072",
+      "query": "Gtianjali",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c023"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c024"
+      ],
+      "intent": "Lookup of synthetic first name Gitanjali, IDs held-out-c023."
+    },
+    {
+      "id": "held-out-q073",
+      "query": "Gitanjalu",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c023",
+        "held-out-c024"
+      ],
+      "intent": "Invented absent identity Gitanjalu, distinct from both Gitanjali and Gitanjala."
+    },
+    {
+      "id": "held-out-q074",
+      "query": "Gitanjalq",
+      "scope": "eligible",
+      "kind": "ambiguous group lookup",
+      "expectedIDs": [
+        "held-out-c023",
+        "held-out-c024"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Group lookup intended to find both Gitanjali and Gitanjala identities."
+    },
+    {
+      "id": "held-out-q075",
+      "query": "Minakshi",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c025"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c026"
+      ],
+      "intent": "Lookup of synthetic first name Meenakshi, IDs held-out-c025."
+    },
+    {
+      "id": "held-out-q076",
+      "query": "Meenaakshi",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c025"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c026"
+      ],
+      "intent": "Lookup of synthetic first name Meenakshi, IDs held-out-c025."
+    },
+    {
+      "id": "held-out-q077",
+      "query": "Meenkshi",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c025"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c026"
+      ],
+      "intent": "Lookup of synthetic first name Meenakshi, IDs held-out-c025."
+    },
+    {
+      "id": "held-out-q078",
+      "query": "Meenxkshi",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c025"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c026"
+      ],
+      "intent": "Lookup of synthetic first name Meenakshi, IDs held-out-c025."
+    },
+    {
+      "id": "held-out-q079",
+      "query": "Meneakshi",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c025"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c026"
+      ],
+      "intent": "Lookup of synthetic first name Meenakshi, IDs held-out-c025."
+    },
+    {
+      "id": "held-out-q080",
+      "query": "Meenaksho",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c025",
+        "held-out-c026"
+      ],
+      "intent": "Invented absent identity Meenaksho, distinct from both Meenakshi and Meenaksha."
+    },
+    {
+      "id": "held-out-q081",
+      "query": "Ishitha",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029"
+      ],
+      "intent": "Lookup of synthetic first name Ishita, IDs held-out-c027, held-out-c028."
+    },
+    {
+      "id": "held-out-q082",
+      "query": "Ishiita",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029"
+      ],
+      "intent": "Lookup of synthetic first name Ishita, IDs held-out-c027, held-out-c028."
+    },
+    {
+      "id": "held-out-q083",
+      "query": "Ishta",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029"
+      ],
+      "intent": "Lookup of synthetic first name Ishita, IDs held-out-c027, held-out-c028."
+    },
+    {
+      "id": "held-out-q084",
+      "query": "Ishxta",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029"
+      ],
+      "intent": "Lookup of synthetic first name Ishita, IDs held-out-c027, held-out-c028."
+    },
+    {
+      "id": "held-out-q085",
+      "query": "Ihsita",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029"
+      ],
+      "intent": "Lookup of synthetic first name Ishita, IDs held-out-c027, held-out-c028."
+    },
+    {
+      "id": "held-out-q086",
+      "query": "Ishito",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c027",
+        "held-out-c029"
+      ],
+      "intent": "Invented absent identity Ishito, distinct from both Ishita and Ishika."
+    },
+    {
+      "id": "held-out-q087",
+      "query": "Ishita",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c027",
+        "held-out-c028",
+        "held-out-c029"
+      ],
+      "intent": "Lookup of synthetic first name Ishita, IDs held-out-c027, held-out-c028. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q088",
+      "query": "Ishitaz",
+      "scope": "eligible",
+      "kind": "ambiguous duplicate display names",
+      "expectedIDs": [
+        "held-out-c027",
+        "held-out-c028"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c029"
+      ],
+      "intent": "Both synthetic records with display name Ishita Jadhav are relevant."
+    },
+    {
+      "id": "held-out-q089",
+      "query": "Rishica",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c030"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c031"
+      ],
+      "intent": "Lookup of synthetic first name Rishika, IDs held-out-c030."
+    },
+    {
+      "id": "held-out-q090",
+      "query": "Rishhika",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c030"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c031"
+      ],
+      "intent": "Lookup of synthetic first name Rishika, IDs held-out-c030."
+    },
+    {
+      "id": "held-out-q091",
+      "query": "Risika",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c030"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c031"
+      ],
+      "intent": "Lookup of synthetic first name Rishika, IDs held-out-c030."
+    },
+    {
+      "id": "held-out-q092",
+      "query": "Risxika",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c030"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c031"
+      ],
+      "intent": "Lookup of synthetic first name Rishika, IDs held-out-c030."
+    },
+    {
+      "id": "held-out-q093",
+      "query": "Rsihika",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c030"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c031"
+      ],
+      "intent": "Lookup of synthetic first name Rishika, IDs held-out-c030."
+    },
+    {
+      "id": "held-out-q094",
+      "query": "Rishiko",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c030",
+        "held-out-c031"
+      ],
+      "intent": "Invented absent identity Rishiko, distinct from both Rishika and Rishita."
+    },
+    {
+      "id": "held-out-q095",
+      "query": "Namratha",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c032"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c033"
+      ],
+      "intent": "Lookup of synthetic first name Namrata, IDs held-out-c032."
+    },
+    {
+      "id": "held-out-q096",
+      "query": "Namrrata",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c032"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c033"
+      ],
+      "intent": "Lookup of synthetic first name Namrata, IDs held-out-c032."
+    },
+    {
+      "id": "held-out-q097",
+      "query": "Namata",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c032"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c033"
+      ],
+      "intent": "Lookup of synthetic first name Namrata, IDs held-out-c032."
+    },
+    {
+      "id": "held-out-q098",
+      "query": "Namxata",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c032"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c033"
+      ],
+      "intent": "Lookup of synthetic first name Namrata, IDs held-out-c032."
+    },
+    {
+      "id": "held-out-q099",
+      "query": "Nmarata",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c032"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c033"
+      ],
+      "intent": "Lookup of synthetic first name Namrata, IDs held-out-c032."
+    },
+    {
+      "id": "held-out-q100",
+      "query": "Namrato",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c032",
+        "held-out-c033"
+      ],
+      "intent": "Invented absent identity Namrato, distinct from both Namrata and Namrita."
+    },
+    {
+      "id": "held-out-q101",
+      "query": "Saumya",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c034"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c035"
+      ],
+      "intent": "Lookup of synthetic first name Soumya, IDs held-out-c034."
+    },
+    {
+      "id": "held-out-q102",
+      "query": "Soummya",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c034"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c035"
+      ],
+      "intent": "Lookup of synthetic first name Soumya, IDs held-out-c034."
+    },
+    {
+      "id": "held-out-q103",
+      "query": "Souya",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c034"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c035"
+      ],
+      "intent": "Lookup of synthetic first name Soumya, IDs held-out-c034."
+    },
+    {
+      "id": "held-out-q104",
+      "query": "Souxya",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c034"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c035"
+      ],
+      "intent": "Lookup of synthetic first name Soumya, IDs held-out-c034."
+    },
+    {
+      "id": "held-out-q105",
+      "query": "Suomya",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c034"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c035"
+      ],
+      "intent": "Lookup of synthetic first name Soumya, IDs held-out-c034."
+    },
+    {
+      "id": "held-out-q106",
+      "query": "Soumyo",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c034",
+        "held-out-c035"
+      ],
+      "intent": "Invented absent identity Soumyo, distinct from both Soumya and Soumyajit."
+    },
+    {
+      "id": "held-out-q107",
+      "query": "Ananyaa",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c037"
+      ],
+      "intent": "Lookup of synthetic first name Ananya, IDs held-out-c036."
+    },
+    {
+      "id": "held-out-q108",
+      "query": "Anannya",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c037"
+      ],
+      "intent": "Lookup of synthetic first name Ananya, IDs held-out-c036."
+    },
+    {
+      "id": "held-out-q109",
+      "query": "Anaya",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c037"
+      ],
+      "intent": "Lookup of synthetic first name Ananya, IDs held-out-c036."
+    },
+    {
+      "id": "held-out-q110",
+      "query": "Anaxya",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c037"
+      ],
+      "intent": "Lookup of synthetic first name Ananya, IDs held-out-c036."
+    },
+    {
+      "id": "held-out-q111",
+      "query": "Aannya",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c036"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c037"
+      ],
+      "intent": "Lookup of synthetic first name Ananya, IDs held-out-c036."
+    },
+    {
+      "id": "held-out-q112",
+      "query": "Ananyo",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c036",
+        "held-out-c037"
+      ],
+      "intent": "Invented absent identity Ananyo, distinct from both Ananya and Ananyaash."
+    },
+    {
+      "id": "held-out-q113",
+      "query": "Ananya",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c036",
+        "held-out-c037"
+      ],
+      "intent": "Lookup of synthetic first name Ananya, IDs held-out-c036. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q114",
+      "query": "Varoon",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c038"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c039"
+      ],
+      "intent": "Lookup of synthetic first name Varun, IDs held-out-c038."
+    },
+    {
+      "id": "held-out-q115",
+      "query": "Varrun",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c038"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c039"
+      ],
+      "intent": "Lookup of synthetic first name Varun, IDs held-out-c038."
+    },
+    {
+      "id": "held-out-q116",
+      "query": "Vaun",
+      "scope": "gated",
+      "kind": "deletion",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c039"
+      ],
+      "intent": "Lookup of synthetic first name Varun, IDs held-out-c038. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q117",
+      "query": "Vaxun",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c038"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c039"
+      ],
+      "intent": "Lookup of synthetic first name Varun, IDs held-out-c038."
+    },
+    {
+      "id": "held-out-q118",
+      "query": "Vraun",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c038"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c039"
+      ],
+      "intent": "Lookup of synthetic first name Varun, IDs held-out-c038."
+    },
+    {
+      "id": "held-out-q119",
+      "query": "Varux",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c038",
+        "held-out-c039"
+      ],
+      "intent": "Invented absent identity Varux, distinct from both Varun and Varuna."
+    },
+    {
+      "id": "held-out-q120",
+      "query": "Umah",
+      "scope": "gated",
+      "kind": "spelling variant",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c042"
+      ],
+      "intent": "Lookup of synthetic first name Uma, IDs held-out-c040, held-out-c041. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q121",
+      "query": "Umma",
+      "scope": "gated",
+      "kind": "insertion",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c042"
+      ],
+      "intent": "Lookup of synthetic first name Uma, IDs held-out-c040, held-out-c041. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q122",
+      "query": "Ua",
+      "scope": "gated",
+      "kind": "deletion",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c042"
+      ],
+      "intent": "Lookup of synthetic first name Uma, IDs held-out-c040, held-out-c041. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q123",
+      "query": "Uxa",
+      "scope": "gated",
+      "kind": "substitution",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c042"
+      ],
+      "intent": "Lookup of synthetic first name Uma, IDs held-out-c040, held-out-c041. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q124",
+      "query": "Uam",
+      "scope": "gated",
+      "kind": "adjacent transposition",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c042"
+      ],
+      "intent": "Lookup of synthetic first name Uma, IDs held-out-c040, held-out-c041. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q125",
+      "query": "Umax",
+      "scope": "gated",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c040",
+        "held-out-c042"
+      ],
+      "intent": "Invented absent identity Umax, distinct from both Uma and Umar. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q126",
+      "query": "Umaz",
+      "scope": "gated",
+      "kind": "ambiguous duplicate display names",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c042"
+      ],
+      "intent": "Both synthetic records with display name Uma Oberoi are relevant. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q127",
+      "query": "Aasha",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c043"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c044"
+      ],
+      "intent": "Lookup of synthetic first name Asha, IDs held-out-c043."
+    },
+    {
+      "id": "held-out-q128",
+      "query": "Ashha",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c043"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c044"
+      ],
+      "intent": "Lookup of synthetic first name Asha, IDs held-out-c043."
+    },
+    {
+      "id": "held-out-q129",
+      "query": "Asa",
+      "scope": "gated",
+      "kind": "deletion",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c044"
+      ],
+      "intent": "Lookup of synthetic first name Asha, IDs held-out-c043. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q130",
+      "query": "Asxa",
+      "scope": "gated",
+      "kind": "substitution",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c044"
+      ],
+      "intent": "Lookup of synthetic first name Asha, IDs held-out-c043. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q131",
+      "query": "Ahsa",
+      "scope": "gated",
+      "kind": "adjacent transposition",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c044"
+      ],
+      "intent": "Lookup of synthetic first name Asha, IDs held-out-c043. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q132",
+      "query": "Ashax",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c043",
+        "held-out-c044"
+      ],
+      "intent": "Invented absent identity Ashax, distinct from both Asha and Ashaa."
+    },
+    {
+      "id": "held-out-q133",
+      "query": "Taroon",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c045"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c046"
+      ],
+      "intent": "Lookup of synthetic first name Tarun, IDs held-out-c045."
+    },
+    {
+      "id": "held-out-q134",
+      "query": "Tarrun",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c045"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c046"
+      ],
+      "intent": "Lookup of synthetic first name Tarun, IDs held-out-c045."
+    },
+    {
+      "id": "held-out-q135",
+      "query": "Taun",
+      "scope": "gated",
+      "kind": "deletion",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c046"
+      ],
+      "intent": "Lookup of synthetic first name Tarun, IDs held-out-c045. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q136",
+      "query": "Taxun",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c045"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c046"
+      ],
+      "intent": "Lookup of synthetic first name Tarun, IDs held-out-c045."
+    },
+    {
+      "id": "held-out-q137",
+      "query": "Traun",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c045"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c046"
+      ],
+      "intent": "Lookup of synthetic first name Tarun, IDs held-out-c045."
+    },
+    {
+      "id": "held-out-q138",
+      "query": "Tarux",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c045",
+        "held-out-c046"
+      ],
+      "intent": "Invented absent identity Tarux, distinct from both Tarun and Taruna."
+    },
+    {
+      "id": "held-out-q139",
+      "query": "Tarun",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c045",
+        "held-out-c046"
+      ],
+      "intent": "Lookup of synthetic first name Tarun, IDs held-out-c045. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q140",
+      "query": "Taruq",
+      "scope": "eligible",
+      "kind": "ambiguous group lookup",
+      "expectedIDs": [
+        "held-out-c045",
+        "held-out-c046"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Group lookup intended to find both Tarun and Taruna identities."
+    },
+    {
+      "id": "held-out-q141",
+      "query": "Bandyopadhyay",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c047"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c048"
+      ],
+      "intent": "Lookup of synthetic surname Banerjee, IDs held-out-c047."
+    },
+    {
+      "id": "held-out-q142",
+      "query": "Banerrjee",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c047"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c048"
+      ],
+      "intent": "Lookup of synthetic surname Banerjee, IDs held-out-c047."
+    },
+    {
+      "id": "held-out-q143",
+      "query": "Banejee",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c047"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c048"
+      ],
+      "intent": "Lookup of synthetic surname Banerjee, IDs held-out-c047."
+    },
+    {
+      "id": "held-out-q144",
+      "query": "Banexjee",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c047"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c048"
+      ],
+      "intent": "Lookup of synthetic surname Banerjee, IDs held-out-c047."
+    },
+    {
+      "id": "held-out-q145",
+      "query": "Bnaerjee",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c047"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c048"
+      ],
+      "intent": "Lookup of synthetic surname Banerjee, IDs held-out-c047."
+    },
+    {
+      "id": "held-out-q146",
+      "query": "Banerjeo",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c047",
+        "held-out-c048"
+      ],
+      "intent": "Invented absent identity Banerjeo, distinct from both Banerjee and Banerji."
+    },
+    {
+      "id": "held-out-q147",
+      "query": "Chowdhury",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c049"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c050"
+      ],
+      "intent": "Lookup of synthetic surname Choudhury, IDs held-out-c049."
+    },
+    {
+      "id": "held-out-q148",
+      "query": "Chouddhury",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c049"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c050"
+      ],
+      "intent": "Lookup of synthetic surname Choudhury, IDs held-out-c049."
+    },
+    {
+      "id": "held-out-q149",
+      "query": "Chouhury",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c049"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c050"
+      ],
+      "intent": "Lookup of synthetic surname Choudhury, IDs held-out-c049."
+    },
+    {
+      "id": "held-out-q150",
+      "query": "Chouxhury",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c049"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c050"
+      ],
+      "intent": "Lookup of synthetic surname Choudhury, IDs held-out-c049."
+    },
+    {
+      "id": "held-out-q151",
+      "query": "Cohudhury",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c049"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c050"
+      ],
+      "intent": "Lookup of synthetic surname Choudhury, IDs held-out-c049."
+    },
+    {
+      "id": "held-out-q152",
+      "query": "Choudhuro",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c049",
+        "held-out-c050"
+      ],
+      "intent": "Invented absent identity Choudhuro, distinct from both Choudhury and Choudhary."
+    },
+    {
+      "id": "held-out-q153",
+      "query": "Chakrabarti",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c051"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c052"
+      ],
+      "intent": "Lookup of synthetic surname Chakraborty, IDs held-out-c051."
+    },
+    {
+      "id": "held-out-q154",
+      "query": "Chakraaborty",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c051"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c052"
+      ],
+      "intent": "Lookup of synthetic surname Chakraborty, IDs held-out-c051."
+    },
+    {
+      "id": "held-out-q155",
+      "query": "Chakrborty",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c051"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c052"
+      ],
+      "intent": "Lookup of synthetic surname Chakraborty, IDs held-out-c051."
+    },
+    {
+      "id": "held-out-q156",
+      "query": "Chakrxborty",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c051"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c052"
+      ],
+      "intent": "Lookup of synthetic surname Chakraborty, IDs held-out-c051."
+    },
+    {
+      "id": "held-out-q157",
+      "query": "Cahkraborty",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c051"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c052"
+      ],
+      "intent": "Lookup of synthetic surname Chakraborty, IDs held-out-c051."
+    },
+    {
+      "id": "held-out-q158",
+      "query": "Chakraborto",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c051",
+        "held-out-c052"
+      ],
+      "intent": "Invented absent identity Chakraborto, distinct from both Chakraborty and Chakravarty."
+    },
+    {
+      "id": "held-out-q159",
+      "query": "Rajagopaalan",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055"
+      ],
+      "intent": "Lookup of synthetic surname Rajagopalan, IDs held-out-c053, held-out-c054."
+    },
+    {
+      "id": "held-out-q160",
+      "query": "Rajagoopalan",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055"
+      ],
+      "intent": "Lookup of synthetic surname Rajagopalan, IDs held-out-c053, held-out-c054."
+    },
+    {
+      "id": "held-out-q161",
+      "query": "Rajagpalan",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055"
+      ],
+      "intent": "Lookup of synthetic surname Rajagopalan, IDs held-out-c053, held-out-c054."
+    },
+    {
+      "id": "held-out-q162",
+      "query": "Rajagxpalan",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055"
+      ],
+      "intent": "Lookup of synthetic surname Rajagopalan, IDs held-out-c053, held-out-c054."
+    },
+    {
+      "id": "held-out-q163",
+      "query": "Rjaagopalan",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055"
+      ],
+      "intent": "Lookup of synthetic surname Rajagopalan, IDs held-out-c053, held-out-c054."
+    },
+    {
+      "id": "held-out-q164",
+      "query": "Rajagopalun",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c053",
+        "held-out-c055"
+      ],
+      "intent": "Invented absent identity Rajagopalun, distinct from both Rajagopalan and Rajagopal."
+    },
+    {
+      "id": "held-out-q165",
+      "query": "Rajagopalan",
+      "scope": "eligible",
+      "kind": "exact control, exact/partial covered",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c053",
+        "held-out-c054",
+        "held-out-c055"
+      ],
+      "intent": "Lookup of synthetic surname Rajagopalan, IDs held-out-c053, held-out-c054. The intended token already containing the query is covered by exact/partial search."
+    },
+    {
+      "id": "held-out-q166",
+      "query": "Rajagopalanz",
+      "scope": "eligible",
+      "kind": "ambiguous duplicate display names",
+      "expectedIDs": [
+        "held-out-c053",
+        "held-out-c054"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c055"
+      ],
+      "intent": "Both synthetic records with display name Ojas Rajagopalan are relevant."
+    },
+    {
+      "id": "held-out-q167",
+      "query": "Sreenivasan",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c056"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c057"
+      ],
+      "intent": "Lookup of synthetic surname Srinivasan, IDs held-out-c056."
+    },
+    {
+      "id": "held-out-q168",
+      "query": "Srinivvasan",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c056"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c057"
+      ],
+      "intent": "Lookup of synthetic surname Srinivasan, IDs held-out-c056."
+    },
+    {
+      "id": "held-out-q169",
+      "query": "Sriniasan",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c056"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c057"
+      ],
+      "intent": "Lookup of synthetic surname Srinivasan, IDs held-out-c056."
+    },
+    {
+      "id": "held-out-q170",
+      "query": "Srinixasan",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c056"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c057"
+      ],
+      "intent": "Lookup of synthetic surname Srinivasan, IDs held-out-c056."
+    },
+    {
+      "id": "held-out-q171",
+      "query": "Sirnivasan",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c056"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c057"
+      ],
+      "intent": "Lookup of synthetic surname Srinivasan, IDs held-out-c056."
+    },
+    {
+      "id": "held-out-q172",
+      "query": "Srinivasun",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c056",
+        "held-out-c057"
+      ],
+      "intent": "Invented absent identity Srinivasun, distinct from both Srinivasan and Srinivasa."
+    },
+    {
+      "id": "held-out-q173",
+      "query": "Srinivasaq",
+      "scope": "eligible",
+      "kind": "ambiguous group lookup",
+      "expectedIDs": [
+        "held-out-c056",
+        "held-out-c057"
+      ],
+      "hardNegativeIDs": [],
+      "intent": "Group lookup intended to find both Srinivasan and Srinivasa identities."
+    },
+    {
+      "id": "held-out-q174",
+      "query": "Upadhyaya",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c058"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c059"
+      ],
+      "intent": "Lookup of synthetic surname Upadhyay, IDs held-out-c058."
+    },
+    {
+      "id": "held-out-q175",
+      "query": "Upadhhyay",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c058"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c059"
+      ],
+      "intent": "Lookup of synthetic surname Upadhyay, IDs held-out-c058."
+    },
+    {
+      "id": "held-out-q176",
+      "query": "Upadyay",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c058"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c059"
+      ],
+      "intent": "Lookup of synthetic surname Upadhyay, IDs held-out-c058."
+    },
+    {
+      "id": "held-out-q177",
+      "query": "Upadxyay",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c058"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c059"
+      ],
+      "intent": "Lookup of synthetic surname Upadhyay, IDs held-out-c058."
+    },
+    {
+      "id": "held-out-q178",
+      "query": "Uapdhyay",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c058"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c059"
+      ],
+      "intent": "Lookup of synthetic surname Upadhyay, IDs held-out-c058."
+    },
+    {
+      "id": "held-out-q179",
+      "query": "Upadhyax",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c058",
+        "held-out-c059"
+      ],
+      "intent": "Invented absent identity Upadhyax, distinct from both Upadhyay and Upadhye."
+    },
+    {
+      "id": "held-out-q180",
+      "query": "Vishwanathan",
+      "scope": "eligible",
+      "kind": "spelling variant",
+      "expectedIDs": [
+        "held-out-c060"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c061"
+      ],
+      "intent": "Lookup of synthetic surname Viswanathan, IDs held-out-c060."
+    },
+    {
+      "id": "held-out-q181",
+      "query": "Viswannathan",
+      "scope": "eligible",
+      "kind": "insertion",
+      "expectedIDs": [
+        "held-out-c060"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c061"
+      ],
+      "intent": "Lookup of synthetic surname Viswanathan, IDs held-out-c060."
+    },
+    {
+      "id": "held-out-q182",
+      "query": "Viswaathan",
+      "scope": "eligible",
+      "kind": "deletion",
+      "expectedIDs": [
+        "held-out-c060"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c061"
+      ],
+      "intent": "Lookup of synthetic surname Viswanathan, IDs held-out-c060."
+    },
+    {
+      "id": "held-out-q183",
+      "query": "Viswaxathan",
+      "scope": "eligible",
+      "kind": "substitution",
+      "expectedIDs": [
+        "held-out-c060"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c061"
+      ],
+      "intent": "Lookup of synthetic surname Viswanathan, IDs held-out-c060."
+    },
+    {
+      "id": "held-out-q184",
+      "query": "Vsiwanathan",
+      "scope": "eligible",
+      "kind": "adjacent transposition",
+      "expectedIDs": [
+        "held-out-c060"
+      ],
+      "hardNegativeIDs": [
+        "held-out-c061"
+      ],
+      "intent": "Lookup of synthetic surname Viswanathan, IDs held-out-c060."
+    },
+    {
+      "id": "held-out-q185",
+      "query": "Viswanathun",
+      "scope": "eligible",
+      "kind": "absent near name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [
+        "held-out-c060",
+        "held-out-c061"
+      ],
+      "intent": "Invented absent identity Viswanathun, distinct from both Viswanathan and Viswanath."
+    },
+    {
+      "id": "held-out-q186",
+      "query": "Ennezirolf",
+      "scope": "eligible",
+      "kind": "absent distant name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Invented identity absent from this snapshot."
+    },
+    {
+      "id": "held-out-q187",
+      "query": "Naihtavroz",
+      "scope": "eligible",
+      "kind": "absent distant name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Invented identity absent from this snapshot."
+    },
+    {
+      "id": "held-out-q188",
+      "query": "Assilneuq",
+      "scope": "eligible",
+      "kind": "absent distant name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Invented identity absent from this snapshot."
+    },
+    {
+      "id": "held-out-q189",
+      "query": "Nohpolyx",
+      "scope": "eligible",
+      "kind": "absent distant name",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Invented identity absent from this snapshot."
+    },
+    {
+      "id": "held-out-q190",
+      "query": " ",
+      "scope": "gated",
+      "kind": "empty control",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Whitespace-only lookup. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q191",
+      "query": "—_!",
+      "scope": "gated",
+      "kind": "punctuation control",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Punctuation-only lookup. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q192",
+      "query": "Aarav Acharya",
+      "scope": "gated",
+      "kind": "multiword control",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "A multiword query falls outside this fuzzy stage. This query is outside the current fuzzy scope."
+    },
+    {
+      "id": "held-out-q193",
+      "query": "सिद्धार्थ",
+      "scope": "unsupportedScript",
+      "kind": "script control",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Non-Latin query outside this Latin fuzzy stage."
+    },
+    {
+      "id": "held-out-q194",
+      "query": "Алёнаа",
+      "scope": "unsupportedScript",
+      "kind": "script control",
+      "expectedIDs": [],
+      "hardNegativeIDs": [],
+      "intent": "Non-Latin query outside this Latin fuzzy stage."
+    }
+  ]
+}
