@@ -326,41 +326,57 @@ In descending priority, rank categories are exact full name, exact
 token, full-name transliteration, contiguous-window transliteration,
 prefix, substring, corroborated phonetic/OSA on the same token, phonetic,
 preferred OSA and additional OSA. Within a tier, full-name coverage,
-fewer transliteration adjustments, lower edit distance, fewer length
-differences, higher normalized similarity and preferred OSA status apply
-where relevant. Normalized name, stable ID and original display bytes
-break remaining ties. These are ordinal rules without calibrated confidence.
+fewer transliteration adjustments and lower edit distance apply where
+relevant. For equally close candidates with an existing distance-one
+OSA match, prioritize an adjacent swap or an extra trailing/repeated
+query Character. Generic edit alternatives remain tied by structural
+evidence before preferred OSA status, normalized name, stable ID and
+original display bytes. The normalized OSA similarity is still exposed
+as evidence and used by the existing ambiguity assessment. The ranker
+uses ordinal rules without calibrated confidence.
 
-Primary results contain the strongest evidence group. Exact full names
-and tokens qualify; prefix and substring need at least three and four
-normalized Characters respectively. Cross-script and approximate
-primary groups require a single matched spelling among the strongest
-ties, and OSA additional-only cases abstain. Additional candidates
-remain visible to callers, including when primary is empty.
-`response.combined` preserves the complete ordered candidate union.
+Primary results contain the strongest eligible evidence group. Exact
+full names and tokens qualify; prefix and substring need at least three
+and four normalized Characters respectively and abstain when a plausible
+structured one-edit interpretation competes. Cross-script and approximate
+groups require a single matched spelling among strongest ties. An
+OSA-only preferred result abstains when an equally close different
+spelling competes; a phonetic-only result abstains when another spelling
+shares the key. OSA additional-only cases abstain. Same-token
+phonetic/OSA corroboration and cross-script alignment retain their
+prior policy. Additional candidates remain accessible, including when
+primary is empty; `response.combined` preserves the complete ranked union.
 
-See [Phase 5A results](Evaluation/UnifiedPrecision/Phase5AResults.md)
-for the frozen ranking protocol, synthetic development and held-out
-comparison, regression and performance measurements, and limitations.
-The held-out Top-1 moved from 60% to 64% with 98.08% combined recall;
-typing Top-1 declined from 71.43% to 14.29%. Primary-only precision
-was 46.58% with 65.38% recall. Treat this as an experimental ranking
-foundation pending relevance review and iOS performance verification.
+Phase 5B selected the conservative edit-structure policy on a fresh
+development split and froze it before scoring a fresh held-out split.
+Held-out typing Top-1 improved from 4/24 (16.67%) to 13/24 (54.17%),
+overall Top-1 from 17/56 (30.36%) to 27/56 (48.21%), and combined recall
+remained 59/62 (95.16%). Primary precision improved from 27.63% to 34.62%,
+with primary recall falling from 33.87% to 29.03%. The Phase 5A held-out
+typing regression recovered from 1/7 to 5/7 and overall Top-1 improved
+from 64% to 74%. Three previously correct first results on the older
+fuzzy-development spelling-variant category were lost (two net overall);
+candidate membership and standalone matcher behavior remained unchanged.
+The exact Dharmendra/Dharmender identity ambiguity remains unresolved
+with competing exact names. See [Phase 5B results](Evaluation/RankingPrecision/Phase5BResults.md)
+and [evaluation instructions](Evaluation/RankingPrecision/README.md).
+The [Phase 5A report](Evaluation/UnifiedPrecision/Phase5AResults.md)
+preserves historical architecture and baseline measurements.
 
-A release benchmark on Apple M4 with synthetic contacts (five measured
-rounds of 12 queries after two warmups) yielded:
+A matched release benchmark on Apple M4 uses the same 12-query Phase
+5A synthetic workload, two warmup rounds and five measured rounds.
 
-| Contacts | Snapshot prep | Median search | P95 search | Peak process RSS |
-|---:|---:|---:|---:|---:|
-| 100 | 1.42 ms | 2.16 ms | 2.82 ms | 8.41 MiB |
-| 1,000 | 8.78 ms | 22.92 ms | 27.83 ms | 9.11 MiB |
-| 10,000 | 41.54 ms | 226.88 ms | 257.54 ms | 14.20 MiB |
+| Contacts | Phase 5A median | Phase 5B median | Phase 5A P95 | Phase 5B P95 | Phase 5B peak RSS |
+|---:|---:|---:|---:|---:|---:|
+| 100 | 2.17 ms | 2.28 ms | 2.41 ms | 2.93 ms | 8.62 MiB |
+| 1,000 | 22.13 ms | 22.02 ms | 28.38 ms | 27.26 ms | 9.33 MiB |
+| 10,000 | 221.00 ms | 224.59 ms | 258.08 ms | 254.85 ms | 14.27 MiB |
 
-At 10,000 contacts, isolated ranking median was 1.11 ms. Optional fuzzy
-token preparation reduced measured unified median to 185.09 ms, with
-higher snapshot preparation time (121.59 ms) and peak RSS (16.44 MiB).
-The dominant cost is candidate retrieval. Device measurements and
-prepared phonetic/cross-script key experiments remain pending.
+At 10,000 contacts, isolated ranking median is 1.14 ms versus 1.09 ms
+before the change. Standalone phonetic and cross-script stages take
+roughly 95 and 98 ms median respectively. The dominant cost remains
+candidate retrieval. Device measurements and prepared key experiments
+remain pending; this phase changes no matcher or index.
 
 ## Build and test
 
@@ -387,7 +403,7 @@ Run the following in zsh or Bash from the package root. These are the commands v
 )
 ```
 
-`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 5A passed both debug and release configurations (175 tests each, including all 153 Phase 4A tests).
+`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 5B passed both debug and release configurations (188 tests each, including all 175 Phase 5A tests).
 
 ## Limits and pending verification
 
@@ -398,5 +414,5 @@ Run the following in zsh or Bash from the package root. These are the commands v
 - Fuzzy search scans the snapshot and evaluates eligible whole tokens. It can miss plausible variants that exceed the edit budget and can include unrelated names within it. OSA recovers transpositions but still relies on lexical similarity. The ambiguity assessment preserves additional candidates for unified ranking. The best token per identifier represents each candidate; alternate token evidence is currently unavailable.
 - Phonetic keys cover a small Romanization-variation subset and can collide. Broader consonant or vowel mergers require separate evaluation; phonetic equivalence can coincide across distinct names.
 - Cross-script keys support a restricted Hindi orthographic subset and bounded spelling aliases. Real pronunciation, regional schwa omission, some nukta combinations, v/w and other conventional Romanizations require further research. Cross-script fuzzy and phonetic expansions remain future work.
-- Unified ranking is based on name evidence alone. It can rank direct partial matches or same-length approximate alternatives above an intended typing variant; the primary group can include unrelated contacts or omit intended contacts. Additional candidates preserve discovery.
+- Unified ranking is based on name evidence alone. It can rank direct partial matches or an extra-character interpretation above an intended typing or substitution variant; the primary group can include unrelated contacts or omit intended contacts. Additional candidates preserve discovery.
 - The package manifest declares a provisional iOS 18 target and a macOS 14 minimum. Verification so far covers macOS 26.2 on Apple silicon. XCTest and iOS build and test verification remain pending until full Xcode is available.

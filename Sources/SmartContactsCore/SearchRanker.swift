@@ -9,17 +9,38 @@ public enum SearchRanker {
         }
 
         let strongest = ordered.prefix { $0.signal == first.signal }
+        let evidence = first.result.evidence
+        let sameSpelling = Set(strongest.map(\.matchedSpelling)).count == 1
         let canPresent: Bool
         switch first.result.reason {
         case .exactFullName, .exactToken:
             canPresent = true
-        case .tokenPrefix:
-            canPresent = candidates.normalizedQuery.count >= 3
-        case .substring:
-            canPresent = candidates.normalizedQuery.count >= 4
-        case .transliterationFullName, .transliterationTokenWindow,
-             .phoneticAndOSA, .phonetic, .osaPreferred:
-            canPresent = Set(strongest.map(\.matchedSpelling)).count == 1
+        case .tokenPrefix, .substring:
+            let minimum = first.result.reason == .tokenPrefix ? 3 : 4
+            // A partial spelling may be intentional autocomplete or an
+            // accidental typing error. Keep both interpretations accessible.
+            let competingEdit = ordered.contains {
+                guard let osa = $0.result.evidence.osa else { return false }
+                return hasStructuredEdit(osa.match, query: candidates.normalizedQuery)
+            }
+            canPresent = candidates.normalizedQuery.count >= minimum && !competingEdit
+        case .transliterationFullName, .transliterationTokenWindow, .phoneticAndOSA:
+            canPresent = sameSpelling
+        case .phonetic:
+            let competingSpelling = ordered.contains {
+                guard let winner = evidence.phonetic, let other = $0.result.evidence.phonetic else { return false }
+                return winner.phoneticKey == other.phoneticKey && winner.matchedToken != other.matchedToken
+            }
+            canPresent = sameSpelling && !competingSpelling
+        case .osaPreferred:
+            // An edit-structure tie-break changes presentation order. It
+            // does not establish which equally close spelling was intended.
+            let competingSpelling = ordered.contains {
+                guard let winner = evidence.osa, let other = $0.result.evidence.osa else { return false }
+                return winner.match.osaEditDistance == other.match.osaEditDistance &&
+                    winner.match.matchedToken != other.match.matchedToken
+            }
+            canPresent = sameSpelling && !competingSpelling
         case .osaAdditional:
             canPresent = false
         }
@@ -34,13 +55,12 @@ public enum SearchRanker {
         let reason: SearchRankReason
         var partialCoverage = 0
         var adjustments = 0
-        var similarity = 0.0
         var distance = 0
-        var lengthDifference = 0
+        var editStructure = 1
         var additionalOSA = 0
 
-        var order: (Int, Int, Int, Int, Int, Double) {
-            (reason.rawValue, partialCoverage, adjustments, distance, lengthDifference, -similarity)
+        var order: (Int, Int, Int, Int, Int, Int) {
+            (reason.rawValue, partialCoverage, adjustments, distance, editStructure, additionalOSA)
         }
     }
 
@@ -52,7 +72,6 @@ public enum SearchRanker {
 
         func precedes(_ other: Self) -> Bool {
             if signal.order != other.signal.order { return signal.order < other.signal.order }
-            if signal.additionalOSA != other.signal.additionalOSA { return signal.additionalOSA < other.signal.additionalOSA }
             let lhs = (normalizedName, result.contact.id)
             let rhs = (other.normalizedName, other.result.contact.id)
             if lhs != rhs { return lhs < rhs }
@@ -87,7 +106,7 @@ public enum SearchRanker {
             spelling = phonetic.matchedToken
             if let osa = evidence.osa, osa.match.matchedToken == spelling {
                 contact = osa.match.contact
-                signal = approximateSignal(.phoneticAndOSA, osa: osa, queryLength: query.count)
+                signal = approximateSignal(.phoneticAndOSA, osa: osa, query: query)
             } else {
                 contact = phonetic.contact
                 signal = Signal(reason: .phonetic,
@@ -96,7 +115,7 @@ public enum SearchRanker {
         } else if let osa = evidence.osa {
             contact = osa.match.contact
             spelling = osa.match.matchedToken
-            signal = approximateSignal(osa.preference == .preferred ? .osaPreferred : .osaAdditional, osa: osa, queryLength: query.count)
+            signal = approximateSignal(osa.preference == .preferred ? .osaPreferred : .osaAdditional, osa: osa, query: query)
         } else {
             preconditionFailure("A unified candidate must contain matching evidence")
         }
@@ -106,12 +125,33 @@ public enum SearchRanker {
                       matchedSpelling: spelling)
     }
 
-    private static func approximateSignal(_ reason: SearchRankReason, osa: UnifiedOSAEvidence, queryLength: Int) -> Signal {
+    private static func approximateSignal(_ reason: SearchRankReason, osa: UnifiedOSAEvidence, query: String) -> Signal {
         Signal(reason: reason,
                partialCoverage: NameNormalizer.normalize(osa.match.contact.displayName) == osa.match.matchedToken ? 0 : 1,
-               similarity: osa.match.normalizedSimilarity,
                distance: osa.match.osaEditDistance,
-               lengthDifference: abs(osa.match.matchedToken.count - queryLength),
+               editStructure: hasStructuredEdit(osa.match, query: query) ? 0 : 1,
                additionalOSA: osa.preference == .additional ? 1 : 0)
+    }
+
+    /// Classifies existing distance-one evidence. Adjacent swaps and extra
+    /// trailing or repeated query characters are plausible typing errors.
+    /// Generic equal-distance edits remain tied before identity ordering.
+    private static func hasStructuredEdit(_ match: OSAMatch, query: String) -> Bool {
+        guard match.osaEditDistance == 1 else { return false }
+        let queryCharacters = Array(query)
+        let token = Array(match.matchedToken)
+        if queryCharacters.count == token.count {
+            let differences = queryCharacters.indices.filter { queryCharacters[$0] != token[$0] }
+            return differences.count == 2 && differences[1] == differences[0] + 1 &&
+                queryCharacters[differences[0]] == token[differences[1]] &&
+                queryCharacters[differences[1]] == token[differences[0]]
+        }
+        guard queryCharacters.count == token.count + 1 else { return false }
+        if queryCharacters.dropLast().elementsEqual(token) { return true }
+        return queryCharacters.indices.dropFirst().contains { index in
+            queryCharacters[index] == queryCharacters[index - 1] &&
+                queryCharacters[..<index].elementsEqual(token.prefix(index)) &&
+                queryCharacters[(index + 1)...].elementsEqual(token.dropFirst(index))
+        }
     }
 }
