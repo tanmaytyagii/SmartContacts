@@ -203,3 +203,98 @@ testing remain pending full Xcode.
 See [Phase2BResults.md](Phase2BResults.md) for the measured baseline,
 fixture review, all policy results, benchmarks, limitations and engineering
 recommendation. No production matching behavior has been changed.
+
+## Phase 2C production OSA evaluation and matched preparation benchmarks
+
+The Phase 2B comparisons above document the historical protocol and benchmark
+results at checkpoint `9337d93e0a712c4f8eee08c96842c3055ebf31f5`.
+The current evaluator calls the opt-in production OSA matcher and its separate
+ambiguity assessment. The six historical policy names still work. The new
+`preferredPlusAdditional` policy returns every OSA candidate with preferred
+candidates first. The previously scored held-out fixture is a reused
+regression dataset for Phase 2C.
+
+### Reproduction commands
+
+From the package root, build the evaluator in release mode and run the four
+approved comparisons. A = `current`, B = `optimalStringAlignment`,
+C = `conservativeAmbiguity`, D = `preferredPlusAdditional`.
+The JSON reports include ordered results and false-positive and false-negative
+IDs. The evaluator asserts that the B and D identifier sets match and that
+C forms the prefix of D. The independent full matrix OSA oracle also
+verifies the production distance across 14,641 short word pairs at budgets
+0–4 before scoring.
+
+```sh
+set -e
+run_dir="$PWD/.build/fuzzy-precision"
+out="$PWD/.build/phase2c"
+mkdir -p "$run_dir/module-cache" "$out/quality" "$out/benchmarks"
+
+env SWIFTPM_MODULECACHE_OVERRIDE="$run_dir/module-cache" /usr/bin/swift build -c release \
+  --package-path "$PWD/Evaluation/FuzzyPrecision" \
+  --scratch-path "$run_dir/build" \
+  --cache-path "$run_dir/cache" \
+  --config-path "$run_dir/config" \
+  --security-path "$run_dir/security"
+
+binary="$run_dir/build/release/FuzzyPrecision"
+for split in legacy development held-out; do
+  if [ "$split" = legacy ]; then
+    fixture=Evaluation/FuzzyPrecision/fixtures.json
+  else
+    fixture="Evaluation/FuzzyPrecision/Datasets/$split.json"
+  fi
+  "$binary" research "$fixture" "$out/quality/$split.json" \
+    current optimalStringAlignment conservativeAmbiguity preferredPlusAdditional
+done
+
+for size in 100 1000 10000; do
+  for preparation in plain prepared; do
+    for policy in current optimalStringAlignment conservativeAmbiguity preferredPlusAdditional; do
+      "$binary" benchmark Evaluation/FuzzyPrecision/Datasets/development.json "$size" "$policy" \
+        "$out/benchmarks/$size-$preparation-$policy.json" "$preparation"
+    done
+  done
+done
+```
+
+The same synthetic snapshot, fixed 12-query workload, two warm-up rounds and
+five measured rounds (60 measurements) apply to every combination. `plain`
+stores normalized names; `prepared` additionally stores Latin tokens and
+Character arrays using the shared index initializer. Run benchmarks sequentially
+to reduce cross-process contention. The report records snapshot preparation
+time separately, median and nearest-rank p95 search latency, candidate
+counts, process peak RSS and its increase since before snapshot construction.
+The two strategies isolate the preprocessing contribution from the comparison
+of the two matching algorithms. Peak RSS includes process and temporary
+allocation overhead.
+
+### Debug and release regression commands
+
+```sh
+(
+  set -eu
+  mkdir -p .build/module-cache
+  swiftpm_paths=(
+    --cache-path "$PWD/.build/swiftpm-cache"
+    --config-path "$PWD/.build/swiftpm-config"
+    --security-path "$PWD/.build/swiftpm-security"
+  )
+  clt_developer='/Library/Developer/CommandLineTools/Library/Developer'
+  for configuration in debug release; do
+    env SWIFTPM_MODULECACHE_OVERRIDE="$PWD/.build/module-cache" /usr/bin/swift build \
+      -c "$configuration" "${swiftpm_paths[@]}"
+    env SWIFTPM_MODULECACHE_OVERRIDE="$PWD/.build/module-cache" /usr/bin/swift test \
+      -c "$configuration" "${swiftpm_paths[@]}" --disable-xctest --enable-swift-testing \
+      -Xswiftc -F -Xswiftc "$clt_developer/Frameworks" \
+      -Xlinker -rpath -Xlinker "$clt_developer/Frameworks" \
+      -Xlinker -rpath -Xlinker "$clt_developer/usr/lib"
+  done
+)
+```
+
+See [Phase2CResults.md](Phase2CResults.md) and [Phase2CMetrics.json](Phase2CMetrics.json)
+for the measured comparison, deferred relevant identities, limitations, and
+test results. The default Levenshtein matcher behavior and all fixture labels
+remain unchanged. The new production API is opt-in.

@@ -1,0 +1,1584 @@
+{
+  "benchmarks": [
+    {
+      "averageCandidates": 0.6666666666666666,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.4829585,
+      "p95Milliseconds": 0.646292,
+      "peakRSSIncreaseMiB": 1.265625,
+      "peakRSSMiB": 8.03125,
+      "policy": "conservativeAmbiguity",
+      "preparationMilliseconds": 1.175333,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.5238545,
+      "p95Milliseconds": 0.692917,
+      "peakRSSIncreaseMiB": 1.21875,
+      "peakRSSMiB": 7.984375,
+      "policy": "current",
+      "preparationMilliseconds": 2.034334,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.4966045,
+      "p95Milliseconds": 0.630042,
+      "peakRSSIncreaseMiB": 1.265625,
+      "peakRSSMiB": 8.03125,
+      "policy": "optimalStringAlignment",
+      "preparationMilliseconds": 1.293125,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.510729,
+      "p95Milliseconds": 0.661792,
+      "peakRSSIncreaseMiB": 1.265625,
+      "peakRSSMiB": 8.03125,
+      "policy": "preferredPlusAdditional",
+      "preparationMilliseconds": 1.199333,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.6666666666666666,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.1486045,
+      "p95Milliseconds": 0.16875,
+      "peakRSSIncreaseMiB": 1.328125,
+      "peakRSSMiB": 8.09375,
+      "policy": "conservativeAmbiguity",
+      "preparationMilliseconds": 2.108292,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.12743749999999998,
+      "p95Milliseconds": 0.143209,
+      "peakRSSIncreaseMiB": 1.25,
+      "peakRSSMiB": 8.015625,
+      "policy": "current",
+      "preparationMilliseconds": 2.222667,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.14608349999999998,
+      "p95Milliseconds": 0.164583,
+      "peakRSSIncreaseMiB": 1.296875,
+      "peakRSSMiB": 8.0625,
+      "policy": "optimalStringAlignment",
+      "preparationMilliseconds": 2.051584,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 0.8333333333333334,
+      "contacts": 100,
+      "maximumCandidates": 3,
+      "measuredRounds": 5,
+      "medianMilliseconds": 0.148562,
+      "p95Milliseconds": 0.1725,
+      "peakRSSIncreaseMiB": 1.328125,
+      "peakRSSMiB": 8.09375,
+      "policy": "preferredPlusAdditional",
+      "preparationMilliseconds": 2.058041,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 8.25,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 5.2276875,
+      "p95Milliseconds": 6.380333,
+      "peakRSSIncreaseMiB": 1.75,
+      "peakRSSMiB": 8.5625,
+      "policy": "conservativeAmbiguity",
+      "preparationMilliseconds": 4.045709,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.416666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 4.931188000000001,
+      "p95Milliseconds": 6.052917,
+      "peakRSSIncreaseMiB": 1.59375,
+      "peakRSSMiB": 8.40625,
+      "policy": "current",
+      "preparationMilliseconds": 4.069959,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.416666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 5.2141665,
+      "p95Milliseconds": 6.420208,
+      "peakRSSIncreaseMiB": 1.65625,
+      "peakRSSMiB": 8.46875,
+      "policy": "optimalStringAlignment",
+      "preparationMilliseconds": 4.186625,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.416666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 5.048646,
+      "p95Milliseconds": 6.176833,
+      "peakRSSIncreaseMiB": 1.765625,
+      "peakRSSMiB": 8.578125,
+      "policy": "preferredPlusAdditional",
+      "preparationMilliseconds": 4.175167,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 8.25,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.4120835,
+      "p95Milliseconds": 1.638417,
+      "peakRSSIncreaseMiB": 2.125,
+      "peakRSSMiB": 8.9375,
+      "policy": "conservativeAmbiguity",
+      "preparationMilliseconds": 11.914958,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.416666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.2736665,
+      "p95Milliseconds": 1.42575,
+      "peakRSSIncreaseMiB": 1.984375,
+      "peakRSSMiB": 8.796875,
+      "policy": "current",
+      "preparationMilliseconds": 12.670917,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.416666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.454771,
+      "p95Milliseconds": 1.672041,
+      "peakRSSIncreaseMiB": 2.015625,
+      "peakRSSMiB": 8.828125,
+      "policy": "optimalStringAlignment",
+      "preparationMilliseconds": 12.446292,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 10.416666666666666,
+      "contacts": 1000,
+      "maximumCandidates": 30,
+      "measuredRounds": 5,
+      "medianMilliseconds": 1.3948545,
+      "p95Milliseconds": 1.614375,
+      "peakRSSIncreaseMiB": 2.125,
+      "peakRSSMiB": 8.9375,
+      "policy": "preferredPlusAdditional",
+      "preparationMilliseconds": 12.3755,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 93.58333333333333,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 53.9464585,
+      "p95Milliseconds": 62.196667,
+      "peakRSSIncreaseMiB": 5.125,
+      "peakRSSMiB": 12.046875,
+      "policy": "conservativeAmbiguity",
+      "preparationMilliseconds": 35.658334,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 117.75,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 51.3546665,
+      "p95Milliseconds": 59.756542,
+      "peakRSSIncreaseMiB": 4.953125,
+      "peakRSSMiB": 11.875,
+      "policy": "current",
+      "preparationMilliseconds": 36.539166,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 117.75,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 53.3489165,
+      "p95Milliseconds": 64.077125,
+      "peakRSSIncreaseMiB": 4.9375,
+      "peakRSSMiB": 11.859375,
+      "policy": "optimalStringAlignment",
+      "preparationMilliseconds": 35.630667,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 117.75,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 52.633813,
+      "p95Milliseconds": 61.249625,
+      "peakRSSIncreaseMiB": 5.1875,
+      "peakRSSMiB": 12.109375,
+      "policy": "preferredPlusAdditional",
+      "preparationMilliseconds": 36.319,
+      "preparationStrategy": "plain",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 93.58333333333333,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 14.417124999999999,
+      "p95Milliseconds": 17.022125,
+      "peakRSSIncreaseMiB": 8.5,
+      "peakRSSMiB": 15.421875,
+      "policy": "conservativeAmbiguity",
+      "preparationMilliseconds": 116.1405,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 117.75,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 13.1697085,
+      "p95Milliseconds": 14.899875,
+      "peakRSSIncreaseMiB": 8.296875,
+      "peakRSSMiB": 15.21875,
+      "policy": "current",
+      "preparationMilliseconds": 114.054875,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 117.75,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 14.247479,
+      "p95Milliseconds": 16.89525,
+      "peakRSSIncreaseMiB": 8.3125,
+      "peakRSSMiB": 15.234375,
+      "policy": "optimalStringAlignment",
+      "preparationMilliseconds": 117.976625,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    },
+    {
+      "averageCandidates": 117.75,
+      "contacts": 10000,
+      "maximumCandidates": 318,
+      "measuredRounds": 5,
+      "medianMilliseconds": 14.6070625,
+      "p95Milliseconds": 17.273375,
+      "peakRSSIncreaseMiB": 8.515625,
+      "peakRSSMiB": 15.4375,
+      "policy": "preferredPlusAdditional",
+      "preparationMilliseconds": 116.052334,
+      "preparationStrategy": "prepared",
+      "queries": [
+        "Dharmendra",
+        "Sacheen",
+        "Maneesh",
+        "Pranaq",
+        "Neha",
+        "Florizenne",
+        "Chaterjee",
+        "Chandrakanta",
+        "Prakaso",
+        "Gurprit",
+        "Aishwaryo",
+        "Prakash"
+      ],
+      "samples": 60,
+      "warmupRounds": 2
+    }
+  ],
+  "quality": {
+    "development": {
+      "contactCount": 307,
+      "deferredByAmbiguity": 8,
+      "deferredBySimilarity": 1,
+      "deferredRelevantContacts": [
+        {
+          "contactID": "development-c023",
+          "matchedToken": "pooja",
+          "osaEditDistance": 1,
+          "query": "Poooja",
+          "queryID": "development-q067",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c030",
+          "matchedToken": "gurpreet",
+          "osaEditDistance": 1,
+          "query": "Gurpeet",
+          "queryID": "development-q089",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c032",
+          "matchedToken": "anuradha",
+          "osaEditDistance": 1,
+          "query": "Anurada",
+          "queryID": "development-q093",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c034",
+          "matchedToken": "pranav",
+          "osaEditDistance": 1,
+          "query": "Pranaq",
+          "queryID": "development-q105",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c035",
+          "matchedToken": "pranay",
+          "osaEditDistance": 1,
+          "query": "Pranaq",
+          "queryID": "development-q105",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c036",
+          "matchedToken": "ajay",
+          "osaEditDistance": 1,
+          "query": "Ajaay",
+          "queryID": "development-q107",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c046",
+          "matchedToken": "mukherji",
+          "osaEditDistance": 2,
+          "query": "Mukherjeq",
+          "queryID": "development-q139",
+          "reason": "similarityFloor"
+        },
+        {
+          "contactID": "development-c053",
+          "matchedToken": "trivedi",
+          "osaEditDistance": 1,
+          "query": "Trivedy",
+          "queryID": "development-q158",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "development-c054",
+          "matchedToken": "trivedi",
+          "osaEditDistance": 1,
+          "query": "Trivedy",
+          "queryID": "development-q158",
+          "reason": "ambiguityGate"
+        }
+      ],
+      "eligible": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 130,
+          "averageCandidates": 1.1325301204819278,
+          "counts": {
+            "fn": 19,
+            "fp": 40,
+            "tn": 50755,
+            "tp": 148
+          },
+          "falsePositiveRate": 0.0007874790825868688,
+          "noMatchQueries": 36,
+          "noMatchRejectionRate": 0.4444444444444444,
+          "precision": 0.7872340425531915,
+          "precisionAt5": 0.17831325301204787,
+          "queries": 166,
+          "recall": 0.8862275449101796,
+          "recallAt5": 0.8961538461538462,
+          "top1Accuracy": 0.8923076923076924
+        },
+        "current": {
+          "answerableQueries": 130,
+          "averageCandidates": 1.355421686746988,
+          "counts": {
+            "fn": 23,
+            "fp": 81,
+            "tn": 50714,
+            "tp": 144
+          },
+          "falsePositiveRate": 0.0015946451422384092,
+          "noMatchQueries": 36,
+          "noMatchRejectionRate": 0.16666666666666666,
+          "precision": 0.64,
+          "precisionAt5": 0.1734939759036141,
+          "queries": 166,
+          "recall": 0.8622754491017964,
+          "recallAt5": 0.8615384615384616,
+          "top1Accuracy": 0.8307692307692308
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 130,
+          "averageCandidates": 1.4698795180722892,
+          "counts": {
+            "fn": 10,
+            "fp": 87,
+            "tn": 50708,
+            "tp": 157
+          },
+          "falsePositiveRate": 0.0017127670046264397,
+          "noMatchQueries": 36,
+          "noMatchRejectionRate": 0.16666666666666666,
+          "precision": 0.6434426229508197,
+          "precisionAt5": 0.18915662650602372,
+          "queries": 166,
+          "recall": 0.9401197604790419,
+          "recallAt5": 0.9461538461538461,
+          "top1Accuracy": 0.9153846153846154
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 130,
+          "averageCandidates": 1.4698795180722892,
+          "counts": {
+            "fn": 10,
+            "fp": 87,
+            "tn": 50708,
+            "tp": 157
+          },
+          "falsePositiveRate": 0.0017127670046264397,
+          "noMatchQueries": 36,
+          "noMatchRejectionRate": 0.16666666666666666,
+          "precision": 0.6434426229508197,
+          "precisionAt5": 0.18915662650602372,
+          "queries": 166,
+          "recall": 0.9401197604790419,
+          "recallAt5": 0.9461538461538461,
+          "top1Accuracy": 0.9153846153846154
+        }
+      },
+      "gated": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 3991,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 13,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 13
+        },
+        "current": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 3991,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 13,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 13
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 3991,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 13,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 13
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 3991,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 13,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 13
+        }
+      },
+      "queryCount": 181,
+      "reorderedQueries": [],
+      "unsupportedScript": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 614,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "current": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 614,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 614,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 614,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        }
+      }
+    },
+    "held-out": {
+      "contactCount": 311,
+      "deferredByAmbiguity": 3,
+      "deferredBySimilarity": 2,
+      "deferredRelevantContacts": [
+        {
+          "contactID": "held-out-c006",
+          "matchedToken": "abhinav",
+          "osaEditDistance": 2,
+          "query": "Abhinabh",
+          "queryID": "held-out-q016",
+          "reason": "similarityFloor"
+        },
+        {
+          "contactID": "held-out-c025",
+          "matchedToken": "meenakshi",
+          "osaEditDistance": 2,
+          "query": "Minakshi",
+          "queryID": "held-out-q075",
+          "reason": "similarityFloor"
+        },
+        {
+          "contactID": "held-out-c030",
+          "matchedToken": "rishika",
+          "osaEditDistance": 1,
+          "query": "Rishica",
+          "queryID": "held-out-q089",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "held-out-c043",
+          "matchedToken": "asha",
+          "osaEditDistance": 1,
+          "query": "Ashha",
+          "queryID": "held-out-q128",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "held-out-c051",
+          "matchedToken": "chakraborty",
+          "osaEditDistance": 2,
+          "query": "Chakrabarti",
+          "queryID": "held-out-q153",
+          "reason": "ambiguityGate"
+        }
+      ],
+      "eligible": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 139,
+          "averageCandidates": 1.1638418079096045,
+          "counts": {
+            "fn": 11,
+            "fp": 48,
+            "tn": 54830,
+            "tp": 158
+          },
+          "falsePositiveRate": 0.0008746674441488392,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.3157894736842105,
+          "precision": 0.7669902912621359,
+          "precisionAt5": 0.17853107344632732,
+          "queries": 177,
+          "recall": 0.9349112426035503,
+          "recallAt5": 0.9280575539568345,
+          "top1Accuracy": 0.935251798561151
+        },
+        "current": {
+          "answerableQueries": 139,
+          "averageCandidates": 1.265536723163842,
+          "counts": {
+            "fn": 23,
+            "fp": 78,
+            "tn": 54800,
+            "tp": 146
+          },
+          "falsePositiveRate": 0.0014213345967418638,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.21052631578947367,
+          "precision": 0.6517857142857143,
+          "precisionAt5": 0.16497175141242906,
+          "queries": 177,
+          "recall": 0.863905325443787,
+          "recallAt5": 0.8561151079136691,
+          "top1Accuracy": 0.8489208633093526
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 139,
+          "averageCandidates": 1.3898305084745763,
+          "counts": {
+            "fn": 6,
+            "fp": 83,
+            "tn": 54795,
+            "tp": 163
+          },
+          "falsePositiveRate": 0.0015124457888407012,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.21052631578947367,
+          "precision": 0.6626016260162602,
+          "precisionAt5": 0.18418079096045162,
+          "queries": 177,
+          "recall": 0.9644970414201184,
+          "recallAt5": 0.9640287769784173,
+          "top1Accuracy": 0.9568345323741008
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 139,
+          "averageCandidates": 1.3898305084745763,
+          "counts": {
+            "fn": 6,
+            "fp": 83,
+            "tn": 54795,
+            "tp": 163
+          },
+          "falsePositiveRate": 0.0015124457888407012,
+          "noMatchQueries": 38,
+          "noMatchRejectionRate": 0.21052631578947367,
+          "precision": 0.6626016260162602,
+          "precisionAt5": 0.18418079096045162,
+          "queries": 177,
+          "recall": 0.9644970414201184,
+          "recallAt5": 0.9640287769784173,
+          "top1Accuracy": 0.9568345323741008
+        }
+      },
+      "gated": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 4665,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 15,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 15
+        },
+        "current": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 4665,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 15,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 15
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 4665,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 15,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 15
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 4665,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 15,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 15
+        }
+      },
+      "queryCount": 194,
+      "reorderedQueries": [],
+      "unsupportedScript": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 622,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "current": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 622,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 622,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 622,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 2,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 2
+        }
+      }
+    },
+    "legacy": {
+      "contactCount": 74,
+      "deferredByAmbiguity": 16,
+      "deferredBySimilarity": 0,
+      "deferredRelevantContacts": [
+        {
+          "contactID": "rahil-a",
+          "matchedToken": "rahil",
+          "osaEditDistance": 1,
+          "query": "Rahul",
+          "queryID": "q01",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "rahil-b",
+          "matchedToken": "rahil",
+          "osaEditDistance": 1,
+          "query": "Rahul",
+          "queryID": "q01",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "rahul",
+          "matchedToken": "rahul",
+          "osaEditDistance": 1,
+          "query": "Rahol",
+          "queryID": "q02",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "rahil-a",
+          "matchedToken": "rahil",
+          "osaEditDistance": 1,
+          "query": "Rahel",
+          "queryID": "q04",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "rahil-b",
+          "matchedToken": "rahil",
+          "osaEditDistance": 1,
+          "query": "Rahel",
+          "queryID": "q04",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "sonya",
+          "matchedToken": "sonya",
+          "osaEditDistance": 1,
+          "query": "Sonia",
+          "queryID": "q05",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "aditya",
+          "matchedToken": "aditya",
+          "osaEditDistance": 1,
+          "query": "Adityax",
+          "queryID": "q16",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "vivek",
+          "matchedToken": "vivek",
+          "osaEditDistance": 1,
+          "query": "Vivekk",
+          "queryID": "q17",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "rajesh",
+          "matchedToken": "rajesh",
+          "osaEditDistance": 1,
+          "query": "Rajesah",
+          "queryID": "q21",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "rajeev",
+          "matchedToken": "rajeev",
+          "osaEditDistance": 1,
+          "query": "Rajeiv",
+          "queryID": "q23",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "shreya",
+          "matchedToken": "shreya",
+          "osaEditDistance": 1,
+          "query": "Shreyaa",
+          "queryID": "q26",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "kavita",
+          "matchedToken": "kavita",
+          "osaEditDistance": 1,
+          "query": "Kavitta",
+          "queryID": "q30",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "anshul",
+          "matchedToken": "anshul",
+          "osaEditDistance": 1,
+          "query": "Anshull",
+          "queryID": "q37",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "saxena",
+          "matchedToken": "saxena",
+          "osaEditDistance": 1,
+          "query": "Saxna",
+          "queryID": "q42",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "bhatt",
+          "matchedToken": "bhatt",
+          "osaEditDistance": 1,
+          "query": "Bhatta",
+          "queryID": "q45",
+          "reason": "ambiguityGate"
+        },
+        {
+          "contactID": "bhatt",
+          "matchedToken": "bhatt",
+          "osaEditDistance": 1,
+          "query": "Bhatx",
+          "queryID": "q46",
+          "reason": "ambiguityGate"
+        }
+      ],
+      "eligible": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 48,
+          "averageCandidates": 0.8125,
+          "counts": {
+            "fn": 18,
+            "fp": 18,
+            "tn": 4666,
+            "tp": 34
+          },
+          "falsePositiveRate": 0.003842869342442357,
+          "noMatchQueries": 16,
+          "noMatchRejectionRate": 0.6875,
+          "precision": 0.6538461538461539,
+          "precisionAt5": 0.10625000000000005,
+          "queries": 64,
+          "recall": 0.6538461538461539,
+          "recallAt5": 0.6666666666666666,
+          "top1Accuracy": 0.625
+        },
+        "current": {
+          "answerableQueries": 48,
+          "averageCandidates": 1.546875,
+          "counts": {
+            "fn": 4,
+            "fp": 51,
+            "tn": 4633,
+            "tp": 48
+          },
+          "falsePositiveRate": 0.010888129803586678,
+          "noMatchQueries": 16,
+          "noMatchRejectionRate": 0.375,
+          "precision": 0.48484848484848486,
+          "precisionAt5": 0.15,
+          "queries": 64,
+          "recall": 0.9230769230769231,
+          "recallAt5": 0.9166666666666666,
+          "top1Accuracy": 0.75
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 48,
+          "averageCandidates": 1.609375,
+          "counts": {
+            "fn": 2,
+            "fp": 53,
+            "tn": 4631,
+            "tp": 50
+          },
+          "falsePositiveRate": 0.011315115286080273,
+          "noMatchQueries": 16,
+          "noMatchRejectionRate": 0.375,
+          "precision": 0.4854368932038835,
+          "precisionAt5": 0.15624999999999997,
+          "queries": 64,
+          "recall": 0.9615384615384616,
+          "recallAt5": 0.9583333333333334,
+          "top1Accuracy": 0.7916666666666666
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 48,
+          "averageCandidates": 1.609375,
+          "counts": {
+            "fn": 2,
+            "fp": 53,
+            "tn": 4631,
+            "tp": 50
+          },
+          "falsePositiveRate": 0.011315115286080273,
+          "noMatchQueries": 16,
+          "noMatchRejectionRate": 0.375,
+          "precision": 0.4854368932038835,
+          "precisionAt5": 0.15624999999999997,
+          "queries": 64,
+          "recall": 0.9615384615384616,
+          "recallAt5": 0.9583333333333334,
+          "top1Accuracy": 0.7916666666666666
+        }
+      },
+      "gated": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 370,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 5,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 5
+        },
+        "current": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 370,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 5,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 5
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 370,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 5,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 5
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 370,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 5,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 5
+        }
+      },
+      "queryCount": 72,
+      "reorderedQueries": [
+        "q50"
+      ],
+      "unsupportedScript": {
+        "conservativeAmbiguity": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 222,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 3,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 3
+        },
+        "current": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 222,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 3,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 3
+        },
+        "optimalStringAlignment": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 222,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 3,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 3
+        },
+        "preferredPlusAdditional": {
+          "answerableQueries": 0,
+          "averageCandidates": 0,
+          "counts": {
+            "fn": 0,
+            "fp": 0,
+            "tn": 222,
+            "tp": 0
+          },
+          "falsePositiveRate": 0,
+          "noMatchQueries": 3,
+          "noMatchRejectionRate": 1,
+          "precisionAt5": 0,
+          "queries": 3
+        }
+      }
+    }
+  },
+  "researchCheckpoint": "9337d93e0a712c4f8eee08c96842c3055ebf31f5",
+  "verification": {
+    "baselineTests": 96,
+    "debugTestsPassed": 116,
+    "failed": 0,
+    "releaseTestsPassed": 116
+  }
+}

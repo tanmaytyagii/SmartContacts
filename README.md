@@ -4,7 +4,7 @@ SmartContactsCore is a local Swift library for deriving contact search keys and 
 
 ## Architecture and API
 
-The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, and `FuzzyMatch`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
+The `SmartContactsCore` library target provides `ContactRecord`, `SearchResult`, `NameNormalizer`, `ExactPartialMatcher`, `ContactSearchIndex`, `FuzzyMatcher`, `FuzzyMatch`, `OptimalStringAlignment`, `OSAMatcher`, `OSAMatch`, `OSACandidateSet`, and `OSAAmbiguityAssessment`. The `SmartContactsCoreTests` target exercises the public API with synthetic inputs.
 
 A `ContactRecord` holds an original display name and a caller-supplied stable string identifier. Distinct identifiers can share a display name. A `SearchResult` contains the original record and its strongest `MatchType`.
 
@@ -24,7 +24,7 @@ let searchKey = NameNormalizer.normalize(originalName) // "jose राम"
 
 ## Matching and ranking
 
-Both search APIs use `NameNormalizer` for queries and display names. An empty normalized query returns an empty result list. The first applicable match determines a record’s rank.
+The exact/partial search APIs use `NameNormalizer` for queries and display names. An empty normalized query returns an empty result list. The first applicable match determines a record’s rank.
 
 1. **Exact normalized full name** when the query equals the entire normalized name.
 2. **Exact token** when the query equals one space-delimited token.
@@ -100,6 +100,78 @@ Levenshtein distance counts insertions, deletions, and substitutions over Swift 
 
 The existing exact/partial classifier excludes identifiers already covered by full-name, token, prefix, or substring matches. Any covering record suppresses fuzzy results for the same identifier. The fuzzy matcher picks the lowest-distance token per identifier and orders results by distance, normalized name, and identifier. Tied tokens use lexical order, then original display-name UTF-8 bytes resolve a remaining tie for repeated identifiers.
 
+## Opt-in Optimal String Alignment matching
+
+The default `FuzzyMatcher.search(_:in:)` API continues to return Levenshtein
+distances using the same thresholds and ordering. Call `OSAMatcher.search(_:in:)`
+explicitly to use Optimal String Alignment (OSA).
+
+```swift
+let index = ContactSearchIndex(contacts: [
+    ContactRecord(id: "c-01", displayName: "Rajiv"),
+    ContactRecord(id: "c-02", displayName: "Dharmender"),
+    ContactRecord(id: "c-03", displayName: "Rahil"),
+    ContactRecord(id: "c-04", displayName: "Rakul")
+], prepareFuzzyTokens: true)
+
+let transposed = OSAMatcher.search("Raijv", in: index)
+// Rajiv is available in transposed.candidates with osaEditDistance == 1.
+
+let candidates = OSAMatcher.search("Rahul", in: index)
+let assessment = OSAAmbiguityAssessment.assess(candidates)
+// Both nearby short names remain available as additional candidates.
+// assessment.preferred is empty; assessment.combined contains both IDs.
+
+let distance = OptimalStringAlignment.distance("shamra", "sharma", maximumDistance: 1)
+// Optional(1)
+```
+
+The reusable distance algorithm accepts raw Swift strings and compares
+extended grapheme clusters using `Character`. It returns a distance only
+within the specified nonnegative budget. In addition to insertions,
+deletions and substitutions, an adjacent transposition costs one.
+OSA is the restricted form of Damerau-Levenshtein distance, with each
+substring edited at most once in an alignment. For example, the OSA
+distance from `ca` to `abc` is three.
+
+The algorithm rejects impossible length differences, evaluates only the
+diagonal band within the budget, and keeps three rolling rows of length
+one more than the shorter operand. A transposition may advance two rows;
+early rejection occurs after two consecutive rows exceed the budget.
+For longer length L, shorter length S and budget k, the calculation uses
+O(L × min(S, 2k+1)) active cell evaluations and O(S) row storage,
+in addition to the character arrays.
+
+Both fuzzy matchers share normalization, Latin single-token eligibility,
+the original character-length budgets, exact/partial identifier exclusion,
+best-token selection and deterministic ordering. `OSACandidateSet` retains
+the normalized query length and every eligible deduplicated `OSAMatch`.
+An OSA match has `osaEditDistance` and a mathematical
+`normalizedSimilarity` of 1 minus distance divided by the greater
+normalized token/query length. This score describes text similarity.
+
+The independent `OSAAmbiguityAssessment.assess(_:)` implements the frozen
+Phase 2B preferred classification. It filters preference at similarity
+0.80, orders by relative edit distance with raw OSA order breaking ties,
+and abstains from preference for 5–7-character queries with multiple
+distinct eligible winning tokens or multiple distinct two-edit-only tokens.
+Records sharing a token can all be preferred. Every remaining candidate
+is in `additional`, retaining raw OSA order. The `combined` view places
+preferred candidates first and includes every eligible identifier once.
+This preserves candidate evidence for a future unified ranker.
+
+The original `ContactSearchIndex(contacts:)` initializer retains
+normalized names. The new explicit `prepareFuzzyTokens: true` option
+also stores eligible token strings and Character arrays for **both**
+fuzzy algorithms. It preserves result membership and ordering, trades
+additional preparation and memory for lower repeated search cost, and
+is available independently from OSA. Exact/partial matching uses the same
+normalized name representation in either preparation mode.
+
+See [Phase 2C evaluation results](Evaluation/FuzzyPrecision/Phase2CResults.md)
+for quality comparisons, matched-preprocessing benchmarks, and pending
+engineering decisions.
+
 ## Build and test
 
 Run the following in zsh or Bash from the package root. These are the commands verified on Apple silicon with macOS 26.2 and Swift 6.3.3 from Apple’s Command Line Tools. The shell variables and search paths apply only to these commands, and caches stay under `.build`.
@@ -125,7 +197,7 @@ Run the following in zsh or Bash from the package root. These are the commands v
 )
 ```
 
-`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library.
+`--disable-xctest` selects Swift Testing on this Command Line Tools installation, which lacks XCTest. The test suite contains Swift Testing cases. The deployed library target uses Foundation and the Swift standard library. Repeat the build and test commands with `-c release` to verify optimized execution. Phase 2C passed both debug and release configurations.
 
 ## Limits and pending verification
 
@@ -133,5 +205,5 @@ Run the following in zsh or Bash from the package root. These are the commands v
 - Case conversion and accent folding preserve letter identities such as `ß`, `æ`, `ø`, and `ł`. Punctuation-based token boundaries are the same for every language.
 - Multiword queries match contiguous text in name order. Browsing an unfiltered collection is a separate responsibility.
 - Snapshot refresh rebuilds the whole collection. The candidate scan is linear in the number of records, and broad queries can spend additional time sorting matches.
-- Fuzzy search scans the snapshot and evaluates eligible whole tokens. It can miss plausible variants that exceed the edit budget and can include unrelated names within it. Its results stay separate from exact and partial results.
+- Fuzzy search scans the snapshot and evaluates eligible whole tokens. It can miss plausible variants that exceed the edit budget and can include unrelated names within it. OSA recovers transpositions but still relies on lexical similarity. The ambiguity assessment preserves additional candidates for future ranking. The best token per identifier represents each candidate; alternate token evidence is currently unavailable.
 - The package manifest declares a provisional iOS 18 target and a macOS 14 minimum. Verification so far covers macOS 26.2 on Apple silicon. XCTest and iOS build and test verification remain pending until full Xcode is available.

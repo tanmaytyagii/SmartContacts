@@ -1,4 +1,4 @@
-/// A fuzzy match for one normalized name token.
+/// A Levenshtein fuzzy match for one normalized name token.
 public struct FuzzyMatch: Equatable, Sendable {
     public let contact: ContactRecord
     public let matchedToken: String

@@ -3,37 +3,11 @@ import Foundation
 import SmartContactsCore
 
 enum ResearchPolicy: String, CaseIterable, Codable {
-    case current, capAtOne, uniqueDistanceTwoToken, normalizedSimilarity, optimalStringAlignment, conservativeAmbiguity
+    case current, capAtOne, uniqueDistanceTwoToken, normalizedSimilarity, optimalStringAlignment, conservativeAmbiguity, preferredPlusAdditional
 
     var needsOSA: Bool {
-        self == .optimalStringAlignment || self == .conservativeAmbiguity
+        self == .optimalStringAlignment || self == .conservativeAmbiguity || self == .preferredPlusAdditional
     }
-}
-
-private func isLatinToken(_ text: some StringProtocol) -> Bool {
-    text.range(of: #"\A(?:[\p{L}&&\p{sc=Latin}][\p{M}&&\p{scx=Latin}]*)+\z"#,
-               options: .regularExpression) != nil
-}
-
-// Optimal String Alignment (restricted Damerau-Levenshtein). Three rows
-// permit an adjacent transposition while keeping memory linear in token length.
-func osaDistance(_ left: [Character], _ right: [Character]) -> Int {
-    var beforePrevious = Array(repeating: 0, count: right.count + 1)
-    var previous = Array(0...right.count)
-    var current = previous
-    for (i, character) in left.enumerated() {
-        current[0] = i + 1
-        for (j, other) in right.enumerated() {
-            var value = min(previous[j + 1] + 1, current[j] + 1, previous[j] + (character == other ? 0 : 1))
-            if i > 0, j > 0, character == right[j - 1], left[i - 1] == other {
-                value = min(value, beforePrevious[j - 1] + 1)
-            }
-            current[j + 1] = value
-        }
-        swap(&beforePrevious, &previous)
-        swap(&previous, &current)
-    }
-    return previous[right.count]
 }
 
 // Independent full-matrix OSA oracle for evaluation-only self-checks.
@@ -63,81 +37,62 @@ private func validateOSA() {
     }
     for lhs in words {
         for rhs in words {
-            precondition(osaDistance(lhs, rhs) == reference(lhs, rhs), "OSA reference mismatch")
+            let expected = reference(lhs, rhs)
+            for budget in 0...4 {
+                precondition(OptimalStringAlignment.distance(String(lhs), String(rhs), maximumDistance: budget)
+                             == (expected <= budget ? expected : nil), "OSA reference mismatch")
+            }
         }
     }
-    precondition(osaDistance(Array("shamra"), Array("sharma")) == 1)
-    precondition(osaDistance(Array("ca"), Array("abc")) == 3) // OSA is restricted.
-}
-
-private struct PreparedEntry {
-    let contact: ContactRecord
-    let normalizedName: String
-    let tokens: [(text: String, characters: [Character])]
-
-    init(_ contact: ContactRecord) {
-        self.contact = contact
-        normalizedName = NameNormalizer.normalize(contact.displayName)
-        tokens = normalizedName.split(separator: " ").filter { isLatinToken($0) }.map {
-            (String($0), Array($0))
-        }
-    }
+    precondition(OptimalStringAlignment.distance("shamra", "sharma", maximumDistance: 1) == 1)
+    precondition(OptimalStringAlignment.distance("ca", "abc", maximumDistance: 3) == 3) // OSA is restricted.
 }
 
 struct ResearchSnapshot {
     let index: ContactSearchIndex
-    private let entries: [PreparedEntry]
 
-    init(contacts: [ContactRecord], prepareOSA: Bool) {
-        index = ContactSearchIndex(contacts: contacts)
-        entries = prepareOSA ? contacts.map(PreparedEntry.init) : []
+    init(contacts: [ContactRecord], prepareFuzzyTokens: Bool) {
+        index = ContactSearchIndex(contacts: contacts, prepareFuzzyTokens: prepareFuzzyTokens)
+    }
+
+    private func osaResults(_ result: OSACandidateSet, policy: ResearchPolicy) -> [Hit] {
+        let candidates: [OSAMatch]
+        switch policy {
+        case .optimalStringAlignment:
+            candidates = result.candidates
+        case .conservativeAmbiguity:
+            candidates = OSAAmbiguityAssessment.assess(result).preferred
+        case .preferredPlusAdditional:
+            candidates = OSAAmbiguityAssessment.assess(result).combined
+        default:
+            preconditionFailure("Levenshtein policy passed to OSA result conversion")
+        }
+        return candidates.map {
+            Hit(id: $0.contact.id, displayName: $0.contact.displayName,
+                token: $0.matchedToken, distance: $0.osaEditDistance)
+        }
     }
 
     func search(_ query: String, policy: ResearchPolicy) -> [Hit] {
         if policy.needsOSA {
-            return apply(policy, query: query, hits: osaHits(query))
+            return osaResults(OSAMatcher.search(query, in: index), policy: policy)
         }
-        return apply(policy, query: query, hits: FuzzyMatcher.search(query, in: index).map(Hit.init))
+        return applyLevenshtein(policy, query: query, hits: FuzzyMatcher.search(query, in: index).map(Hit.init))
     }
 
     func allResults(_ query: String, policies: [ResearchPolicy]) -> [ResearchPolicy: [Hit]] {
         let levenshtein = policies.contains { !$0.needsOSA }
             ? FuzzyMatcher.search(query, in: index).map(Hit.init) : []
-        let osa = policies.contains(where: \.needsOSA) ? osaHits(query) : []
-        return Dictionary(uniqueKeysWithValues: policies.map {
-            ($0, apply($0, query: query, hits: $0.needsOSA ? osa : levenshtein))
+        let osa = policies.contains(where: \.needsOSA) ? OSAMatcher.search(query, in: index) : nil
+        return Dictionary(uniqueKeysWithValues: policies.map { policy in
+            if policy.needsOSA, let osa {
+                return (policy, osaResults(osa, policy: policy))
+            }
+            return (policy, applyLevenshtein(policy, query: query, hits: levenshtein))
         })
     }
 
-    private func osaHits(_ query: String) -> [Hit] {
-        let normalized = NameNormalizer.normalize(query)
-        let characters = Array(normalized)
-        guard characters.count >= 5, isLatinToken(normalized) else { return [] }
-        let budget = characters.count < 8 ? 1 : 2
-        let covered = Set(index.search(query).map(\.contact.id))
-        var best: [String: (hit: Hit, name: String)] = [:]
-
-        func precedes(_ left: (hit: Hit, name: String), _ right: (hit: Hit, name: String)) -> Bool {
-            let lhs = (left.hit.distance, left.name, left.hit.id, left.hit.token)
-            let rhs = (right.hit.distance, right.name, right.hit.id, right.hit.token)
-            if lhs != rhs { return lhs < rhs }
-            return left.hit.displayName.utf8.lexicographicallyPrecedes(right.hit.displayName.utf8)
-        }
-
-        for entry in entries where !covered.contains(entry.contact.id) {
-            for token in entry.tokens where abs(token.characters.count - characters.count) <= budget {
-                let distance = osaDistance(characters, token.characters)
-                guard distance > 0, distance <= budget else { continue }
-                let hit = Hit(id: entry.contact.id, displayName: entry.contact.displayName, token: token.text, distance: distance)
-                let candidate = (hit: hit, name: entry.normalizedName)
-                if let previous = best[hit.id], !precedes(candidate, previous) { continue }
-                best[hit.id] = candidate
-            }
-        }
-        return best.values.sorted(by: precedes).map(\.hit)
-    }
-
-    private func apply(_ policy: ResearchPolicy, query: String, hits: [Hit]) -> [Hit] {
+    private func applyLevenshtein(_ policy: ResearchPolicy, query: String, hits: [Hit]) -> [Hit] {
         switch policy {
         case .current:
             return hits
@@ -145,29 +100,18 @@ struct ResearchSnapshot {
             return Policy.capAtOne.apply(to: hits)
         case .uniqueDistanceTwoToken:
             return Policy.uniqueDistanceTwoToken.apply(to: hits)
-        case .optimalStringAlignment:
-            return hits
-        case .normalizedSimilarity, .conservativeAmbiguity:
+        case .normalizedSimilarity:
             let length = NameNormalizer.normalize(query).count
-            // Similarity = 1 - distance / max(queryLength, tokenLength).
-            // Exact integer comparison avoids floating-point boundary rounding.
             let eligible = hits.filter { 5 * $0.distance <= max(length, $0.token.count) }
-            // Stable ordering for exact similarity ties preserves matcher ranking.
-            let ranked = eligible.enumerated().sorted {
+            return eligible.enumerated().sorted {
                 let a = $0.element
                 let b = $1.element
                 let lhs = a.distance * max(length, b.token.count)
                 let rhs = b.distance * max(length, a.token.count)
                 return lhs == rhs ? $0.offset < $1.offset : lhs < rhs
             }.map(\.element)
-            if policy == .conservativeAmbiguity {
-                // Abstain on short ambiguous spellings or a two-edit-only
-                // cluster; retain distinct IDs sharing the same matched token.
-                let distinctTokens = Set(ranked.map(\.token)).count
-                if length <= 7, distinctTokens > 1 { return [] }
-                if ranked.allSatisfy({ $0.distance == 2 }), distinctTokens > 1 { return [] }
-            }
-            return ranked
+        case .optimalStringAlignment, .conservativeAmbiguity, .preferredPlusAdditional:
+            preconditionFailure("OSA policy passed to Levenshtein result conversion")
         }
     }
 }
@@ -259,7 +203,7 @@ func runResearch(arguments: [String]) throws {
         fatalError("Usage: FuzzyPrecision research <fixture> <report> [policy ...]")
     }
     let fixture = try loadFixture(arguments[0])
-    let policies = arguments.count == 2 ? ResearchPolicy.allCases : arguments.dropFirst(2).map {
+    let policies = arguments.count == 2 ? ResearchPolicy.allCases.filter { $0 != .preferredPlusAdditional } : arguments.dropFirst(2).map {
         guard let policy = ResearchPolicy(rawValue: $0) else { fatalError("Unknown policy: \($0)") }
         return policy
     }
@@ -268,8 +212,10 @@ func runResearch(arguments: [String]) throws {
     let allIDs = Set(contacts.map(\.id))
     precondition(allIDs.count == contacts.count)
     precondition(Set(fixture.queries.map(\.id)).count == fixture.queries.count)
-    if policies.contains(where: \.needsOSA) { validateOSA() }
-    let snapshot = ResearchSnapshot(contacts: contacts, prepareOSA: policies.contains(where: \.needsOSA))
+    if policies.contains(where: \.needsOSA) {
+        validateOSA()
+    }
+    let snapshot = ResearchSnapshot(contacts: contacts, prepareFuzzyTokens: policies.contains(where: \.needsOSA))
     let rows = fixture.queries.map { query in
         let expected = Set(query.expectedIDs)
         let negatives = Set(query.hardNegativeIDs)
@@ -280,6 +226,12 @@ func runResearch(arguments: [String]) throws {
         let normalized = NameNormalizer.normalize(query.query)
         let exactPartial = Set(snapshot.index.search(query.query).map(\.contact.id))
         let results = snapshot.allResults(query.query, policies: policies)
+        if let osa = results[.optimalStringAlignment], let preferred = results[.conservativeAmbiguity],
+           let combined = results[.preferredPlusAdditional] {
+            precondition(Set(osa.map(\.id)) == Set(combined.map(\.id)), "Combined candidate identities differ from raw OSA")
+            precondition(Array(combined.prefix(preferred.count)).map(\.id) == preferred.map(\.id),
+                         "Preferred candidates must be first in the combined results")
+        }
         var hits: [String: [Hit]] = [:]
         var falsePositives: [String: [String]] = [:]
         var falseNegatives: [String: [String]] = [:]
@@ -316,6 +268,7 @@ func runResearch(arguments: [String]) throws {
 
 private struct BenchmarkReport: Encodable {
     let policy: ResearchPolicy
+    let preparationStrategy: String
     let contacts: Int
     let queries: [String]
     let warmupRounds: Int
@@ -342,10 +295,12 @@ private func milliseconds(_ duration: Duration) -> Double {
 }
 
 func runBenchmark(arguments: [String]) throws {
-    guard arguments.count == 4, let size = Int(arguments[1]), size > 0,
+    guard (4...5).contains(arguments.count), let size = Int(arguments[1]), size > 0,
           let policy = ResearchPolicy(rawValue: arguments[2]) else {
-        fatalError("Usage: FuzzyPrecision benchmark <development-fixture> <count> <policy> <report>")
+        fatalError("Usage: FuzzyPrecision benchmark <development-fixture> <count> <policy> <report> [plain|prepared]")
     }
+    let preparationStrategy = arguments.count == 5 ? arguments[4] : (policy.needsOSA ? "prepared" : "plain")
+    precondition(["plain", "prepared"].contains(preparationStrategy))
     let fixture = try loadFixture(arguments[0])
     let names = fixture.contacts.map { $0.displayName.split(separator: " ") }
     let first = Array(Set(names.compactMap { $0.first.map(String.init) })).sorted()
@@ -367,7 +322,7 @@ func runBenchmark(arguments: [String]) throws {
     let clock = ContinuousClock()
     let before = peakRSS()
     let start = clock.now
-    let snapshot = ResearchSnapshot(contacts: contacts, prepareOSA: policy.needsOSA)
+    let snapshot = ResearchSnapshot(contacts: contacts, prepareFuzzyTokens: preparationStrategy == "prepared")
     let preparation = milliseconds(start.duration(to: clock.now))
     let warmups = 2
     let repetitions = 5
@@ -389,11 +344,11 @@ func runBenchmark(arguments: [String]) throws {
     let median = (times[middle - 1] + times[middle]) / 2
     let p95 = times[Int(ceil(0.95 * Double(times.count))) - 1]
     let peak = peakRSS()
-    let report = BenchmarkReport(policy: policy, contacts: size, queries: queries, warmupRounds: warmups,
+    let report = BenchmarkReport(policy: policy, preparationStrategy: preparationStrategy, contacts: size, queries: queries, warmupRounds: warmups,
                                  measuredRounds: repetitions, samples: times.count, medianMilliseconds: median,
                                  p95Milliseconds: p95, averageCandidates: Double(counts.reduce(0, +)) / Double(counts.count),
                                  maximumCandidates: counts.max()!, preparationMilliseconds: preparation,
                                  peakRSSMiB: peak, peakRSSIncreaseMiB: max(0, peak - before))
     try writeJSON(report, to: arguments[3])
-    print("\(policy.rawValue) / \(size): median \(median) ms, p95 \(p95) ms, RSS \(peak) MiB")
+    print("\(policy.rawValue) / \(preparationStrategy) / \(size): median \(median) ms, p95 \(p95) ms, RSS \(peak) MiB")
 }
