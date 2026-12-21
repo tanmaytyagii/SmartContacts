@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="#product-preview">Preview</a> ·
   <a href="#search-in-action">Demo</a> ·
   <a href="#capabilities">Capabilities</a> ·
   <a href="#architecture">Architecture</a> ·
@@ -26,7 +27,48 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
-> **Development status** — The Swift search library is implemented and verified on macOS through Phase 5B. The native iOS app is planned, pending full Xcode, an iOS SDK and simulator verification. Ranking remains experimental.
+## Product Preview
+
+> High-fidelity UI concepts illustrating the planned SmartContacts iOS experience. The underlying search engine is implemented and tested; native iOS application development is in progress.
+
+<p align="center">
+  <img src="assets/readme/app-preview/hero-showcase.webp" width="100%" alt="Three iPhone concepts showing SmartContacts onboarding, an alphabetical contact list with favorites, and a search for Dharmendra.">
+</p>
+
+<p align="center">
+  <a href="assets/readme/app-preview/onboarding.webp">Welcome</a> ·
+  <a href="assets/readme/app-preview/contacts-home.webp">Contacts</a> ·
+  <a href="assets/readme/app-preview/fuzzy-search.webp">Search</a> ·
+  <a href="assets/readme/app-preview/light-dark-comparison.webp">Light and dark</a>
+</p>
+
+**Find contacts despite spelling differences.** In this [synthetic example](Evaluation/RankingPrecision/Phase5BResults.md#3-original-dharmendradharmender-startup-problem), a search for **Dharmendra** returns Dharmendra Das first and **Dharmender Sethi** fourth, under *More possible matches*.
+
+<p align="center">
+  <a href="assets/readme/app-preview/phonetic-search.webp"><img src="assets/readme/app-preview/phonetic-search.webp" width="31%" alt="Phonetic search examples showing Pooja finding Puja, Shivam finding Shiwam, and Tanmay finding Tanmai."></a>
+  <a href="assets/readme/app-preview/multilingual-search.webp"><img src="assets/readme/app-preview/multilingual-search.webp" width="31%" alt="Hindi and English search examples showing Rahul Sharma finding राहुल शर्मा and धर्मेंद्र finding Dharmendra."></a>
+  <a href="assets/readme/app-preview/privacy-settings.webp"><img src="assets/readme/app-preview/privacy-settings.webp" width="31%" alt="Proposed settings for on-device search, contact permissions, and appearance."></a>
+</p>
+
+- **Search by pronunciation.** Type Pooja to find Puja, Shivam to find Shiwam, or Tanmay to find Tanmai.
+- **Switch effortlessly between Hindi and English.** [Rahul Sharma → राहुल शर्मा · धर्मेंद्र → Dharmendra](assets/readme/app-preview/hindi-english.webp)
+- **Designed to keep your contacts private.** The core searches in memory. The planned app will work without an account or contact uploads.
+
+<details>
+<summary><strong>Watch the walkthrough and preview the planned contact card</strong></summary>
+
+<p align="center">
+  <img src="assets/readme/app-preview/app-walkthrough.gif" width="38%" alt="Animated concept showing Dharmendra being typed and three additional matches expanding below Dharmendra Das.">
+  <img src="assets/readme/app-preview/contact-details.webp" width="38%" alt="Planned contact details for Dharmender Sethi with a non-dialable placeholder number, Call and Message actions, and the spelling explanation.">
+</p>
+
+[View the final search results without motion](assets/readme/app-preview/fuzzy-search.webp) · [Open the contact card](assets/readme/app-preview/contact-details.webp)
+
+The names and portraits are synthetic. Apple Contacts access, calling, and messaging are planned app features.
+
+</details>
+
+> **Development status** — The Swift search library is verified on macOS through Phase 5B. Ranking remains experimental. The iOS app is in the design phase, with SwiftUI implementation, an Xcode build with the iOS SDK, and simulator verification still ahead.
 
 ## Search in action
 
